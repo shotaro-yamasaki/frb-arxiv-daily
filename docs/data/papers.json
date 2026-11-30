@@ -1,6 +1,31 @@
 {
- "updated": "2026-11-29T16:59:05+00:00",
+ "updated": "2026-11-30T07:40:28+00:00",
  "papers": [
+  {
+   "id": "2611.37042",
+   "title": "Machine-learned candidates for hidden repeaters among CHIME/FRB one-off bursts are often grating-lobe detections",
+   "abstract": "Many papers apply machine learning to CHIME/FRB catalogue data to find apparently one-off fast radio bursts that are repeaters in hiding, and several list candidates. Their most important features are spectral, because repeater bursts are generally narrowband. We test whether these lists depend on where a burst fell in CHIME's beam, where a broadband burst detected in a grating lobe loses part of its band and looks narrowband. We flag grating-lobe detections among the 127 one-off bursts with baseband data by comparing the catalogue position of each burst with its more accurate baseband position, and compare the flags with eleven published candidate lists and the second CHIME/FRB catalogue. We identify 37 (29%) detected in a grating lobe, consistent with the (30 $\\pm$ 4)% reported by CHIME/FRB. For each, the offset between the two positions predicts the frequency at which the burst's spectrum peaks. The same holds for a fifth to a quarter of the bursts of known repeaters. One classification lists 89% of these bursts as candidates, against 16% of the main-lobe bursts, and its two-dimensional embedding places them next to known repeaters. Grating-lobe detections are over-represented in all eleven lists (nine papers, partly overlapping). The association between candidates and other one-off bursts does not come from brightness as they have similar signal-to-noise ratios. In the second catalogue, that classification's candidates repeat more often than other one-off bursts once CHIME's exposure is allowed for, through sources confirmed by 2023, but no list anticipates later repeaters better than chance, and too few bursts repeat to compare the lobes. Among the brighter bursts with baseband data, much of each list can be explained by position in the beam, which is unrelated to repetition. Survey classifications should be tested against beam position before being interpreted.",
+   "authors": [
+    "Dany Vohl"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.IM"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-11-30",
+   "primary": "survey",
+   "tags": [
+    "survey",
+    "repeater"
+   ],
+   "classified_by": "keywords",
+   "watch": [
+    "CHIME",
+    "repeater"
+   ]
+  },
   {
    "id": "2611.33906",
    "title": "Fast radio bursts track cosmic star formation history with time delay: the effect of burst fluence",
