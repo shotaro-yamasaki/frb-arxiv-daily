@@ -128,6 +128,22 @@ summary:hover{color:var(--ink)}
 .links a:hover{color:var(--ink);border-color:var(--line2);background:var(--panel2)}
 .links a.pdf{color:var(--hot2);border-color:rgba(255,181,71,.3)}
 mark{background:rgba(255,181,71,.18);color:var(--hot2);border-radius:3px;padding:0 2px}
+body.trmode #range,body.trmode #group,body.trmode #unread,body.trmode #starred{display:none}
+.tog.tr.on{color:var(--ink);border-color:rgba(126,224,129,.45);background:rgba(126,224,129,.10)}
+.trbar{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 18px;color:var(--muted);font-size:13.5px}
+.trbar .sp{flex:1}
+.trbtn{border:1px solid var(--line2);background:var(--panel);border-radius:9px;padding:6px 11px;font-size:12.5px;cursor:pointer;color:var(--ink)}
+.trbtn:hover{border-color:var(--muted)}
+.tri{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;padding:14px 16px 13px 18px;border:1px solid var(--line);border-left:3px solid var(--c);border-radius:12px;background:var(--panel);margin-bottom:10px}
+.tri .tt{font:600 15.5px/1.4 var(--display)}
+.tri .tt a{text-decoration:none}.tri .tt a:hover{text-decoration:underline}
+.tri .mm{grid-column:1/-1;font-size:12.5px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap}
+.tri .sm{grid-column:1/-1;font-size:13.5px;color:var(--muted);margin:2px 0 0}
+.tri .bb{display:flex;gap:6px;align-items:flex-start}
+.tri.done{opacity:.6}
+@media(max-width:600px){.tri{grid-template-columns:minmax(0,1fr)}.tri .bb{order:9}}
+details.donebox{margin-top:26px}
+details.donebox summary{cursor:pointer;color:var(--muted);font-size:14px;margin-bottom:12px}
 .empty{text-align:center;color:var(--muted);padding:80px 20px;border:1px dashed var(--line2);border-radius:14px}
 .empty b{display:block;font:600 18px var(--display);color:var(--ink);margin-bottom:6px}
 footer{max-width:1240px;margin:0 auto;padding:20px 28px 50px;color:var(--dim);font:12px var(--mono);border-top:1px solid var(--line)}
@@ -194,6 +210,7 @@ footer a{color:var(--muted)}
   </label>
   <button class="tog" id="unread" data-i="unread"></button>
   <button class="tog" id="starred" data-i="starred"></button>
+  <button class="tog tr" id="toread"></button>
 </div></div>
 
 <div class="wrap">
@@ -214,7 +231,10 @@ const I18N = {
     repeaters: "Repeaters →",
     eyebrow: "Daily arXiv monitor · astro-ph", tagline: "Every new fast radio burst paper on arXiv, sorted by subfield each morning.",
     latest: "Latest", d7: "7 days", d30: "30 days", all: "All", byField: "By field", byDay: "By day",
-    search: "Search titles, authors, abstracts…", unread: "Unread", starred: "★ Starred",
+    search: "Search titles, authors, abstracts…", unread: "Unread", starred: "★ Starred", toread: n => `To-read · ${n}`, trHelp: "Papers you star are saved here, sorted by subfield. They stay even after they leave the daily feed.",
+    trDone: "Read ✓", trUndo: "Back to list", trRemove: "Remove", trFinished: n => `Finished (${n})`, trAdded: "added",
+    trExport: "Export", trImport: "Import", trCopy: "Copy list", trCopied: "Copied", trEmptyT: "Your to-read list is empty", trEmptyD: "Star a paper (★) and it will appear here under its subfield.",
+    trImported: n => `Imported ${n} papers`,
     subfields: "Subfields", allFields: "All subfields", today: "Latest day", week: "Past 7 days", total: "Total",
     updated: "Updated", papers: n => n === 1 ? "1 paper" : `${n} papers`, abstract: "Abstract",
     more: n => `+${n} more`, cross: "cross-list", star: "Star", read: "Mark as read",
@@ -227,7 +247,10 @@ const I18N = {
     repeaters: "リピーター予報 →",
     eyebrow: "arXiv デイリーモニター · astro-ph", tagline: "arXiv に出た FRB の新着論文を、毎朝サブ分野ごとにまとめて表示します。",
     latest: "最新日", d7: "7日間", d30: "30日間", all: "すべて", byField: "分野ごと", byDay: "日付ごと",
-    search: "タイトル・著者・アブストを検索…", unread: "未読のみ", starred: "★ のみ",
+    search: "タイトル・著者・アブストを検索…", unread: "未読のみ", starred: "★ のみ", toread: n => `To-read · ${n}`, trHelp: "★ を付けた論文が、サブ分野ごとにここへ保存されます。毎日の一覧から消えた後も残ります。",
+    trDone: "読んだ ✓", trUndo: "リストに戻す", trRemove: "外す", trFinished: n => `読了 (${n})`, trAdded: "追加",
+    trExport: "書き出し", trImport: "読み込み", trCopy: "一覧をコピー", trCopied: "コピーしました", trEmptyT: "To-read リストは空です", trEmptyD: "論文に ★ を付けると、その分野の欄にここへ追加されます。",
+    trImported: n => `${n}本を読み込みました`,
     subfields: "サブ分野", allFields: "すべての分野", today: "最新日", week: "過去7日", total: "累計",
     updated: "最終更新", papers: n => `${n}本`, abstract: "アブストラクト",
     more: n => `ほか${n}名`, cross: "クロスリスト", star: "★を付ける", read: "既読にする",
@@ -244,9 +267,18 @@ const COLORS = {
 /* ================= state ================= */
 const LS = "frb-arxiv-daily:v1";
 let store = {}; try { store = JSON.parse(localStorage.getItem(LS) || "{}"); } catch (e) {}
-store.read ||= {}; store.star ||= {};
+store.read ||= {}; store.star ||= {}; store.toread ||= {};
 store.lang ||= (navigator.language || "").startsWith("ja") ? "ja" : "en";
-const st = { range: "latest", group: "field", unread: false, starred: false, field: null, q: "" };
+const st = { range: "latest", group: "field", unread: false, starred: false, toread: false, field: null, q: "" };
+const today = () => new Date().toISOString().slice(0, 10);
+const snap = p => ({ id: p.id, title: p.title, authors: p.authors.slice(0, 4), nAuthors: p.authors.length, primary: p.primary, tags: p.tags || [],
+  date: p.date, summary_en: p.summary_en || "", summary_ja: p.summary_ja || "", added: today(), done: null });
+function syncToread() {
+  const byId = new Map(DB.papers.map(p => [p.id, p]));
+  for (const id of Object.keys(store.star)) if (!store.toread[id] && byId.has(id)) store.toread[id] = snap(byId.get(id));
+  for (const x of Object.values(store.toread)) { const p = byId.get(x.id); if (p) { x.primary = p.primary; x.tags = p.tags || []; x.summary_en ||= p.summary_en || ""; x.summary_ja ||= p.summary_ja || ""; } }
+  save();
+}
 const save = () => { try { localStorage.setItem(LS, JSON.stringify(store)); } catch (e) {} };
 let DB = null;
 const $ = id => document.getElementById(id);
@@ -344,9 +376,52 @@ function sections(list, order, names) {
   }).join("");
 }
 
+function trItem(x, names) {
+  const id = esc(x.id), sum = store.lang === "ja" ? (x.summary_ja || x.summary_en) : (x.summary_en || x.summary_ja);
+  const au = esc(x.authors.join(", ")) + (x.nAuthors > x.authors.length ? " " + esc(t("more")(x.nAuthors - x.authors.length)) : "");
+  const others = (x.tags || []).filter(k => k !== x.primary);
+  return `<div class="tri ${x.done ? "done" : ""}" style="--c:${COLORS[x.primary] || COLORS.other}" data-id="${id}">
+    <div class="tt"><a href="https://arxiv.org/abs/${id}" target="_blank" rel="noopener">${esc(x.title)}</a></div>
+    <div class="bb">${x.done ? `<button class="trbtn undo">${esc(t("trUndo"))}</button>` : `<button class="trbtn done">${esc(t("trDone"))}</button>`}<button class="trbtn rm">${esc(t("trRemove"))}</button></div>
+    <div class="mm"><span>${au}</span><span>arXiv:${id}</span><span>${esc(fmtDate(x.date, {month:"short",day:"numeric"}))}</span><span>${esc(t("trAdded"))} ${esc(x.added)}</span>
+      ${others.map(k => `<span class="chip" style="--c:${COLORS[k] || COLORS.other}">${esc(names[k] || k)}</span>`).join("")}
+      <a href="https://arxiv.org/pdf/${id}" target="_blank" rel="noopener">PDF</a></div>
+    ${sum ? `<p class="sm">${esc(sum)}</p>` : ""}</div>`;
+}
+
+function renderToread(names, order) {
+  const q = st.q.trim().toLowerCase();
+  const all = Object.values(store.toread).filter(x => !q || (x.title + " " + x.authors.join(" ") + " " + x.id).toLowerCase().includes(q));
+  const open = all.filter(x => !x.done), done = all.filter(x => x.done);
+  const counts = {}; open.forEach(x => counts[x.primary] = (counts[x.primary] || 0) + 1);
+  if (st.field && !counts[st.field]) st.field = null;
+  const mx = Math.max(1, ...Object.values(counts));
+  $("fields").innerHTML =
+    `<li><button class="${st.field ? "" : "on"}" data-f="" style="--c:var(--ink)"><span class="dot" style="--c:#e8ebf4;box-shadow:none"></span><span>${esc(t("allFields"))}</span><span class="n">${open.length}</span></button></li>` +
+    order.map(f => `<li><button class="${st.field === f ? "on" : ""}" data-f="${f}" style="--c:${COLORS[f]}" ${counts[f] ? "" : "disabled"}>
+      <span class="dot"></span><span>${esc(names[f])}</span><span class="n">${counts[f] || 0}</span>
+      <span class="meter"><i style="width:${100 * (counts[f] || 0) / mx}%"></i></span></button></li>`).join("");
+  const list = (st.field ? open.filter(x => x.primary === st.field) : open).sort((a, b) => b.added.localeCompare(a.added) || b.id.localeCompare(a.id));
+  const bar = `<div class="trbar"><span>${esc(t("trHelp"))}</span><span class="sp"></span>
+    <button class="trbtn" id="trCopy">${esc(t("trCopy"))}</button><button class="trbtn" id="trExport">${esc(t("trExport"))}</button>
+    <label class="trbtn">${esc(t("trImport"))}<input type="file" id="trImport" accept="application/json" hidden></label></div>`;
+  let html = bar;
+  if (!open.length && !done.length) html += `<div class="empty"><b>${esc(t("trEmptyT"))}</b>${esc(t("trEmptyD"))}</div>`;
+  else html += order.map(f => {
+    const xs = list.filter(x => x.primary === f); if (!xs.length) return "";
+    return `<section><h2><span class="dot" style="--c:${COLORS[f]}"></span>${esc(names[f])}<span class="n">${esc(t("papers")(xs.length))}</span></h2>${xs.map(x => trItem(x, names)).join("")}</section>`;
+  }).join("");
+  if (done.length) html += `<details class="donebox"><summary>${esc(t("trFinished")(done.length))}</summary>${done.sort((a, b) => b.done.localeCompare(a.done)).map(x => trItem(x, names)).join("")}</details>`;
+  $("feed").innerHTML = html;
+}
+
 function render() {
   if (!DB) return;
   const names = Object.fromEntries(DB.subfields.map(s => [s.id, fname(s)]));
+  $("toread").textContent = t("toread")(Object.values(store.toread).filter(x => !x.done).length);
+  $("toread").classList.toggle("on", st.toread);
+  document.body.classList.toggle("trmode", st.toread);
+  if (st.toread) { renderToread(names, DB.subfields.map(s => s.id)); return; }
   const order = DB.subfields.map(s => s.id);
   const dates = allDates(), q = st.q.trim().toLowerCase();
   const base = DB.papers.filter(p =>
@@ -382,17 +457,52 @@ $("range").addEventListener("click", e => { const b = e.target.closest("button")
 $("group").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { st.group = b.dataset.v; render(); } });
 $("unread").addEventListener("click", () => { st.unread = !st.unread; render(); });
 $("starred").addEventListener("click", () => { st.starred = !st.starred; render(); });
+$("toread").addEventListener("click", () => { st.toread = !st.toread; st.field = null; render(); window.scrollTo({ top: $("feed").offsetTop - 140, behavior: "smooth" }); });
 $("q").addEventListener("input", e => { st.q = e.target.value; render(); });
 $("fields").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b || b.disabled) return;
   st.field = b.dataset.f || null; render(); window.scrollTo({ top: $("feed").offsetTop - 140, behavior: "smooth" });
 });
 $("feed").addEventListener("click", e => {
+  const ti = e.target.closest(".tri");
+  if (ti) {
+    const x = store.toread[ti.dataset.id]; if (!x) return;
+    if (e.target.closest(".done")) { x.done = today(); store.read[x.id] = 1; }
+    else if (e.target.closest(".undo")) x.done = null;
+    else if (e.target.closest(".rm")) { delete store.toread[x.id]; delete store.star[x.id]; }
+    else return;
+    save(); render(); return;
+  }
+  if (e.target.closest("#trCopy")) {
+    const names = Object.fromEntries(DB.subfields.map(s => [s.id, fname(s)]));
+    const open = Object.values(store.toread).filter(x => !x.done);
+    const txt = DB.subfields.map(s => { const xs = open.filter(x => x.primary === s.id); return xs.length ? `## ${names[s.id]}\n` + xs.map(x => `- [ ] ${x.title} (${x.authors[0] || ""}${x.nAuthors > 1 ? " et al." : ""}) https://arxiv.org/abs/${x.id}`).join("\n") : ""; }).filter(Boolean).join("\n\n");
+    navigator.clipboard?.writeText(txt).then(() => { e.target.textContent = t("trCopied"); });
+    return;
+  }
+  if (e.target.closest("#trExport")) {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify({ toread: store.toread, star: store.star, read: store.read }, null, 1)], { type: "application/json" }));
+    a.download = `frb-toread-${today()}.json`; a.click(); return;
+  }
   const c = e.target.closest(".card"); if (!c) return;
   const id = c.dataset.id;
-  if (e.target.closest(".star")) { store.star[id] ? delete store.star[id] : store.star[id] = 1; save(); render(); }
+  if (e.target.closest(".star")) {
+    if (store.star[id]) { delete store.star[id]; if (store.toread[id] && !store.toread[id].done) delete store.toread[id]; }
+    else { store.star[id] = 1; const p = DB.papers.find(q => q.id === id); if (p && !store.toread[id]) store.toread[id] = snap(p); }
+    save(); render();
+  }
   else if (e.target.closest(".readb")) { store.read[id] ? delete store.read[id] : store.read[id] = 1; save(); render(); }
   else if (e.target.closest(".title a, .links a")) { store.read[id] = 1; save(); setTimeout(render, 400); }
+});
+$("feed").addEventListener("change", e => {
+  if (e.target.id !== "trImport" || !e.target.files[0]) return;
+  e.target.files[0].text().then(txt => {
+    const d = JSON.parse(txt); let n = 0;
+    for (const [id, x] of Object.entries(d.toread || {})) { if (!store.toread[id]) n++; store.toread[id] = { ...x, ...(store.toread[id] || {}) }; store.star[id] = 1; }
+    Object.assign(store.read, d.read || {}); save(); render();
+    const b = document.querySelector(".trbar span"); if (b) b.textContent = t("trImported")(n);
+  }).catch(() => {});
 });
 document.querySelector(".lang").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
@@ -474,7 +584,7 @@ document.querySelector(".lang").addEventListener("click", e => {
 
 /* ================= boot ================= */
 applyLang();
-fetch("data/papers.json?" + Date.now()).then(r => r.json()).then(db => { DB = db; renderStats(); render(); })
+fetch("data/papers.json?" + Date.now()).then(r => r.json()).then(db => { DB = db; syncToread(); renderStats(); render(); })
   .catch(() => { $("feed").innerHTML = `<div class="empty"><b>${esc(t("loadErr"))}</b></div>`; });
 </script>
 </body>
