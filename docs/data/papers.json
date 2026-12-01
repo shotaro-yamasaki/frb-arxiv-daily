@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T03:20:24+00:00",
+ "updated": "2026-12-01T04:20:34+00:00",
  "papers": [
   {
    "id": "2611.37042",
@@ -23,6 +23,33 @@
    "classified_by": "keywords",
    "watch": [
     "CHIME",
+    "repeater"
+   ]
+  },
+  {
+   "id": "2611.39700",
+   "title": "Identifying Strongly Lensed Fast Radio Bursts with Optical Galaxy Catalogs",
+   "abstract": "Strongly lensed fast radio bursts (FRBs) would provide millisecond-precision time delays and thus a measurement of the Hubble constant independent of both the distance ladder and the early Universe. Using them first requires identifying lensed image pairs among tens of thousands of bursts, where burst pairs of unlensed repeaters, alike in position, arrival time, and dispersion measure (DM), outnumber them by more than an order of magnitude. Radio data alone cannot separate them reliably, because a DM-difference cut works only if its threshold matches DM variations of repeaters and lenses that are unknown in advance. We propose a new method that identifies strongly lensed FRBs with optical galaxy catalogs. It tests whether a foreground galaxy could have produced the pair, with position, redshift, and Einstein radius matching the pair and a maximum delay exceeding the observed interval, whereas a repeater's host lies at the source redshift and cannot. In simulations of a five-year all-sky survey, the method raises the fraction of genuine lensed pairs among candidates from 0.35 to 0.97-0.99 at a fixed DM cut, and from 0.02 to 0.46-0.93 for three times larger repeater DM variations, if repeater hosts are largely absent from the catalog. An optimistic catalog of galaxy-galaxy strong lenses keeps it near 0.8 without any DM-based rejection, even when the images have no DM difference. Optical catalogs thus provide an effective route to identifying strongly lensed FRBs and to using them for time-delay cosmology.",
+   "authors": [
+    "Jing-Zhao Qi",
+    "Ji-Guo Zhang",
+    "Xin Zhang"
+   ],
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "primary_category": "astro-ph.CO",
+   "announce_type": "new",
+   "date": "2026-11-29",
+   "primary": "cosmology",
+   "tags": [
+    "cosmology",
+    "survey",
+    "propagation"
+   ],
+   "classified_by": "keywords",
+   "watch": [
     "repeater"
    ]
   },
