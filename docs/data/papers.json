@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-02T06:20:43+00:00",
+ "updated": "2026-12-02T07:20:49+00:00",
  "papers": [
+  {
+   "id": "2612.01834",
+   "title": "Fast Radio Bursts Predominantly Trace Star Formation: Hints from Host-Galaxy Demographics with Forward Modeling",
+   "abstract": "The origins of fast radio bursts (FRBs) remain uncertain. With more than one hundred FRBs now associated with host galaxies, host-galaxy demographics provide a powerful tool for constraining FRB progenitor models. In this work, we compile a literature sample of localized FRB hosts and uniformly infer their stellar masses and star formation rates (SFRs) using Prospector, retaining 69 hosts for population-level analysis. Using the TNG100-1 cosmological hydrodynamical simulation, we test four FRB occurrence-rate prescriptions that trace instantaneous SFR, surviving stellar mass, a mixture of both, or a finite-delay distribution dependent on past star-formation history. After applying dust attenuation and optical magnitude cuts, the one-dimensional stellar-mass cumulative distribution functions favor the pure-SFR prescription over stellar-mass-weighted models. We then perform redshift-stratified forward modeling with frbpoppy, generating mock FRB redshifts, assigning TNG100-1 hosts under each rate prescription, and applying both radio and optical selection criteria. Comparing the selected mock and observed hosts in the two-dimensional stellar mass--SFR plane via the maximum mean discrepancy (MMD) statistic, we find that a finite-delay model with a characteristic timescale of order a few hundred Myr consistently provides the closest match, whereas the pure stellar-mass model yields the poorest agreement. This ranking remains stable under reasonable variations of the redshift-bin boundaries. These results suggest that FRB occurrence is strongly connected to relatively recent star formation, while a strictly instantaneous SFR-tracing prescription may be insufficient to describe the full host-galaxy population.",
+   "authors": [
+    "Zitao Ma",
+    "Jian-Feng Mo",
+    "Weishan Zhu",
+    "Guangyao Yu",
+    "Long-Long Feng"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-12-02",
+   "primary": "host",
+   "tags": [
+    "host"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
   {
    "id": "2611.37042",
    "title": "Machine-learned candidates for hidden repeaters among CHIME/FRB one-off bursts are often grating-lobe detections",
