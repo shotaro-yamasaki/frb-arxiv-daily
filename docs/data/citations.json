@@ -2766,7 +2766,7 @@
    "bibcode": "2026arXiv260615361M",
    "arxiv": "2606.15361",
    "doi": "10.48550/arXiv.2606.15361",
-   "title": "Spiking Neural Dedispersion: A Neuromorphic Fast Radio Burst Detection Pipeline",
+   "title": "Neuromorphic Dedispersion for Fast Radio Burst Detection",
    "authors": [
     "Magro, Alessio"
    ],
@@ -22600,5 +22600,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-02T12:20:44+00:00"
+ "updated": "2026-12-02T21:42:39+00:00"
 }
