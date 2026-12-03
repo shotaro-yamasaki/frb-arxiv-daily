@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-03T04:20:24+00:00",
+ "updated": "2026-12-03T05:20:24+00:00",
  "papers": [
+  {
+   "id": "2612.04112",
+   "title": "Cross-Correlating Lyman-$\\alpha$ Absorption and FRB Dispersion at Cosmic Noon --- Complementary Tracers of the IGM",
+   "abstract": "The Ly$\\alpha$ forest absorption and fast radio burst dispersion measure provide complementary probes of cosmic baryons, tracing neutral hydrogen and ionized gas, respectively. Using the CROCODILE cosmological hydrodynamical simulations at $z=2.213$, we construct matched Ly$\\alpha$ absorption and FRB DM fields for the Fiducial, NoFBNoBH, and CROCODILE-Jet models at three grid resolutions. We investigate their projected cross-correlation, $r(k_\\perp)$, and its three-dimensional counterpart, $r^{\\rm 3D}(k_\\perp,k_\\parallel)$. The two tracers exhibit strong large-scale coherence and progressively decorrelate toward smaller scales, more rapidly along the line of sight, consistent with redshift-space distortions and their different thermal and ionization responses. The clearest feedback signature appears in the projected electron auto-power spectrum, which DM directly traces. Relative to Fiducial, NoFBNoBH suppresses electron clustering by $\\sim$15--25\\% at $k_\\perp \\lesssim 2\\,h\\,{\\rm Mpc^{-1}}$, whereas CROCODILE-Jet leaves large scales nearly unchanged but suppresses clustering by $\\sim$25--40\\% at $k_\\perp \\sim 3$--$8\\,h\\,{\\rm Mpc^{-1}}$, consistent with jet-driven redistribution of ionized gas into a smoother, more extended configuration. These trends are qualitatively robust between our two highest resolutions. The Ly$\\alpha$--DM correlation exhibits modest model dependence for the transmitted-flux decrement but stronger dependence for the optical depth $\\tau$, partly because of high-optical-depth absorbers. Jet feedback slightly enhances flux-based coherence at small transverse scales while reducing $\\tau$-based coherence, indicating that feedback sensitivity depends on the absorption regime emphasized by the Ly$\\alpha$ estimator.",
+   "authors": [
+    "Kito Liao",
+    "Kentaro Nagamine",
+    "Yuri Oku",
+    "Daisuke Nagai",
+    "Benjamin Horowitz"
+   ],
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "primary_category": "astro-ph.CO",
+   "announce_type": "new",
+   "date": "2026-12-03",
+   "primary": "cosmology",
+   "tags": [
+    "cosmology"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
   {
    "id": "2612.03079",
    "title": "Breaking the $H_0$-$ω_{\\rm b}f_d$ Degeneracy of Fast Radio Bursts with a Calibrated Energy Distribution",
