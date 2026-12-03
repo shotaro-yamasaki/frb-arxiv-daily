@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-03T02:20:25+00:00",
+ "updated": "2026-12-03T03:20:26+00:00",
  "papers": [
+  {
+   "id": "2612.03079",
+   "title": "Breaking the $H_0$-$ω_{\\rm b}f_d$ Degeneracy of Fast Radio Bursts with a Calibrated Energy Distribution",
+   "abstract": "Fast radio bursts (FRBs) are a promising probe of the Hubble constant ($H_0$) and the diffuse baryon density ($ω_{\\rm b}f_d$), but the two are fully degenerate in the dispersion measure (DM)-redshift relation. In this work, we show that this degeneracy can be broken by using the characteristic energy $E_*$ of the FRB energy distribution. Jointly modeling the DM and isotropic-equivalent energy distributions of unlocalized FRBs, together with the DM measurements of localized FRBs, allows us to determine the combinations $ω_{\\rm b}f_d/h$ and $\\lg E_*+2\\lg h$. Once $E_*$ is calibrated independently of $H_0$, these combinations can be inverted to yield $H_0$ and $ω_{\\rm b}f_d$ simultaneously. Applying this framework to 1893 non-repeating FRBs from CHIME/FRB Catalog II and 125 localized FRBs, we measure $ω_{\\rm b}f_d/h=0.038\\pm0.004$ and $\\lg E_*+2\\lg h=40.7\\pm0.1$. As an illustration, adopting $\\lg E_*=41.0$ then yields $H_0=68^{+9}_{-8}~\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$ and $ω_{\\rm b}f_d=0.026\\pm0.004$ (statistical uncertainties only). Our results demonstrate that, if large numbers of FRBs in the nearby universe become localized, independent distance measurements to their host galaxies may allow $E_*$ to be calibrated in a manner analogous to the absolute magnitude calibration of Type Ia supernovae, and FRBs would then measure $H_0$ and the diffuse baryon density simultaneously.",
+   "authors": [
+    "Yang Liu",
+    "Bao Wang",
+    "Wen-Long Zhang",
+    "Jun-Jie Wei",
+    "Martín López-Corredoira",
+    "Pu-Xun Wu",
+    "Xue-Feng Wu"
+   ],
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.HE",
+    "gr-qc"
+   ],
+   "primary_category": "astro-ph.CO",
+   "announce_type": "new",
+   "date": "2026-12-02",
+   "primary": "cosmology",
+   "tags": [
+    "cosmology",
+    "repeater"
+   ],
+   "classified_by": "keywords",
+   "watch": [
+    "CHIME"
+   ]
+  },
   {
    "id": "2612.01834",
    "title": "Fast Radio Bursts Predominantly Trace Star Formation: Hints from Host-Galaxy Demographics with Forward Modeling",
@@ -22,6 +53,36 @@
    "primary": "host",
    "tags": [
     "host"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
+  {
+   "id": "2612.02756",
+   "title": "DIFFLIRT: a real-time fast imaging pipeline for low-latency transient searches with LOFAR/EuroFlash",
+   "abstract": "We present DIFFLIRT: Difference LOFAR Imaging for Real-time Transients, a real-time imaging and transient search pipeline. DIFFLIRT is aimed at a relatively under-explored part of parameter space, targeting transients with second to minutes timescales, such as the emerging class of long-period transients, pulsars with broad pulses and fast radio bursts. Real-time data processing allows low-latency detections, facilitating rapid follow-up of active sources. DIFFLIRT will run commensally on all LOFAR2.0 (the recent upgrade of the Low-Frequency Array) observations, utilizing the new EuroFlash backend. The fully commensal approach ensures thousands of observing hours per year. It is sensitive to transients with a duration of seconds to minutes with a flux-density threshold of $\\sim250$ mJy at 150 MHz. Combined with the high time resolution (1 s) and large field-of-view ($50\\,\\mathrm{deg}^2$ imaged) of LOFAR, DIFFLIRT has a unique position in the radio transient landscape. A 5-h buffer of raw voltages from all LOFAR stations facilitates detailed offline analysis, providing high time, frequency and angular resolution to localise sources to sub-arcsecond precision. By using the dense Core of LOFAR high-band antenna stations and taking the difference between consecutive images on 1-s up to 64-s timescales, compute-intensive dynamic (direction-dependent) calibration steps can be bypassed, while static, direction-independent calibration is already applied at station level in the real-time data. Residuals from subtracted images are searched for transient radio emission. In this paper, we describe the DIFFLIRT pipeline, showing it can run in real-time, and present results on simulated transients and detections of known astrophysical transients.",
+   "authors": [
+    "Lars Zwaan",
+    "Antonia Rowlinson",
+    "Jason Hessels",
+    "André Offringa",
+    "Mick Veldhuis",
+    "Reshma Anna-Thomas",
+    "Dirk Kuiper",
+    "Vishambhar Pandey",
+    "Inés Pastor-Marazuela",
+    "Sylvain Ranguin"
+   ],
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE"
+   ],
+   "primary_category": "astro-ph.IM",
+   "announce_type": "new",
+   "date": "2026-12-01",
+   "primary": "methods",
+   "tags": [
+    "methods"
    ],
    "classified_by": "keywords",
    "watch": []
