@@ -1,6 +1,29 @@
 {
- "updated": "2026-12-04T04:20:24+00:00",
+ "updated": "2026-12-04T05:20:24+00:00",
  "papers": [
+  {
+   "id": "2612.06282",
+   "title": "Tracing baryons with kinematic Sunyaev-Zel'dovich effect and Fast Radio Bursts",
+   "abstract": "Kinematic Sunyaev-Zel'dovich effect (kSZ) and dispersion measure (DM) of Fast Radio Bursts (FRBs) are direct probes of the electron density in the Universe. In this work, we study their complementarity in mapping the distribution of baryons via cross-correlations in real and Fourier spaces with Large Scale Structure surveys such as the Dark Energy Spectroscopic Instrument (DESI). In particular, we consider future kSZ constraints from Simons Observatory and different scenarios for localized FRB samples: N$^{\\rm tot}_{\\rm FRB}=10^{2}/10^{3}/10^{4}/10^{5}$ and noise levels $σ_{\\rm FRB}=100/200/300$ pc/cm$^{3}$, corresponding to current catalogs and upcoming observations from dedicated surveys. We compute forecasts on optical depth, $τ$, stacked on positions of galaxies in real space and, equivalently, on the angular cross-power spectrum $C_{\\ell}^{τg}$ in Fourier space. We find that for most configurations studied, kSZ performs better on small scales, while FRBs provide tighter constraints on large scales and in cross-correlations with low-$z$ galaxy samples. Together they allow the mapping of baryons across a wide range of scales and galaxy populations.",
+   "authors": [
+    "Alina Sabyr",
+    "Simone Ferraro",
+    "Boryana Hadzhiyska"
+   ],
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.GA"
+   ],
+   "primary_category": "astro-ph.CO",
+   "announce_type": "new",
+   "date": "2026-12-03",
+   "primary": "cosmology",
+   "tags": [
+    "cosmology"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
   {
    "id": "2612.04112",
    "title": "Cross-Correlating Lyman-$\\alpha$ Absorption and FRB Dispersion at Cosmic Noon --- Complementary Tracers of the IGM",
