@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:20:25+00:00",
+ "updated": "2026-12-04T03:20:26+00:00",
  "papers": [
   {
    "id": "2612.04112",
@@ -24,6 +24,34 @@
    ],
    "classified_by": "keywords",
    "watch": []
+  },
+  {
+   "id": "2612.04749",
+   "title": "QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data",
+   "abstract": "The most active repeating fast radio bursts (FRBs) show no spin period, burst energies rarely exceed 10^42 erg, and some sources lie far from star formation. We trace all three to a QCD magnetar: the hybrid star left when a massive neutron star's core converts to quark matter, up to tens of millions of years after birth. Classical magnetars get their field when the neutron star forms, in a supernova or a merger; here an isolated neutron star gains one long after its birth, when its core converts to a ferromagnetic quark phase. That core has a ~10^17 G field and holds ~10^49 erg, shed as magnetic bubbles. These surface in the polar cap with radii near 15 cm, and a group ringing together yields the FRB. Bubble size sets the frequency and bubble number the energy, so energies have a ceiling, a few times 10^41 erg near 1 GHz, at all durations. In some stars internal dissipation aligns magnetic and spin axes, and an observer on that axis sees bursts at every rotational phase, with no spin period in arrival times or, mostly, position angles. With five parameters the model reproduces the energies and brightest fluences of CHIME/FRB Catalog 2, and its median width within 30%. If the bubbles that surface together ring in step, like an antenna array, distances match, 5.6% of sources repeat (2.3% observed), and durations fit 11,553 FAST bursts of FRB 20240114A within a factor of three. A discharge cycle of the core surface can give FRB 20180916B's windows. Once the crust seals the polar cap, the star is an X-ray-bright magnetar like SGR 1935+2154 (FRB 200428). We predict bursts without bright X-rays, spin periods of 0.4-2 s in ordinary repeaters, and windows that open first at high frequency.",
+   "authors": [
+    "Rachid Ouyed"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "nucl-th"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-12-02",
+   "primary": "progenitor",
+   "tags": [
+    "progenitor",
+    "repeater"
+   ],
+   "classified_by": "keywords",
+   "watch": [
+    "CHIME",
+    "FAST",
+    "20240114A",
+    "repeater",
+    "SGR 1935"
+   ]
   },
   {
    "id": "2612.03079",
