@@ -1148,38 +1148,6 @@
    "entry_date": "2026-10-08"
   },
   {
-   "key": "arXiv:2503.21353",
-   "bibcode": "2025PhRvD.112a2018L",
-   "arxiv": "2503.21353",
-   "doi": "10.1103/fznt-z257",
-   "title": "Neutrino type identification for atmospheric neutrinos in a large homogeneous liquid scintillation detector",
-   "authors": [
-    "Liu, Jiaxi",
-    "Zeng, Fanrui",
-    "Duyang, Hongyue",
-    "Guo, Wanlei",
-    "He, Xinhai",
-    "Li, Teng",
-    "Liu, Zhen",
-    "Luo, Wuming",
-    "Ma, Wing Yan",
-    "Tan, Xiaohan"
-   ],
-   "n_authors": 13,
-   "pub": "Physical Review D",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-08"
-  },
-  {
    "key": "arXiv:2505.04409",
    "bibcode": "2025PhRvD.112a2004H",
    "arxiv": "2505.04409",
@@ -1198,6 +1166,38 @@
     "Ieki, K."
    ],
    "n_authors": 283,
+   "pub": "Physical Review D",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024NIMPA106569480A"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-10-08"
+  },
+  {
+   "key": "arXiv:2503.21353",
+   "bibcode": "2025PhRvD.112a2018L",
+   "arxiv": "2503.21353",
+   "doi": "10.1103/fznt-z257",
+   "title": "Neutrino type identification for atmospheric neutrinos in a large homogeneous liquid scintillation detector",
+   "authors": [
+    "Liu, Jiaxi",
+    "Zeng, Fanrui",
+    "Duyang, Hongyue",
+    "Guo, Wanlei",
+    "He, Xinhai",
+    "Li, Teng",
+    "Liu, Zhen",
+    "Luo, Wuming",
+    "Ma, Wing Yan",
+    "Tan, Xiaohan"
+   ],
+   "n_authors": 13,
    "pub": "Physical Review D",
    "year": "2025",
    "journal": true,
@@ -6324,36 +6324,6 @@
    "entry_date": "2025-07-13"
   },
   {
-   "key": "arXiv:2503.01641",
-   "bibcode": "2025EPJC...85..659L",
-   "arxiv": "2503.01641",
-   "doi": "10.1140/epjc/s10052-025-14348-x",
-   "title": "Improved sensitivity in the search for rare decays of Gd isotopes",
-   "authors": [
-    "Lehnert, B.",
-    "Nagorny, S. S.",
-    "Thiesse, M.",
-    "Ferella, F.",
-    "Laubenstein, M.",
-    "Meehan, E.",
-    "Nisi, S.",
-    "Scovell, P. R."
-   ],
-   "n_authors": 8,
-   "pub": "European Physical Journal C",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-07-02"
-  },
-  {
    "key": "arXiv:2412.05264",
    "bibcode": "2025EPJC...85..695A",
    "arxiv": "2412.05264",
@@ -6372,6 +6342,36 @@
     "Baudis, L."
    ],
    "n_authors": 170,
+   "pub": "European Physical Journal C",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024NIMPA106569480A"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-07-02"
+  },
+  {
+   "key": "arXiv:2503.01641",
+   "bibcode": "2025EPJC...85..659L",
+   "arxiv": "2503.01641",
+   "doi": "10.1140/epjc/s10052-025-14348-x",
+   "title": "Improved sensitivity in the search for rare decays of Gd isotopes",
+   "authors": [
+    "Lehnert, B.",
+    "Nagorny, S. S.",
+    "Thiesse, M.",
+    "Ferella, F.",
+    "Laubenstein, M.",
+    "Meehan, E.",
+    "Nisi, S.",
+    "Scovell, P. R."
+   ],
+   "n_authors": 8,
    "pub": "European Physical Journal C",
    "year": "2025",
    "journal": true,
@@ -22602,5 +22602,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-05T07:59:49+00:00"
+ "updated": "2026-12-05T08:20:35+00:00"
 }
