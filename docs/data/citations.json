@@ -12776,31 +12776,6 @@
    "entry_date": "2022-06-19"
   },
   {
-   "key": "arXiv:2108.01172",
-   "bibcode": "2022ApJ...931...88C",
-   "arxiv": "2108.01172",
-   "doi": "10.3847/1538-4357/ac6873",
-   "title": "Redshift Estimation and Constraints on Intergalactic and Interstellar Media from Dispersion and Scattering of Fast Radio Bursts",
-   "authors": [
-    "Cordes, J. M.",
-    "Ocker, Stella Koch",
-    "Chatterjee, Shami"
-   ],
-   "n_authors": 3,
-   "pub": "The Astrophysical Journal",
-   "year": "2022",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2020ApJ...888..105Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2022-06-05"
-  },
-  {
    "key": "arXiv:2204.12334",
    "bibcode": "2022ApJ...931..109N",
    "arxiv": "2204.12334",
@@ -12826,6 +12801,31 @@
    "self": false,
    "cited": [
     "2018PASJ...70L...7N"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2022-06-05"
+  },
+  {
+   "key": "arXiv:2108.01172",
+   "bibcode": "2022ApJ...931...88C",
+   "arxiv": "2108.01172",
+   "doi": "10.3847/1538-4357/ac6873",
+   "title": "Redshift Estimation and Constraints on Intergalactic and Interstellar Media from Dispersion and Scattering of Fast Radio Bursts",
+   "authors": [
+    "Cordes, J. M.",
+    "Ocker, Stella Koch",
+    "Chatterjee, Shami"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "year": "2022",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2020ApJ...888..105Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -13839,6 +13839,30 @@
    "entry_date": "2021-02-28"
   },
   {
+   "key": "arXiv:2101.06908",
+   "bibcode": "2021MNRAS.502.2482S",
+   "arxiv": "2101.06908",
+   "doi": "10.1093/mnras/stab153",
+   "title": "Precessing magnetars as central engines in short gamma-ray bursts",
+   "authors": [
+    "Suvorov, A. G.",
+    "Kokkotas, K. D."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2021",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2020arXiv201007796Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2021-02-14"
+  },
+  {
    "key": "arXiv:2010.01560",
    "bibcode": "2021MNRAS.502.2615T",
    "arxiv": "2010.01560",
@@ -13858,30 +13882,6 @@
    "self": false,
    "cited": [
     "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2021-02-14"
-  },
-  {
-   "key": "arXiv:2101.06908",
-   "bibcode": "2021MNRAS.502.2482S",
-   "arxiv": "2101.06908",
-   "doi": "10.1093/mnras/stab153",
-   "title": "Precessing magnetars as central engines in short gamma-ray bursts",
-   "authors": [
-    "Suvorov, A. G.",
-    "Kokkotas, K. D."
-   ],
-   "n_authors": 2,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2021",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2020arXiv201007796Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -14372,30 +14372,6 @@
    "entry_date": "2020-10-11"
   },
   {
-   "key": "2020ApJ...901..130Z",
-   "bibcode": "2020ApJ...901..130Z",
-   "arxiv": null,
-   "doi": "10.3847/1538-4357/abb091",
-   "title": "Combinations of Standard Pings and Standard Candles: An Effective and Hubble Constant-free Probe of Dark Energy Evolution",
-   "authors": [
-    "Zhang, Lei",
-    "Li, Zhengxiang"
-   ],
-   "n_authors": 2,
-   "pub": "The Astrophysical Journal",
-   "year": "2020",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2020-10-04"
-  },
-  {
    "key": "arXiv:2003.12581",
    "bibcode": "2020MNRAS.498.1973L",
    "arxiv": "2003.12581",
@@ -14414,6 +14390,30 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2020-10-04"
+  },
+  {
+   "key": "2020ApJ...901..130Z",
+   "bibcode": "2020ApJ...901..130Z",
+   "arxiv": null,
+   "doi": "10.3847/1538-4357/abb091",
+   "title": "Combinations of Standard Pings and Standard Candles: An Effective and Hubble Constant-free Probe of Dark Energy Evolution",
+   "authors": [
+    "Zhang, Lei",
+    "Li, Zhengxiang"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "year": "2020",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -14858,30 +14858,6 @@
    "entry_date": "2020-05-17"
   },
   {
-   "key": "arXiv:2002.02553",
-   "bibcode": "2020ApJ...893L..31Y",
-   "arxiv": "2002.02553",
-   "doi": "10.3847/2041-8213/ab800f",
-   "title": "Orbit-induced Spin Precession as a Possible Origin for Periodicity in Periodically Repeating Fast Radio Bursts",
-   "authors": [
-    "Yang, Huan",
-    "Zou, Yuan-Chuan"
-   ],
-   "n_authors": 2,
-   "pub": "The Astrophysical Journal Letters",
-   "year": "2020",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2020-05-07"
-  },
-  {
    "key": "arXiv:2002.08297",
    "bibcode": "2020ApJ...893L..26I",
    "arxiv": "2002.08297",
@@ -14899,6 +14875,30 @@
    "self": false,
    "cited": [
     "2019MNRAS.483.4175Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2020-05-07"
+  },
+  {
+   "key": "arXiv:2002.02553",
+   "bibcode": "2020ApJ...893L..31Y",
+   "arxiv": "2002.02553",
+   "doi": "10.3847/2041-8213/ab800f",
+   "title": "Orbit-induced Spin Precession as a Possible Origin for Periodicity in Periodically Repeating Fast Radio Bursts",
+   "authors": [
+    "Yang, Huan",
+    "Zou, Yuan-Chuan"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "year": "2020",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -15826,6 +15826,29 @@
    "entry_date": "2019-08-11"
   },
   {
+   "key": "2019ApJ...880..131L",
+   "bibcode": "2019ApJ...880..131L",
+   "arxiv": null,
+   "doi": "10.3847/1538-4357/ab29f0",
+   "title": "A Star-forming Galaxy in the Localization Region of FRB 110214",
+   "authors": [
+    "Lee, Chien-Hsiu"
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "year": "2019",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2019-08-11"
+  },
+  {
    "key": "arXiv:1808.04822",
    "bibcode": "2019PhRvD.100d3001P",
    "arxiv": "1808.04822",
@@ -15843,29 +15866,6 @@
    "self": false,
    "cited": [
     "2018PASJ...70...39Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2019-08-11"
-  },
-  {
-   "key": "2019ApJ...880..131L",
-   "bibcode": "2019ApJ...880..131L",
-   "arxiv": null,
-   "doi": "10.3847/1538-4357/ab29f0",
-   "title": "A Star-forming Galaxy in the Localization Region of FRB 110214",
-   "authors": [
-    "Lee, Chien-Hsiu"
-   ],
-   "n_authors": 1,
-   "pub": "The Astrophysical Journal",
-   "year": "2019",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -22204,7 +22204,10 @@
   "2611.31805": "done",
   "2611.39700": "pending",
   "2611.37042": "pending",
-  "2612.02756": "pending"
+  "2612.02756": "pending",
+  "2612.04749": "pending",
+  "2612.03079": "pending",
+  "2612.01834": "pending"
  },
  "baseline_date": "2026-11-24",
  "my_papers": [
@@ -22505,7 +22508,7 @@
    "pub": "The Astrophysical Journal",
    "arxiv": "1909.00849",
    "refereed": true,
-   "citation_count": 138,
+   "citation_count": 140,
    "new_30d": 5
   },
   {
@@ -22599,5 +22602,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-04T13:34:27+00:00"
+ "updated": "2026-12-05T00:20:28+00:00"
 }
