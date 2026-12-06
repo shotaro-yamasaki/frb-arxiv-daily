@@ -115,7 +115,9 @@
    "journal": true,
    "refereed": false,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2016Natur.530..453K"
+   ],
    "first_seen": "2026-12-06",
    "baseline": false,
    "journal_seen": null,
@@ -138,7 +140,9 @@
    "journal": true,
    "refereed": false,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2016Natur.530..453K"
+   ],
    "first_seen": "2026-12-06",
    "baseline": false,
    "journal_seen": null,
@@ -4974,38 +4978,6 @@
    "entry_date": "2026-01-18"
   },
   {
-   "key": "arXiv:2512.03591",
-   "bibcode": "2026ApJ...996....4Z",
-   "arxiv": "2512.03591",
-   "doi": "10.3847/1538-4357/ae20f6",
-   "title": "Statistical and Temporal Analysis of Multicomponent Burst Clusters from the Repeating FRB 20190520B",
-   "authors": [
-    "Zhang, Jia-heng",
-    "Niu, Chen-Hui",
-    "Zhu, Yu-hao",
-    "Li, Di",
-    "Wang, Yu",
-    "Wang, Wei-yang",
-    "Feng, Yi",
-    "Li, Xin-ming",
-    "Niu, Jia-rui",
-    "Wang, Pei"
-   ],
-   "n_authors": 13,
-   "pub": "The Astrophysical Journal",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-01-18"
-  },
-  {
    "key": "arXiv:2509.05174",
    "bibcode": "2026ApJ...996L..16M",
    "arxiv": "2509.05174",
@@ -5031,6 +5003,38 @@
    "self": false,
    "cited": [
     "2026ApJ...997L...6Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-01-18"
+  },
+  {
+   "key": "arXiv:2512.03591",
+   "bibcode": "2026ApJ...996....4Z",
+   "arxiv": "2512.03591",
+   "doi": "10.3847/1538-4357/ae20f6",
+   "title": "Statistical and Temporal Analysis of Multicomponent Burst Clusters from the Repeating FRB 20190520B",
+   "authors": [
+    "Zhang, Jia-heng",
+    "Niu, Chen-Hui",
+    "Zhu, Yu-hao",
+    "Li, Di",
+    "Wang, Yu",
+    "Wang, Wei-yang",
+    "Feng, Yi",
+    "Li, Xin-ming",
+    "Niu, Jia-rui",
+    "Wang, Pei"
+   ],
+   "n_authors": 13,
+   "pub": "The Astrophysical Journal",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.52711158Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -8849,33 +8853,6 @@
    "entry_date": "2024-12-01"
   },
   {
-   "key": "arXiv:2410.03167",
-   "bibcode": "2024ApJ...976...52Z",
-   "arxiv": "2410.03167",
-   "doi": "10.3847/1538-4357/ad83ba",
-   "title": "Identifying the Origin of Fast Radio Burst─Associated X-Ray Bursts with X-Ray Polarization",
-   "authors": [
-    "Zhong, Shu-Qing",
-    "Li, Long",
-    "Zhang, Biao",
-    "Dai, Zi-Gao"
-   ],
-   "n_authors": 4,
-   "pub": "The Astrophysical Journal",
-   "year": "2024",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2020MNRAS.498..484Y",
-    "2022MNRAS.511.3138Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2024-12-01"
-  },
-  {
    "key": "arXiv:2307.05261",
    "bibcode": "2024ApJ...975...75L",
    "arxiv": "2307.05261",
@@ -8901,6 +8878,33 @@
    "self": false,
    "cited": [
     "2022PASP..134i4106L"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2024-12-01"
+  },
+  {
+   "key": "arXiv:2410.03167",
+   "bibcode": "2024ApJ...976...52Z",
+   "arxiv": "2410.03167",
+   "doi": "10.3847/1538-4357/ad83ba",
+   "title": "Identifying the Origin of Fast Radio Burst─Associated X-Ray Bursts with X-Ray Polarization",
+   "authors": [
+    "Zhong, Shu-Qing",
+    "Li, Long",
+    "Zhang, Biao",
+    "Dai, Zi-Gao"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "year": "2024",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2020MNRAS.498..484Y",
+    "2022MNRAS.511.3138Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -11457,31 +11461,6 @@
    "entry_date": "2023-11-26"
   },
   {
-   "key": "arXiv:2310.07144",
-   "bibcode": "2023ApJ...958...78Q",
-   "arxiv": "2310.07144",
-   "doi": "10.3847/1538-4357/ad003f",
-   "title": "Rotating Vector Model and Radius-to-frequency Mapping in the Presence of a Multipole Magnetic Field",
-   "authors": [
-    "Qiu, J. L.",
-    "Tong, H.",
-    "Wang, H. G."
-   ],
-   "n_authors": 3,
-   "pub": "The Astrophysical Journal",
-   "year": "2023",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2022MNRAS.512.3189Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2023-11-19"
-  },
-  {
    "key": "arXiv:2307.03766",
    "bibcode": "2023ApJ...958...66E",
    "arxiv": "2307.03766",
@@ -11507,6 +11486,31 @@
    "self": false,
    "cited": [
     "2022PASP..134i4106L"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2023-11-19"
+  },
+  {
+   "key": "arXiv:2310.07144",
+   "bibcode": "2023ApJ...958...78Q",
+   "arxiv": "2310.07144",
+   "doi": "10.3847/1538-4357/ad003f",
+   "title": "Rotating Vector Model and Radius-to-frequency Mapping in the Presence of a Multipole Magnetic Field",
+   "authors": [
+    "Qiu, J. L.",
+    "Tong, H.",
+    "Wang, H. G."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "year": "2023",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2022MNRAS.512.3189Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -11738,6 +11742,31 @@
    "entry_date": "2023-10-08"
   },
   {
+   "key": "arXiv:2308.06994",
+   "bibcode": "2023ApJ...956...12I",
+   "arxiv": "2308.06994",
+   "doi": "10.3847/1538-4357/acefcd",
+   "title": "Hybrid Emission Modeling of GRB 221009A: Shedding Light on TeV Emission Origins in Long GRBs",
+   "authors": [
+    "Isravel, Hebzibha",
+    "Bégué, Damien",
+    "Pe'er, Asaf"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "year": "2023",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2022MNRAS.512.2142Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2023-10-08"
+  },
+  {
    "key": "arXiv:2305.13624",
    "bibcode": "2023ApJ...956...40F",
    "arxiv": "2305.13624",
@@ -11763,31 +11792,6 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2023-10-08"
-  },
-  {
-   "key": "arXiv:2308.06994",
-   "bibcode": "2023ApJ...956...12I",
-   "arxiv": "2308.06994",
-   "doi": "10.3847/1538-4357/acefcd",
-   "title": "Hybrid Emission Modeling of GRB 221009A: Shedding Light on TeV Emission Origins in Long GRBs",
-   "authors": [
-    "Isravel, Hebzibha",
-    "Bégué, Damien",
-    "Pe'er, Asaf"
-   ],
-   "n_authors": 3,
-   "pub": "The Astrophysical Journal",
-   "year": "2023",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2022MNRAS.512.2142Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -12581,30 +12585,6 @@
    "entry_date": "2023-04-02"
   },
   {
-   "key": "arXiv:2209.04455",
-   "bibcode": "2023ApJ...945...87W",
-   "arxiv": "2209.04455",
-   "doi": "10.3847/1538-4357/acbc7d",
-   "title": "A Measurement of Circumgalactic Gas around Nearby Galaxies Using Fast Radio Bursts",
-   "authors": [
-    "Wu, Xiaohan",
-    "McQuinn, Matthew"
-   ],
-   "n_authors": 2,
-   "pub": "The Astrophysical Journal",
-   "year": "2023",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2022PASP..134i4106L"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2023-03-12"
-  },
-  {
    "key": "arXiv:2208.13987",
    "bibcode": "2023JHEAp..37...51S",
    "arxiv": "2208.13987",
@@ -12627,6 +12607,30 @@
    "self": false,
    "cited": [
     "2022MNRAS.512.2142Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2023-03-12"
+  },
+  {
+   "key": "arXiv:2209.04455",
+   "bibcode": "2023ApJ...945...87W",
+   "arxiv": "2209.04455",
+   "doi": "10.3847/1538-4357/acbc7d",
+   "title": "A Measurement of Circumgalactic Gas around Nearby Galaxies Using Fast Radio Bursts",
+   "authors": [
+    "Wu, Xiaohan",
+    "McQuinn, Matthew"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "year": "2023",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2022PASP..134i4106L"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -23132,7 +23136,7 @@
    "pub": "The Astrophysical Journal",
    "arxiv": "1909.00849",
    "refereed": true,
-   "citation_count": 140,
+   "citation_count": 138,
    "new_30d": 5
   },
   {
@@ -23183,7 +23187,7 @@
    "arxiv": "1602.07477",
    "refereed": true,
    "citation_count": 283,
-   "new_30d": 23
+   "new_30d": 25
   },
   {
    "bibcode": "2016MNRAS.460.2875Y",
@@ -23226,5 +23230,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-06T11:20:28+00:00"
+ "updated": "2026-12-06T12:20:29+00:00"
 }
