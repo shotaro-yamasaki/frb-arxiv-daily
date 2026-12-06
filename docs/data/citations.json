@@ -36,7 +36,9 @@
    "journal": true,
    "refereed": true,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2016Natur.530..453K"
+   ],
    "first_seen": "2026-12-06",
    "baseline": false,
    "journal_seen": null,
@@ -269,7 +271,9 @@
    "journal": true,
    "refereed": false,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2016Natur.530..453K"
+   ],
    "first_seen": "2026-12-06",
    "baseline": false,
    "journal_seen": null,
@@ -290,7 +294,9 @@
    "journal": true,
    "refereed": true,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2016Natur.530..453K"
+   ],
    "first_seen": "2026-12-06",
    "baseline": false,
    "journal_seen": null,
@@ -311,7 +317,9 @@
    "journal": true,
    "refereed": true,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2016Natur.530..453K"
+   ],
    "first_seen": "2026-12-06",
    "baseline": false,
    "journal_seen": null,
@@ -383,7 +391,9 @@
    "journal": true,
    "refereed": false,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2016Natur.530..453K"
+   ],
    "first_seen": "2026-12-06",
    "baseline": false,
    "journal_seen": null,
@@ -453,7 +463,9 @@
    "journal": true,
    "refereed": true,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2016Natur.530..453K"
+   ],
    "first_seen": "2026-12-06",
    "baseline": false,
    "journal_seen": null,
@@ -474,7 +486,9 @@
    "journal": true,
    "refereed": true,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2016Natur.530..453K"
+   ],
    "first_seen": "2026-12-06",
    "baseline": false,
    "journal_seen": null,
@@ -495,7 +509,9 @@
    "journal": true,
    "refereed": true,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2016Natur.530..453K"
+   ],
    "first_seen": "2026-12-06",
    "baseline": false,
    "journal_seen": null,
@@ -1659,29 +1675,6 @@
    "entry_date": "2026-10-09"
   },
   {
-   "key": "arXiv:2508.04040",
-   "bibcode": "2025PhRvD.112k2013A",
-   "arxiv": "2508.04040",
-   "doi": "10.1103/2v9j-ncf4",
-   "title": "Benchmarks and applications of the nuclear deexcitation event generator NucDeEx",
-   "authors": [
-    "Abe, Seisho"
-   ],
-   "n_authors": 1,
-   "pub": "Physical Review D",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-08"
-  },
-  {
    "key": "arXiv:2508.18110",
    "bibcode": "2025PhRvC.112f4614M",
    "arxiv": "2508.18110",
@@ -1701,6 +1694,29 @@
    ],
    "n_authors": 267,
    "pub": "Physical Review C",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024NIMPA106569480A"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-10-08"
+  },
+  {
+   "key": "arXiv:2508.04040",
+   "bibcode": "2025PhRvD.112k2013A",
+   "arxiv": "2508.04040",
+   "doi": "10.1103/2v9j-ncf4",
+   "title": "Benchmarks and applications of the nuclear deexcitation event generator NucDeEx",
+   "authors": [
+    "Abe, Seisho"
+   ],
+   "n_authors": 1,
+   "pub": "Physical Review D",
    "year": "2025",
    "journal": true,
    "refereed": true,
@@ -14970,6 +14986,30 @@
    "entry_date": "2020-10-11"
   },
   {
+   "key": "2020ApJ...901..130Z",
+   "bibcode": "2020ApJ...901..130Z",
+   "arxiv": null,
+   "doi": "10.3847/1538-4357/abb091",
+   "title": "Combinations of Standard Pings and Standard Candles: An Effective and Hubble Constant-free Probe of Dark Energy Evolution",
+   "authors": [
+    "Zhang, Lei",
+    "Li, Zhengxiang"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "year": "2020",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2020-10-04"
+  },
+  {
    "key": "arXiv:2003.12581",
    "bibcode": "2020MNRAS.498.1973L",
    "arxiv": "2003.12581",
@@ -14988,30 +15028,6 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2020-10-04"
-  },
-  {
-   "key": "2020ApJ...901..130Z",
-   "bibcode": "2020ApJ...901..130Z",
-   "arxiv": null,
-   "doi": "10.3847/1538-4357/abb091",
-   "title": "Combinations of Standard Pings and Standard Candles: An Effective and Hubble Constant-free Probe of Dark Energy Evolution",
-   "authors": [
-    "Zhang, Lei",
-    "Li, Zhengxiang"
-   ],
-   "n_authors": 2,
-   "pub": "The Astrophysical Journal",
-   "year": "2020",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -15481,30 +15497,6 @@
    "entry_date": "2020-05-07"
   },
   {
-   "key": "arXiv:2002.08297",
-   "bibcode": "2020ApJ...893L..26I",
-   "arxiv": "2002.08297",
-   "doi": "10.3847/2041-8213/ab83fb",
-   "title": "A Binary Comb Model for Periodic Fast Radio Bursts",
-   "authors": [
-    "Ioka, Kunihito",
-    "Zhang, Bing"
-   ],
-   "n_authors": 2,
-   "pub": "The Astrophysical Journal Letters",
-   "year": "2020",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2019MNRAS.483.4175Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2020-05-07"
-  },
-  {
    "key": "arXiv:2002.02553",
    "bibcode": "2020ApJ...893L..31Y",
    "arxiv": "2002.02553",
@@ -15522,6 +15514,30 @@
    "self": false,
    "cited": [
     "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2020-05-07"
+  },
+  {
+   "key": "arXiv:2002.08297",
+   "bibcode": "2020ApJ...893L..26I",
+   "arxiv": "2002.08297",
+   "doi": "10.3847/2041-8213/ab83fb",
+   "title": "A Binary Comb Model for Periodic Fast Radio Bursts",
+   "authors": [
+    "Ioka, Kunihito",
+    "Zhang, Bing"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "year": "2020",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2019MNRAS.483.4175Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -15955,29 +15971,6 @@
    "entry_date": "2019-11-10"
   },
   {
-   "key": "arXiv:1811.00899",
-   "bibcode": "2018NatAs...2..865K",
-   "arxiv": "1811.00899",
-   "doi": "10.1038/s41550-018-0603-0",
-   "title": "The future of fast radio burst science",
-   "authors": [
-    "Keane, E. F."
-   ],
-   "n_authors": 1,
-   "pub": "Nature Astronomy",
-   "year": "2018",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2019-11-03"
-  },
-  {
    "key": "arXiv:1811.00195",
    "bibcode": "2018NatAs...2..860L",
    "arxiv": "1811.00195",
@@ -15994,6 +15987,29 @@
    "self": false,
    "cited": [
     "2018PASJ...70...39Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2019-11-03"
+  },
+  {
+   "key": "arXiv:1811.00899",
+   "bibcode": "2018NatAs...2..865K",
+   "arxiv": "1811.00899",
+   "doi": "10.1038/s41550-018-0603-0",
+   "title": "The future of fast radio burst science",
+   "authors": [
+    "Keane, E. F."
+   ],
+   "n_authors": 1,
+   "pub": "Nature Astronomy",
+   "year": "2018",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -16425,29 +16441,6 @@
    "entry_date": "2019-08-11"
   },
   {
-   "key": "2019ApJ...880..131L",
-   "bibcode": "2019ApJ...880..131L",
-   "arxiv": null,
-   "doi": "10.3847/1538-4357/ab29f0",
-   "title": "A Star-forming Galaxy in the Localization Region of FRB 110214",
-   "authors": [
-    "Lee, Chien-Hsiu"
-   ],
-   "n_authors": 1,
-   "pub": "The Astrophysical Journal",
-   "year": "2019",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2019-08-11"
-  },
-  {
    "key": "arXiv:1808.04822",
    "bibcode": "2019PhRvD.100d3001P",
    "arxiv": "1808.04822",
@@ -16465,6 +16458,29 @@
    "self": false,
    "cited": [
     "2018PASJ...70...39Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2019-08-11"
+  },
+  {
+   "key": "2019ApJ...880..131L",
+   "bibcode": "2019ApJ...880..131L",
+   "arxiv": null,
+   "doi": "10.3847/1538-4357/ab29f0",
+   "title": "A Star-forming Galaxy in the Localization Region of FRB 110214",
+   "authors": [
+    "Lee, Chien-Hsiu"
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "year": "2019",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -23159,7 +23175,7 @@
    "arxiv": "1602.07477",
    "refereed": true,
    "citation_count": 283,
-   "new_30d": 11
+   "new_30d": 19
   },
   {
    "bibcode": "2016MNRAS.460.2875Y",
@@ -23202,5 +23218,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-06T07:20:25+00:00"
+ "updated": "2026-12-06T07:46:40+00:00"
 }
