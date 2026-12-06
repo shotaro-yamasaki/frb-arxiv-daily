@@ -15343,6 +15343,7 @@
    "refereed": true,
    "self": false,
    "cited": [
+    "2016Natur.530..453K",
     "2018PASJ...70...39Y"
    ],
    "first_seen": "2026-11-24",
@@ -15683,36 +15684,6 @@
    "entry_date": "2019-09-15"
   },
   {
-   "key": "arXiv:1907.00583",
-   "bibcode": "2019ApJ...882L..13X",
-   "arxiv": "1907.00583",
-   "doi": "10.3847/2041-8213/ab3c5f",
-   "title": "Limits on the Weak Equivalence Principle and Photon Mass with FRB 121102 Subpulses",
-   "authors": [
-    "Xing, Nan",
-    "Gao, He",
-    "Wei, Jun-Jie",
-    "Li, Zhengxiang",
-    "Wang, Weiyang",
-    "Zhang, Bing",
-    "Wu, Xue-Feng",
-    "Mészáros, Peter"
-   ],
-   "n_authors": 8,
-   "pub": "The Astrophysical Journal Letters",
-   "year": "2019",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2019-09-08"
-  },
-  {
    "key": "arXiv:1907.08386",
    "bibcode": "2019ApJ...882..100G",
    "arxiv": "1907.08386",
@@ -15737,6 +15708,36 @@
    "self": false,
    "cited": [
     "2016MNRAS.460.2875Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2019-09-08"
+  },
+  {
+   "key": "arXiv:1907.00583",
+   "bibcode": "2019ApJ...882L..13X",
+   "arxiv": "1907.00583",
+   "doi": "10.3847/2041-8213/ab3c5f",
+   "title": "Limits on the Weak Equivalence Principle and Photon Mass with FRB 121102 Subpulses",
+   "authors": [
+    "Xing, Nan",
+    "Gao, He",
+    "Wei, Jun-Jie",
+    "Li, Zhengxiang",
+    "Wang, Weiyang",
+    "Zhang, Bing",
+    "Wu, Xue-Feng",
+    "Mészáros, Peter"
+   ],
+   "n_authors": 8,
+   "pub": "The Astrophysical Journal Letters",
+   "year": "2019",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -16007,7 +16008,8 @@
    "refereed": true,
    "self": false,
    "cited": [
-    "2016MNRAS.460.2875Y"
+    "2016MNRAS.460.2875Y",
+    "2016Natur.530..453K"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -16095,6 +16097,38 @@
    "entry_date": "2019-05-26"
   },
   {
+   "key": "arXiv:1811.10748",
+   "bibcode": "2019ApJ...876L..23H",
+   "arxiv": "1811.10748",
+   "doi": "10.3847/2041-8213/ab13ae",
+   "title": "FRB 121102 Bursts Show Complex Time-Frequency Structure",
+   "authors": [
+    "Hessels, J. W. T.",
+    "Spitler, L. G.",
+    "Seymour, A. D.",
+    "Cordes, J. M.",
+    "Michilli, D.",
+    "Lynch, R. S.",
+    "Gourdji, K.",
+    "Archibald, A. M.",
+    "Bassa, C. G.",
+    "Bower, G. C."
+   ],
+   "n_authors": 26,
+   "pub": "The Astrophysical Journal Letters",
+   "year": "2019",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2019-05-26"
+  },
+  {
    "key": "arXiv:1904.08927",
    "bibcode": "2019ApJ...876..146L",
    "arxiv": "1904.08927",
@@ -16136,38 +16170,6 @@
    ],
    "n_authors": 4,
    "pub": "Astronomy and Astrophysics",
-   "year": "2019",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2019-05-26"
-  },
-  {
-   "key": "arXiv:1811.10748",
-   "bibcode": "2019ApJ...876L..23H",
-   "arxiv": "1811.10748",
-   "doi": "10.3847/2041-8213/ab13ae",
-   "title": "FRB 121102 Bursts Show Complex Time-Frequency Structure",
-   "authors": [
-    "Hessels, J. W. T.",
-    "Spitler, L. G.",
-    "Seymour, A. D.",
-    "Cordes, J. M.",
-    "Michilli, D.",
-    "Lynch, R. S.",
-    "Gourdji, K.",
-    "Archibald, A. M.",
-    "Bassa, C. G.",
-    "Bower, G. C."
-   ],
-   "n_authors": 26,
-   "pub": "The Astrophysical Journal Letters",
    "year": "2019",
    "journal": true,
    "refereed": true,
@@ -16755,6 +16757,32 @@
    "entry_date": "2018-09-30"
   },
   {
+   "key": "arXiv:1808.09929",
+   "bibcode": "2018MNRAS.481.2320L",
+   "arxiv": "1808.09929",
+   "doi": "10.1093/mnras/sty2364",
+   "title": "On the normalized FRB luminosity function",
+   "authors": [
+    "Luo, Rui",
+    "Lee, Kejia",
+    "Lorimer, Duncan R.",
+    "Zhang, Bing"
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2018",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2018-09-23"
+  },
+  {
    "key": "arXiv:1808.07809",
    "bibcode": "2018MNRAS.481.2612F",
    "arxiv": "1808.07809",
@@ -16772,32 +16800,6 @@
     "Rajwade, Kaustubh"
    ],
    "n_authors": 9,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2018",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2018-09-23"
-  },
-  {
-   "key": "arXiv:1808.09929",
-   "bibcode": "2018MNRAS.481.2320L",
-   "arxiv": "1808.09929",
-   "doi": "10.1093/mnras/sty2364",
-   "title": "On the normalized FRB luminosity function",
-   "authors": [
-    "Luo, Rui",
-    "Lee, Kejia",
-    "Lorimer, Duncan R.",
-    "Zhang, Bing"
-   ],
-   "n_authors": 4,
    "pub": "Monthly Notices of the Royal Astronomical Society",
    "year": "2018",
    "journal": true,
@@ -16885,19 +16887,16 @@
    "entry_date": "2018-07-29"
   },
   {
-   "key": "arXiv:1806.03441",
-   "bibcode": "2018ApJ...861..147P",
-   "arxiv": "1806.03441",
-   "doi": "10.3847/1538-4357/aacb33",
-   "title": "Constraining the Environmental Properties of FRB 131104 Using the Unified Dynamical Afterglow Model",
+   "key": "arXiv:1804.01104",
+   "bibcode": "2018ApJ...861..150P",
+   "arxiv": "1804.01104",
+   "doi": "10.3847/1538-4357/aac9bc",
+   "title": "The Dispersion and Rotation Measure of Supernova Remnants and Magnetized Stellar Winds: Application to Fast Radio Bursts",
    "authors": [
-    "Peng, Zong-Kai",
-    "Wang, Shan-Qin",
-    "Liu, Liang-Duan",
-    "Dai, Zi-Gao",
-    "Yu, Hai"
+    "Piro, Anthony L.",
+    "Gaensler, B. M."
    ],
-   "n_authors": 5,
+   "n_authors": 2,
    "pub": "The Astrophysical Journal",
    "year": "2018",
    "journal": true,
@@ -16912,16 +16911,19 @@
    "entry_date": "2018-07-22"
   },
   {
-   "key": "arXiv:1804.01104",
-   "bibcode": "2018ApJ...861..150P",
-   "arxiv": "1804.01104",
-   "doi": "10.3847/1538-4357/aac9bc",
-   "title": "The Dispersion and Rotation Measure of Supernova Remnants and Magnetized Stellar Winds: Application to Fast Radio Bursts",
+   "key": "arXiv:1806.03441",
+   "bibcode": "2018ApJ...861..147P",
+   "arxiv": "1806.03441",
+   "doi": "10.3847/1538-4357/aacb33",
+   "title": "Constraining the Environmental Properties of FRB 131104 Using the Unified Dynamical Afterglow Model",
    "authors": [
-    "Piro, Anthony L.",
-    "Gaensler, B. M."
+    "Peng, Zong-Kai",
+    "Wang, Shan-Qin",
+    "Liu, Liang-Duan",
+    "Dai, Zi-Gao",
+    "Yu, Hai"
    ],
-   "n_authors": 2,
+   "n_authors": 5,
    "pub": "The Astrophysical Journal",
    "year": "2018",
    "journal": true,
@@ -17470,30 +17472,6 @@
    "entry_date": "2018-01-08"
   },
   {
-   "key": "arXiv:1709.08012",
-   "bibcode": "2018MNRAS.473.1570Y",
-   "arxiv": "1709.08012",
-   "doi": "10.1093/mnras/stx2462",
-   "title": "The variance of dispersion measure of high-redshift transient objects as a probe of ionized bubble size during reionization",
-   "authors": [
-    "Yoshiura, Shintaro",
-    "Takahashi, Keitaro"
-   ],
-   "n_authors": 2,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2018",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2018-01-07"
-  },
-  {
    "key": "arXiv:1706.04459",
    "bibcode": "2018MNRAS.473..116K",
    "arxiv": "1706.04459",
@@ -17512,6 +17490,30 @@
     "Tiburzi, C."
    ],
    "n_authors": 22,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2018",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2018-01-07"
+  },
+  {
+   "key": "arXiv:1709.08012",
+   "bibcode": "2018MNRAS.473.1570Y",
+   "arxiv": "1709.08012",
+   "doi": "10.1093/mnras/stx2462",
+   "title": "The variance of dispersion measure of high-redshift transient objects as a probe of ionized bubble size during reionization",
+   "authors": [
+    "Yoshiura, Shintaro",
+    "Takahashi, Keitaro"
+   ],
+   "n_authors": 2,
    "pub": "Monthly Notices of the Royal Astronomical Society",
    "year": "2018",
    "journal": true,
@@ -18589,32 +18591,6 @@
    "entry_date": "2017-02-28"
   },
   {
-   "key": "arXiv:1608.07675",
-   "bibcode": "2017RAA....17...13W",
-   "arxiv": "1608.07675",
-   "doi": "10.1088/1674-4527/17/2/13",
-   "title": "New limits on the photon mass with radio pulsars in the Magellanic clouds",
-   "authors": [
-    "Wei, Jun-Jie",
-    "Zhang, Er-Kang",
-    "Zhang, Song-Bo",
-    "Wu, Xue-Feng"
-   ],
-   "n_authors": 4,
-   "pub": "Research in Astronomy and Astrophysics",
-   "year": "2017",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2017-02-28"
-  },
-  {
    "key": "arXiv:1609.00929",
    "bibcode": "2017MNRAS.465.2286R",
    "arxiv": "1609.00929",
@@ -18671,6 +18647,55 @@
    "entry_date": "2017-02-28"
   },
   {
+   "key": "arXiv:1608.07675",
+   "bibcode": "2017RAA....17...13W",
+   "arxiv": "1608.07675",
+   "doi": "10.1088/1674-4527/17/2/13",
+   "title": "New limits on the photon mass with radio pulsars in the Magellanic clouds",
+   "authors": [
+    "Wei, Jun-Jie",
+    "Zhang, Er-Kang",
+    "Zhang, Song-Bo",
+    "Wu, Xue-Feng"
+   ],
+   "n_authors": 4,
+   "pub": "Research in Astronomy and Astrophysics",
+   "year": "2017",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2017-02-28"
+  },
+  {
+   "key": "arXiv:1609.04815",
+   "bibcode": "2017MNRAS.465L..30G",
+   "arxiv": "1609.04815",
+   "doi": "10.1093/mnrasl/slw202",
+   "title": "Synchrotron masers and fast radio bursts",
+   "authors": [
+    "Ghisellini, G."
+   ],
+   "n_authors": 1,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2017",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2017-02-19"
+  },
+  {
    "key": "arXiv:1701.04538",
    "bibcode": "2017ApJS..228...21C",
    "arxiv": "1701.04538",
@@ -18690,29 +18715,6 @@
    ],
    "n_authors": 12,
    "pub": "The Astrophysical Journal Supplement Series",
-   "year": "2017",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2017-02-19"
-  },
-  {
-   "key": "arXiv:1609.04815",
-   "bibcode": "2017MNRAS.465L..30G",
-   "arxiv": "1609.04815",
-   "doi": "10.1093/mnrasl/slw202",
-   "title": "Synchrotron masers and fast radio bursts",
-   "authors": [
-    "Ghisellini, G."
-   ],
-   "n_authors": 1,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
    "year": "2017",
    "journal": true,
    "refereed": true,
@@ -19330,6 +19332,32 @@
    "entry_date": "2016-10-09"
   },
   {
+   "key": "arXiv:1603.08207",
+   "bibcode": "2016ApJ...829...27D",
+   "arxiv": "1603.08207",
+   "doi": "10.3847/0004-637X/829/1/27",
+   "title": "Repeating Fast Radio Bursts from Highly Magnetized Pulsars Traveling through Asteroid Belts",
+   "authors": [
+    "Dai, Z. G.",
+    "Wang, J. S.",
+    "Wu, X. F.",
+    "Huang, Y. F."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "year": "2016",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2016-09-25"
+  },
+  {
    "key": "arXiv:1609.01419",
    "bibcode": "2016A&A...593L..16G",
    "arxiv": "1609.01419",
@@ -19379,32 +19407,6 @@
    ],
    "n_authors": 13,
    "pub": "Publications of the Astronomical Society of Australia",
-   "year": "2016",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2016-09-25"
-  },
-  {
-   "key": "arXiv:1603.08207",
-   "bibcode": "2016ApJ...829...27D",
-   "arxiv": "1603.08207",
-   "doi": "10.3847/0004-637X/829/1/27",
-   "title": "Repeating Fast Radio Bursts from Highly Magnetized Pulsars Traveling through Asteroid Belts",
-   "authors": [
-    "Dai, Z. G.",
-    "Wang, J. S.",
-    "Wu, X. F.",
-    "Huang, Y. F."
-   ],
-   "n_authors": 4,
-   "pub": "The Astrophysical Journal",
    "year": "2016",
    "journal": true,
    "refereed": true,
@@ -19627,6 +19629,31 @@
    "entry_date": "2016-08-14"
   },
   {
+   "key": "arXiv:1604.03077",
+   "bibcode": "2016MNRAS.460.2875Y",
+   "arxiv": "1604.03077",
+   "doi": "10.1093/mnras/stw1206",
+   "title": "A blind search for prompt gamma-ray counterparts of fast radio bursts with Fermi-LAT data",
+   "authors": [
+    "Yamasaki, Shotaro",
+    "Totani, Tomonori",
+    "Kawanaka, Norita"
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2016",
+   "journal": true,
+   "refereed": true,
+   "self": true,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2016-08-14"
+  },
+  {
    "key": "arXiv:1605.06074",
    "bibcode": "2016MNRAS.460.3370C",
    "arxiv": "1605.06074",
@@ -19646,31 +19673,6 @@
    "journal": true,
    "refereed": true,
    "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2016-08-14"
-  },
-  {
-   "key": "arXiv:1604.03077",
-   "bibcode": "2016MNRAS.460.2875Y",
-   "arxiv": "1604.03077",
-   "doi": "10.1093/mnras/stw1206",
-   "title": "A blind search for prompt gamma-ray counterparts of fast radio bursts with Fermi-LAT data",
-   "authors": [
-    "Yamasaki, Shotaro",
-    "Totani, Tomonori",
-    "Kawanaka, Norita"
-   ],
-   "n_authors": 3,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2016",
-   "journal": true,
-   "refereed": true,
-   "self": true,
    "cited": [
     "2016Natur.530..453K"
    ],
@@ -19816,18 +19818,17 @@
    "entry_date": "2016-07-11"
   },
   {
-   "key": "arXiv:1603.08867",
-   "bibcode": "2016ApJ...825L..12C",
-   "arxiv": "1603.08867",
-   "doi": "10.3847/2041-8205/825/1/L12",
-   "title": "Gravitational-wave Constraints on the Progenitors of Fast Radio Bursts",
+   "key": "arXiv:1511.03615",
+   "bibcode": "2016MNRAS.460L..25M",
+   "arxiv": "1511.03615",
+   "doi": "10.1093/mnrasl/slw068",
+   "title": "Inferring the distances of fast radio bursts through associated 21-cm absorption",
    "authors": [
-    "Callister, Thomas",
-    "Kanner, Jonah",
-    "Weinstein, Alan"
+    "Margalit, Ben",
+    "Loeb, Abraham"
    ],
-   "n_authors": 3,
-   "pub": "The Astrophysical Journal Letters",
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
    "year": "2016",
    "journal": true,
    "refereed": true,
@@ -19841,17 +19842,18 @@
    "entry_date": "2016-07-10"
   },
   {
-   "key": "arXiv:1511.03615",
-   "bibcode": "2016MNRAS.460L..25M",
-   "arxiv": "1511.03615",
-   "doi": "10.1093/mnrasl/slw068",
-   "title": "Inferring the distances of fast radio bursts through associated 21-cm absorption",
+   "key": "arXiv:1603.08867",
+   "bibcode": "2016ApJ...825L..12C",
+   "arxiv": "1603.08867",
+   "doi": "10.3847/2041-8205/825/1/L12",
+   "title": "Gravitational-wave Constraints on the Progenitors of Fast Radio Bursts",
    "authors": [
-    "Margalit, Ben",
-    "Loeb, Abraham"
+    "Callister, Thomas",
+    "Kanner, Jonah",
+    "Weinstein, Alan"
    ],
-   "n_authors": 2,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
    "year": "2016",
    "journal": true,
    "refereed": true,
@@ -20047,33 +20049,6 @@
    "entry_date": "2016-06-05"
   },
   {
-   "key": "arXiv:1603.02014",
-   "bibcode": "2016ApJ...822L...7W",
-   "arxiv": "1603.02014",
-   "doi": "10.3847/2041-8205/822/1/L7",
-   "title": "Fast Radio Bursts from the Inspiral of Double Neutron Stars",
-   "authors": [
-    "Wang, Jie-Shuang",
-    "Yang, Yuan-Pei",
-    "Wu, Xue-Feng",
-    "Dai, Zi-Gao",
-    "Wang, Fa-Yin"
-   ],
-   "n_authors": 5,
-   "pub": "The Astrophysical Journal Letters",
-   "year": "2016",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2016-06-05"
-  },
-  {
    "key": "arXiv:1602.08086",
    "bibcode": "2016ApJ...822L..14Z",
    "arxiv": "1602.08086",
@@ -20108,6 +20083,33 @@
    ],
    "n_authors": 2,
    "pub": "Journal of Cosmology and Astroparticle Physics",
+   "year": "2016",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2016-06-05"
+  },
+  {
+   "key": "arXiv:1603.02014",
+   "bibcode": "2016ApJ...822L...7W",
+   "arxiv": "1603.02014",
+   "doi": "10.3847/2041-8205/822/1/L7",
+   "title": "Fast Radio Bursts from the Inspiral of Double Neutron Stars",
+   "authors": [
+    "Wang, Jie-Shuang",
+    "Yang, Yuan-Pei",
+    "Wu, Xue-Feng",
+    "Dai, Zi-Gao",
+    "Wang, Fa-Yin"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Letters",
    "year": "2016",
    "journal": true,
    "refereed": true,
@@ -22220,8 +22222,6 @@
   "2611.17805": "done",
   "2611.15099": "done",
   "2611.12860": "done",
-  "2611.08481": "done",
-  "2611.07832": "done",
   "2611.31069": "done",
   "2611.28334": "done",
   "2611.28251": "done",
@@ -22234,7 +22234,9 @@
   "2612.02756": "pending",
   "2612.04749": "pending",
   "2612.03079": "pending",
-  "2612.01834": "pending"
+  "2612.01834": "pending",
+  "2612.06282": "pending",
+  "2612.04112": "pending"
  },
  "baseline_date": "2026-11-24",
  "my_papers": [
@@ -22629,5 +22631,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-05T17:17:54+00:00"
+ "updated": "2026-12-06T00:20:26+00:00"
 }
