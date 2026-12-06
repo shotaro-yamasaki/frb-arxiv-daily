@@ -15,7 +15,9 @@
    "journal": true,
    "refereed": true,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2016Natur.530..453K"
+   ],
    "first_seen": "2026-12-06",
    "baseline": false,
    "journal_seen": null,
@@ -87,7 +89,9 @@
    "journal": true,
    "refereed": true,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2016Natur.530..453K"
+   ],
    "first_seen": "2026-12-06",
    "baseline": false,
    "journal_seen": null,
@@ -155,7 +159,9 @@
    "journal": true,
    "refereed": false,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2016Natur.530..453K"
+   ],
    "first_seen": "2026-12-06",
    "baseline": false,
    "journal_seen": null,
@@ -340,7 +346,9 @@
    "journal": true,
    "refereed": true,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2016Natur.530..453K"
+   ],
    "first_seen": "2026-12-06",
    "baseline": false,
    "journal_seen": null,
@@ -11730,31 +11738,6 @@
    "entry_date": "2023-10-08"
   },
   {
-   "key": "arXiv:2308.06994",
-   "bibcode": "2023ApJ...956...12I",
-   "arxiv": "2308.06994",
-   "doi": "10.3847/1538-4357/acefcd",
-   "title": "Hybrid Emission Modeling of GRB 221009A: Shedding Light on TeV Emission Origins in Long GRBs",
-   "authors": [
-    "Isravel, Hebzibha",
-    "Bégué, Damien",
-    "Pe'er, Asaf"
-   ],
-   "n_authors": 3,
-   "pub": "The Astrophysical Journal",
-   "year": "2023",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2022MNRAS.512.2142Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2023-10-08"
-  },
-  {
    "key": "arXiv:2305.13624",
    "bibcode": "2023ApJ...956...40F",
    "arxiv": "2305.13624",
@@ -11780,6 +11763,31 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2023-10-08"
+  },
+  {
+   "key": "arXiv:2308.06994",
+   "bibcode": "2023ApJ...956...12I",
+   "arxiv": "2308.06994",
+   "doi": "10.3847/1538-4357/acefcd",
+   "title": "Hybrid Emission Modeling of GRB 221009A: Shedding Light on TeV Emission Origins in Long GRBs",
+   "authors": [
+    "Isravel, Hebzibha",
+    "Bégué, Damien",
+    "Pe'er, Asaf"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "year": "2023",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2022MNRAS.512.2142Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -15497,30 +15505,6 @@
    "entry_date": "2020-05-07"
   },
   {
-   "key": "arXiv:2002.02553",
-   "bibcode": "2020ApJ...893L..31Y",
-   "arxiv": "2002.02553",
-   "doi": "10.3847/2041-8213/ab800f",
-   "title": "Orbit-induced Spin Precession as a Possible Origin for Periodicity in Periodically Repeating Fast Radio Bursts",
-   "authors": [
-    "Yang, Huan",
-    "Zou, Yuan-Chuan"
-   ],
-   "n_authors": 2,
-   "pub": "The Astrophysical Journal Letters",
-   "year": "2020",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2020-05-07"
-  },
-  {
    "key": "arXiv:2002.08297",
    "bibcode": "2020ApJ...893L..26I",
    "arxiv": "2002.08297",
@@ -15538,6 +15522,30 @@
    "self": false,
    "cited": [
     "2019MNRAS.483.4175Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2020-05-07"
+  },
+  {
+   "key": "arXiv:2002.02553",
+   "bibcode": "2020ApJ...893L..31Y",
+   "arxiv": "2002.02553",
+   "doi": "10.3847/2041-8213/ab800f",
+   "title": "Orbit-induced Spin Precession as a Possible Origin for Periodicity in Periodically Repeating Fast Radio Bursts",
+   "authors": [
+    "Yang, Huan",
+    "Zou, Yuan-Chuan"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "year": "2020",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -23175,7 +23183,7 @@
    "arxiv": "1602.07477",
    "refereed": true,
    "citation_count": 283,
-   "new_30d": 19
+   "new_30d": 23
   },
   {
    "bibcode": "2016MNRAS.460.2875Y",
@@ -23218,5 +23226,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-06T09:20:30+00:00"
+ "updated": "2026-12-06T10:20:28+00:00"
 }
