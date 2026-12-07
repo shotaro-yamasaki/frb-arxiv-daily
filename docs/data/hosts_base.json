@@ -1,7 +1,7 @@
 {
- "updated": "2026-11-25T12:53:58+00:00",
+ "updated": "2026-12-07T00:20:35+00:00",
  "source": "https://github.com/FRBs/FRB",
- "source_commit": "20e1aa5 2026-10-23",
+ "source_commit": "95501a2 2026-12-02",
  "hosts": [
   {
    "frb": "20121102A",
