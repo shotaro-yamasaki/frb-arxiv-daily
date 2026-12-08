@@ -1,6 +1,82 @@
 {
- "updated": "2026-12-08T01:20:23+00:00",
+ "updated": "2026-12-08T02:20:26+00:00",
  "papers": [
+  {
+   "id": "2612.08590",
+   "title": "Measuring the diffuse baryon fraction with a 3$\\times$2-point analysis of fast radio bursts, galaxies, and cosmic microwave background lensing",
+   "abstract": "Fast radio bursts (FRBs) provide a direct probe of the ionized baryons along cosmological sightlines through their dispersion measures (DMs). Cross-correlation between FRBs and tracers of large-scale structure offers an independent way to constrain $f_{\\mathrm{diffuse}}$, an effective fraction of cosmic baryons in the diffuse intergalactic and halo-associated gas. In this paper, we measure the angular cross-power spectrum between CHIME FRB DMs and DESI Legacy Imaging Surveys luminous red galaxies (LRGs) in three tomographic redshift bins. The high number density and redshift information of the LRG sample allow the foreground DM field to be densely traced and tomographically separated. We combine the DM-galaxy cross-spectrum with the galaxy auto-spectrum and the cross-spectrum between galaxies and CMB lensing in a 3$\\times$2-point analysis, which calibrates the halo occupation distribution and the matter clustering amplitude. We introduce baryon acoustic oscillation (BAO) data and the Big Bang nucleosynthesis (BBN) prior to reduce degeneracies with cosmological parameters. We measure the three angular power spectra using a catalog-based pseudo-$C_\\ell$ estimator, calculate their full joint Gaussian covariance, and model them under the Limber approximation. A joint eleven-parameter Markov chain Monte Carlo (MCMC) analysis over $70 \\leq \\ell < 731$ yields $f_{\\mathrm{diffuse}} = 0.614^{+0.423}_{-0.420}$. Our analysis provides a proof of concept for a multi-tracer framework that combines FRB DMs, galaxies, CMB lensing, BAO, and BBN information to reduce degeneracies and constrain the diffuse ionized baryon fraction. Uncertainties in host contributions and FRB redshift distributions remain key limitations.",
+   "authors": [
+    "Dao-Hong Zhai",
+    "F. Y. Wang",
+    "Z. G. Dai"
+   ],
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.HE"
+   ],
+   "primary_category": "astro-ph.CO",
+   "announce_type": "new",
+   "date": "2026-12-05",
+   "primary": "cosmology",
+   "tags": [
+    "cosmology"
+   ],
+   "classified_by": "keywords",
+   "watch": [
+    "CHIME"
+   ]
+  },
+  {
+   "id": "2612.08498",
+   "title": "Illuminating the PATH: Exploring Biases in the PATH Host Galaxy Association Framework",
+   "abstract": "The Probabilistic Association of Transients to their Hosts (PATH) framework is a Bayesian method commonly used to calculate the significance of fast radio burst (FRB) host galaxy associations. As FRB host galaxy studies advance, accounting for the biases that PATH imparts on the associated host population has become increasingly important. We present a framework to evaluate PATH's performance for any FRB survey by simulating redshift and galactocentric offset distributions and placing simulated events into real galaxies on-sky using wide-field optical catalogs. We apply this framework to common host association scenarios, focusing on CHIME/FRB Outriggers, the DSA-110, and CRAFT ICS with the Pan-STARRS and DESI Legacy Imaging Surveys galaxy catalogs. We present robust estimates for the prior probability of an unseen host, $P(U)$, for each of these surveys across varying galaxy catalog depths. We also show that PATH generally biases the associated host population towards brighter hosts and smaller galactocentric offsets, where the bias is more prominent for larger localizations ($\\geq1''$). PATH's posteriors, $P(O_i|x)$ and $P(U|x)$, are well calibrated for arcsecond-level or better localizations, but become miscalibrated for larger localizations, where the inverse magnitude prior dominates. We discuss strategies to mitigate these biases, including weighting all host candidates by their posterior probabilities when constructing population-wide property distributions, rather than including all hosts above an arbitrary \"secure\" probability cutoff (e.g., $P(O_i|x) > 90\\%$). Our simulation framework, documentation, and pre-queried galaxy catalogs are publicly available as part of the astropath package (see https://astropath.readthedocs.io/en/latest/simulations.html).",
+   "authors": [
+    "Bridget C. Andersen",
+    "J. Xavier Prochaska",
+    "Shion Andrew",
+    "Alice Cai",
+    "Claire Carollo",
+    "Amanda M. Cook",
+    "Radu V. Craiu",
+    "Alice P. Curtin",
+    "Yuxin Dong",
+    "Tarraneh Eftekhari",
+    "Wen-fai Fong",
+    "B. M. Gaensler",
+    "Ronniy C. Joseph",
+    "Lordrick Kahinga",
+    "Victoria M. Kaspi",
+    "Adam E. Lanman",
+    "Mattias Lazda",
+    "Calvin Leung",
+    "Lluis Mas-Ribas",
+    "Kiyoshi W. Masui",
+    "Daniele Michilli",
+    "Kenzie Nimmo",
+    "Aaron B. Pearlman",
+    "Alexander W. Pollak",
+    "Sunil Simha",
+    "David C. Stenning",
+    "Michele Woodland"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA",
+    "astro-ph.IM"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-12-05",
+   "primary": "survey",
+   "tags": [
+    "survey",
+    "host"
+   ],
+   "classified_by": "keywords",
+   "watch": [
+    "CHIME"
+   ]
+  },
   {
    "id": "2612.06282",
    "title": "Tracing baryons with kinematic Sunyaev-Zel'dovich effect and Fast Radio Bursts",
