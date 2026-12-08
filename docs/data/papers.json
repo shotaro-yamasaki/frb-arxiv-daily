@@ -1,6 +1,64 @@
 {
- "updated": "2026-12-08T06:20:23+00:00",
+ "updated": "2026-12-08T07:20:23+00:00",
  "papers": [
+  {
+   "id": "2612.11090",
+   "title": "A wideband pulse-broadening--dispersion-measure relation for 39 southern pulsars from 704 to 4032 MHz",
+   "abstract": "Relations between pulse broadening and dispersion measure (DM) are used to forecast interstellar scattering in planning pulsar surveys and in interpreting the scattering of fast radio bursts. Given these relations are usually fitted to measurements compiled from many telescopes and methods, it is unclear what fraction reflects line-of-sight variation, and what fraction reflects the heterogeneity of the input. We aim to measure the interstellar pulse-broadening time $τ$ with one fit across 704 to 4032 MHz, leaving its frequency index free. For 39 pulsars of the Pulsar Radio Emission Statistics survey, observed with the Murriyang/Parkes Ultra-Wideband Low receiver, we jointly fit one intrinsic profile, a power law $τ\\propto ν^{-α}$ and a dispersion offset. Fits with $α\\geq 3$ have a median $α= 4.08$, consistent with the 4-4.4 expected index for turbulent scattering, and agree with catalogued measurements for the 29 pulsars in common (median offset +0.07 dex, rank correlation 0.97). The relation is $\\log_{10}τ[\\mathrm{s}] = (-6.41 \\pm 0.78) + (1.64 \\pm 0.32)\\log_{10}\\mathrm{DM}$ for $42 < \\mathrm{DM} < 1077$ pc cm$^{-3}$, with an intrinsic scatter of 0.55 dex. The slope depends on a cut at $α\\geq 3$ and on the survey's detection floor of $τ\\simeq 0.3$ ms, and the scatter remains between 0.48 and 0.69 dex for every evaluated fitting method. We find the cut itself is well founded, with rejected fits sitting 0.82 dex above catalogued values, against 0.10 dex for those it keeps. Among the 39 pulsars, ten have no previously catalogued scattering measurement. The slope of a fitted $τ$-DM relation depends on the sample and the analysis, whereas the scatter about the relation is stable across analysis choices. To forecast scattering at a given DM, the relation is therefore best used as a distribution of $τ$ rather than as a single median value.",
+   "authors": [
+    "D. Vohl",
+    "L. Oswald",
+    "M. Keith",
+    "J. Green",
+    "F. Jankowski",
+    "G. Shaifullah",
+    "R. Bhat",
+    "A. Szary"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-12-07",
+   "primary": "survey",
+   "tags": [
+    "survey"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
+  {
+   "id": "2612.10665",
+   "title": "Breaking Dark Energy Degeneracies with Fast Radio Bursts and Galaxy Clustering",
+   "abstract": "Recent measurements from the Dark Energy Spectroscopic Instrument (DESI), combined with cosmic microwave background and Type Ia supernova observations, suggest dynamical dark energy, but its physical origin remains uncertain. The phenomenological $w_0w_a$CDM model with phantom-divide crossing and coupled quintessence (CQ), in which dark energy interacts with cold dark matter, can exhibit nearly degenerate expansion histories despite their distinct effects on the growth of cosmic structure. We show that the complementary information on baryonic and total matter clustering encoded in fast radio burst (FRB) dispersion and galaxy number densities offers a means of distinguishing these scenarios. Galaxy clustering measurements from the DESI Legacy Imaging Surveys strengthen the Bayesian preference for CQ, while FRB measurements from CHIME/FRB Catalog~2 provide little additional support. Future FRB surveys, however, could substantially enhance model discrimination. Assuming CQ as the fiducial cosmology, we forecast that approximately 200,000 FRBs could yield strong Bayesian evidence for CQ over $Λ$CDM using multipoles up to $\\ell=400$. The preference for CQ over $w_0w_a$CDM approaches the strong-evidence threshold with two million FRBs at the same multipole cutoff and exceeds it with 200,000 FRBs if reliable modeling of nonlinear evolution and baryonic feedback enables the use of the FRB dispersion auto-power spectrum up to $\\ell=1000$. The latter joint forecasts also reduce the posterior uncertainty in the matter clustering amplitude $S_8$ by $50$--$60\\%$ within CQ. These results highlight the potential of FRB dispersion and galaxy clustering to break dark energy degeneracies and probe dark-sector interactions through their imprints on cosmic structure.",
+   "authors": [
+    "Jincheng Wang",
+    "Yang Liu",
+    "Bao Wang",
+    "Hongwei Yu",
+    "Junjie Wei",
+    "Xuefeng Wu",
+    "Puxun Wu"
+   ],
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "primary_category": "astro-ph.CO",
+   "announce_type": "new",
+   "date": "2026-12-07",
+   "primary": "cosmology",
+   "tags": [
+    "cosmology",
+    "survey"
+   ],
+   "classified_by": "keywords",
+   "watch": [
+    "CHIME"
+   ]
+  },
   {
    "id": "2612.08590",
    "title": "Measuring the diffuse baryon fraction with a 3$\\times$2-point analysis of fast radio bursts, galaxies, and cosmic microwave background lensing",
