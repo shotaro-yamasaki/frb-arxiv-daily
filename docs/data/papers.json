@@ -1,6 +1,75 @@
 {
- "updated": "2026-12-09T01:20:23+00:00",
+ "updated": "2026-12-09T02:20:23+00:00",
  "papers": [
+  {
+   "id": "2612.12200",
+   "title": "A Cross-Sample Consistency Test of Baryonic Feedback with Fast Radio Burst Dispersion Measures and the Kinematic Sunyaev-Zel'dovich Effect",
+   "abstract": "Astrophysical feedback suppresses matter clustering, making it a major systematic in weak-lensing cosmology. Independent baryon tracers - including X-rays, the Sunyaev-Zel'dovich (SZ) effects, and fast radio burst (FRB) dispersion measures (DMs) - probe complementary halo masses and redshifts, offering a route to constrain feedback across a broad range of environments. However, combining probes without first establishing that they can be described by a shared set of parameters (cross-sample consistency) risks biasing joint constraints. Therefore, we build a statistical framework for assessing cross-sample consistency and apply it to FRB DMs and kinematic SZ (kSZ) measurements, with X-ray gas mass fractions as independent held-out tests. We find that the kSZ measurement of luminous red galaxies (LRGs) shows mild tension with the rest of the probes: despite being adequately described by analytic baryonification models on their own, their kSZ amplitude is $\\sim 2.3σ$ lower than predicted by the other probes, favoring stronger feedback. Excluding LRGs from the joint inference and combining the consistent datasets, we infer a 4-12% reduction in the matter-power-spectrum at $k=1\\,h\\,\\mathrm{Mpc}^{-1}$ relative to a dark-matter only universe and gas mass fraction of $f_\\mathrm{gas,500c} = 3.7 \\pm 1.5$% in $M_\\mathrm{500c} =10^{13.5}\\,M_\\odot\\,h^{-1}$ halos. This work establishes cross-sample consistency testing as a critical prerequisite for robust multi-probe inference and our framework provides a principled way to identify which datasets can be combined reliably. The mild difference in apparent feedback strength between probes identified by this framework, which may reflect a dependence of halo gas content on the selected galaxy population, motivates further tests of the measurement pipelines and of the flexibility of baryonification and halo occupation models.",
+   "authors": [
+    "Kritti Sharma",
+    "Elisabeth Krause",
+    "Simone Ferraro",
+    "Boryana Hadzhiyska",
+    "Dhayaa Anbajagane",
+    "Pranjal R. S.",
+    "Daisuke Nagai",
+    "Frank J. Qu",
+    "Bernardita Ried Guachalla",
+    "Emmanuel Schaan",
+    "Aurel Schneider",
+    "Vikram Ravi",
+    "Samuel McCarty",
+    "Liam Connor"
+   ],
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.GA",
+    "astro-ph.HE"
+   ],
+   "primary_category": "astro-ph.CO",
+   "announce_type": "new",
+   "date": "2026-12-07",
+   "primary": "cosmology",
+   "tags": [
+    "cosmology"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
+  {
+   "id": "2612.12171",
+   "title": "GREENBURST Single-Pulse Census of 87 Galactic Millisecond Pulsars",
+   "abstract": "We present results from a commensal single-pulse survey conducted with the Robert C. Byrd Green Bank Telescope using the GREENBURST system. Over seven years, GREENBURST observed 87 Galactic millisecond pulsars (MSPs) at L-band for a total time of 1700 hours. Single pulses were detected from four of these: PSRs B1937+21, J1944+0907, J1918-0642 and J2214+3000. We also detect single pulses from PSR J0737-3039A in the double pulsar system. For PSR J2214+3000, this represents the first reported detection of a single pulse which we demonstrate could be a giant pulse. PSRs J1944+0907 and J1918-0642 exhibit exceptionally bright pulses in a manner consistent with amplification expected by interstellar scintillation. For PSR B1937+21, physical arguments confirm that the detected pulses are giant pulses. Their signal-to-noise distribution is equally well described by either a power law or a log-normal, with no evidence for high-energy flattening. For the remaining 83 MSPs, we place upper limits on the single-pulse emission rate above a minimum fluence and for 39 among them, we constrain the width of their intrinsic pulse-energy distributions. The low detection fraction underscores the rarity of detectable single-pulse emission among MSPs. Combined with the steep giant pulse energy distribution of PSR B1937+21, our results place strong constraints on models linking giant pulse emitters to the broader fast radio burst population. We find that, even with optimistic assumptions, millisecond pulsars fall orders of magnitude below the rates and intensities required to account for any meaningful fraction of fast radio bursts.",
+   "authors": [
+    "S. Tabassum",
+    "D. R. Lorimer",
+    "S. Paine",
+    "G. M. Doskoch",
+    "S. Sirota",
+    "A. Stone",
+    "K. Halley",
+    "M. Flanagan",
+    "M. A. McLaughlin",
+    "J. W. Kania",
+    "D. Agarwal",
+    "M. P. Surnis"
+   ],
+   "categories": [
+    "astro-ph.HE"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-12-07",
+   "primary": "survey",
+   "tags": [
+    "survey",
+    "progenitor",
+    "propagation",
+    "population"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
   {
    "id": "2612.11090",
    "title": "A wideband pulse-broadening--dispersion-measure relation for 39 southern pulsars from 704 to 4032 MHz",
