@@ -21146,6 +21146,38 @@
    "entry_date": "2016-02-28"
   },
   {
+   "key": "arXiv:2601.16048",
+   "bibcode": "2026SCPMA..6909512S",
+   "arxiv": "2601.16048",
+   "doi": "10.1007/s11433-026-3036-5",
+   "title": "Unveiling the spectral morphological division of fast radio bursts with CHIME/FRB Catalog 2",
+   "authors": [
+    "Sun, Wan-Peng",
+    "Cao, Yin-Long",
+    "Zhang, Yong-Kun",
+    "Zhang, Ji-Guo",
+    "Liu, Xiaohui",
+    "Li, Yichao",
+    "Zhang, Fu-Wen",
+    "Hou, Wan-Ting",
+    "Zhang, Jing-Fei",
+    "Zhang, Xin"
+   ],
+   "n_authors": 10,
+   "pub": "Science China Physics, Mechanics, and Astronomy",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.52711158Y"
+   ],
+   "first_seen": "2026-11-22",
+   "baseline": false,
+   "journal_seen": null,
+   "entry_date": "2026-11-29"
+  },
+  {
    "key": "arXiv:2606.01855",
    "bibcode": "2026SCPMA..6909511X",
    "arxiv": "2606.01855",
@@ -21172,38 +21204,6 @@
    "cited": [
     "2022MNRAS.511.1961H",
     "2024MNRAS.528L.133Y"
-   ],
-   "first_seen": "2026-11-22",
-   "baseline": false,
-   "journal_seen": null,
-   "entry_date": "2026-11-29"
-  },
-  {
-   "key": "arXiv:2601.16048",
-   "bibcode": "2026SCPMA..6909512S",
-   "arxiv": "2601.16048",
-   "doi": "10.1007/s11433-026-3036-5",
-   "title": "Unveiling the spectral morphological division of fast radio bursts with CHIME/FRB Catalog 2",
-   "authors": [
-    "Sun, Wan-Peng",
-    "Cao, Yin-Long",
-    "Zhang, Yong-Kun",
-    "Zhang, Ji-Guo",
-    "Liu, Xiaohui",
-    "Li, Yichao",
-    "Zhang, Fu-Wen",
-    "Hou, Wan-Ting",
-    "Zhang, Jing-Fei",
-    "Zhang, Xin"
-   ],
-   "n_authors": 10,
-   "pub": "Science China Physics, Mechanics, and Astronomy",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.52711158Y"
    ],
    "first_seen": "2026-11-22",
    "baseline": false,
@@ -23374,5 +23374,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-09T02:20:35+00:00"
+ "updated": "2026-12-09T03:20:30+00:00"
 }
