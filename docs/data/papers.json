@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-10T02:20:23+00:00",
+ "updated": "2026-12-10T03:19:05+00:00",
  "papers": [
+  {
+   "id": "2612.14589",
+   "title": "Probing Planets Around Fast Radio Burst Sources through Diffraction",
+   "abstract": "Fast radio bursts (FRBs) are extragalactic coherent radio transients with very small emission sizes, which make them excellent probes of wave-optics phenomena during propagation. In this work, we investigate the diffraction of an FRB signal by an opaque object along the line of sight and demonstrate that this wave-optics effect can be sensitive to planets at AU-scale distances from the FRB source. An FRB occulted by a planet would be invisible in the geometric-optics picture. However, in the wave-optics regime, diffraction can allow the signal to remain detectable and produce highly periodic spectral fringes with a constant frequency spacing. As the planet orbits its host, the fringe spacing is expected to vary with the orbital phase, which provides a distinctive signature that can be used to identify planetary occultations and distinguish them from other mechanisms of spectral modulation. We also discuss how to infer the size of the planet and the orbital radius from the observed fringes. For this diffraction signature to be observable, the FRB emission region must be sufficiently compact, potentially pointing to an emission site well within the magnetosphere of a neutron star. Although such events are expected to be rare, their detection in the future could provide valuable insights into the formation and evolutionary history of FRB progenitors.",
+   "authors": [
+    "Yu-Chen Huang",
+    "Song-Bo Zhang",
+    "Zi-Gao Dai"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.EP",
+    "astro-ph.IM"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "primary": "emission",
+   "tags": [
+    "emission",
+    "progenitor"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
   {
    "id": "2612.12200",
    "title": "A Cross-Sample Consistency Test of Baryonic Feedback with Fast Radio Burst Dispersion Measures and the Kinematic Sunyaev-Zel'dovich Effect",
