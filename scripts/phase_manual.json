@@ -1,6 +1,6 @@
 {
  "source_note": "Radio panel: FRBs/Transient_Phase_Space (E. Keane; Pietka, Fender & Keane 2015 MNRAS 446, 3687; Keane 2018 Nat. Astron. 2, 865; GPL-3.0), CHIME/FRB Catalog 1 (CHIME/FRB Collaboration 2021) via FRBs/FRB, long-period transients from the papers listed per object. High-energy/optical panel: typical ranges quoted in the reviews listed per class; boxes are approximate.",
- "last_search": "2026-12-03T07:39:56Z",
+ "last_search": "2026-12-10T07:42:21Z",
  "lpt": [
   {
    "name": "GLEAM-X J162759.5-523504.3",
@@ -172,7 +172,18 @@
     1e+44,
     1e+47
    ],
-   "ref": "Wichern et al. 2024 (as quoted in arXiv:2410.21622)"
+   "ref": "Wichern et al. 2024 (as quoted in arXiv:2410.21622)",
+   "points": [
+    {
+     "x": 1750,
+     "y": 1e+45,
+     "label": "EP260321a / SN 2026gzf",
+     "detail": "Einstein Probe, supernova shock breakout, z = 0.0344. Peak 0.3-10 keV luminosity (1.0 +/- 0.3)e45 erg/s. Duration is T90 ~ 1750 s.",
+     "ref": "Yuan et al. 2026 (arXiv:2606.10014); same values in Wu et al. 2026 (arXiv:2612.05918), Sect. 2.1",
+     "status": "auto",
+     "added": "2026-12-10"
+    }
+   ]
   },
   {
    "name": "Quasi-periodic eruptions",
@@ -187,7 +198,18 @@
    ],
    "ref": "Miniutti et al. 2019; Arcodia et al. 2021; QPE review arXiv:2607.15359",
    "note": "Single eruptions last ~20 min to ~3 d. Peak 0.3-2 keV luminosity.",
-   "label_pos": "inside"
+   "label_pos": "inside",
+   "points": [
+    {
+     "x": 67500,
+     "y": 4.84e+43,
+     "label": "Ansky (ZTF19acnskyy)",
+     "detail": "z = 0.024. Brightest of 33 eruptions (no. 16, MJD 60749.9): peak 0.3-2 keV luminosity 4.84e43 erg/s above quiescence, duration is the FWHM of 0.781 d. All eruptions: 1.2-4.8e43 erg/s, FWHM 0.35-1.6 d.",
+     "ref": "Wang et al. 2026 (arXiv:2612.07076), Extended Data Table 1",
+     "status": "auto",
+     "added": "2026-12-10"
+    }
+   ]
   },
   {
    "name": "Fast blue optical transients",
