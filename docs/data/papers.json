@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-10T03:20:24+00:00",
+ "updated": "2026-12-10T04:20:24+00:00",
  "papers": [
+  {
+   "id": "2612.15198",
+   "title": "Large Language Models in Fast Radio Burst Cosmology: A Multi-Agent Search for Dispersion Measure Distributions",
+   "abstract": "Fast radio bursts probe cosmic baryons through their dispersion measures, but the inference depends on models of the free-electron columns in host galaxies and the intergalactic medium. Standard analyses prescribe the functional forms of these contributions, but how best to model their dispersion measures remains an open question. We use a multi-agent framework based on large language models to search for models beyond those prescribed forms. One proposes equations informed by the literature, and the other checks their physical interpretation and suggests revisions. Fits to the burst catalogue guide subsequent proposals. For 120 localized bursts, replacing the intergalactic distribution in the IllustrisTNG-calibrated reference with a redshift-dependent asymmetric distribution increases the log evidence by $7.69\\pm0.13$. With that intergalactic distribution, allowing an asymmetric host distribution raises the log evidence by a further $0.99\\pm0.14$. By turning physical reasoning into mathematical models that can be tested against observations, large language models open a new avenue for data-driven model discovery in astrophysics.",
+   "authors": [
+    "Tian-Yang Sun",
+    "Ji-Guo Zhang",
+    "Wan-Peng Sun",
+    "Tian-Nuo Li",
+    "He Wang",
+    "Jing-Fei Zhang",
+    "Xin Zhang"
+   ],
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "primary_category": "astro-ph.CO",
+   "announce_type": "new",
+   "date": "2026-12-09",
+   "primary": "cosmology",
+   "tags": [
+    "cosmology",
+    "survey"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
   {
    "id": "2612.14589",
    "title": "Probing Planets Around Fast Radio Burst Sources through Diffraction",
