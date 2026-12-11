@@ -1,6 +1,37 @@
 {
- "updated": "2026-12-11T04:20:24+00:00",
+ "updated": "2026-12-11T05:20:26+00:00",
  "papers": [
+  {
+   "id": "2612.17135",
+   "title": "The frequency-dependent energy distribution of FRB 20240114A as revealed by the Nan\\c{c}ay Radio Telescope",
+   "abstract": "Highly active repeaters provide the opportunity to study how fast radio burst (FRB) properties vary with time and frequency. We present 102 hours of observations on FRB 20240114A between 2024 February and 2026 February, as part of the Extragalactic Coherent Light from Astrophysical Transients (\\'ECLAT) monitoring campaign with the Nan\\c{c}ay Radio Telescope (NRT). We detected 762 bursts over 65 hours at $1.2-1.7$ GHz and 55 bursts over 12 hours at $2.2-2.8$ GHz. No bursts were detected in the final 26 hours of observations. We find that the dispersion measure (DM) increased linearly by $1.4 \\pm 0.2$ pc cm$^{-3}$ over 474 days. The cumulative spectral energy distribution appears to show a frequency dependence, flattening towards higher frequencies, from $\\gamma=-1.43\\pm0.01\\pm0.05$ at $1.2-1.7$ GHz to $\\gamma=-0.94\\pm0.04\\pm0.08$ at $2.2-2.8$ GHz. The flattening and high burst rates in both observed frequency bands give rise to a turnover at a burst spectral energy of $1.94 \\times 10^{30}$ erg Hz$^{-1}$; beyond which the energy output of \\ronefourseven shifts from being dominated by lower-frequency bursts to higher-frequency bursts. Furthermore, for burst spectral energies between $10^{30}$ and $10^{31}$ erg Hz$^{-1}$, this source produces approximately a factor of two more energy at $2.2-2.8$ GHz than at $1.2-1.7$ GHz, emphasising radio observing frequency as a crucial dimension to consider when constraining the energetics of repeating FRB sources. We also compare other FRB 20240114A properties, as measured by NRT, with those previously presented in literature.",
+   "authors": [
+    "Jeff Huang",
+    "Dant\\'e M. Hewitt",
+    "Alex J. Cooper",
+    "Jason W. T. Hessels",
+    "Isma\\\"el Cognard",
+    "Lucas Guillemot",
+    "Dirk Kuiper",
+    "Ninisha Manaswini",
+    "Omar Ould-Boukattine"
+   ],
+   "categories": [
+    "astro-ph.HE"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-12-11",
+   "primary": "repeater",
+   "tags": [
+    "repeater"
+   ],
+   "classified_by": "keywords",
+   "watch": [
+    "20240114A",
+    "repeater"
+   ]
+  },
   {
    "id": "2612.16024",
    "title": "Constraints on the Intrinsic Energy Distribution, Cosmic Evolution, and Milky Way Halo Dispersion Measure of Fast Radio Bursts",
