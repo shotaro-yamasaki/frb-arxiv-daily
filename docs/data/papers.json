@@ -1,6 +1,34 @@
 {
- "updated": "2026-12-11T02:20:24+00:00",
+ "updated": "2026-12-11T03:20:29+00:00",
  "papers": [
+  {
+   "id": "2612.16024",
+   "title": "Constraints on the Intrinsic Energy Distribution, Cosmic Evolution, and Milky Way Halo Dispersion Measure of Fast Radio Bursts",
+   "abstract": "Fast radio bursts (FRBs) are millisecond duration cosmological radio transients whose physical origins remain unresolved. In this work, we characterize the intrinsic energy distribution and cosmic evolution of the FRB population using the second CHIME/FRB catalog. To strengthen constraints on the dispersion measure (DM) budget along FRB sightlines, especially, the contributions from the host galaxy and the Milky Way halo, we further incorporate a complementary sample of 155 FRBs with spectroscopically confirmed redshifts. We find that the Schechter function is statistically preferred, with a power-law index of $γ=-1.84^{+0.07}_{-0.06}$ and a characteristic cutoff energy of $E_{\\rm c}=6.8^{+3.0}_{-2.0}\\times10^{41}\\ \\mathrm{erg}$. The corresponding local volumetric event rate is $Φ_0(>10^{39}\\ \\mathrm{erg})=1.3^{+0.2}_{-0.2}\\times10^5\\ \\mathrm{Gpc^{-3}\\,yr^{-1}}$. By considering the redshift evolution models, the cosmic star formation history is preferred, without a significant evidence for additional rate evolution, a substantial delay relative to the star formation history, or a evolution of the characteristic burst energy with redshift. The characteristic host galaxy DM scale is constrained to $142^{+21}_{-21}\\ \\mathrm{pc\\,cm^{-3}}$, while the Milky Way halo contribution is constrained to $32^{+9}_{-12}\\ \\mathrm{pc\\,cm^{-3}}$. These results are in broad agreement with those derived from the first CHIME/FRB catalog.",
+   "authors": [
+    "Qing-Zhen Lei",
+    "Can-Min Deng",
+    "Hou-Jun Lü"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.CO",
+    "astro-ph.GA"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-12-10",
+   "primary": "population",
+   "tags": [
+    "population",
+    "host",
+    "cosmology"
+   ],
+   "classified_by": "keywords",
+   "watch": [
+    "CHIME"
+   ]
+  },
   {
    "id": "2612.15198",
    "title": "Large Language Models in Fast Radio Burst Cosmology: A Multi-Agent Search for Dispersion Measure Distributions",
