@@ -1076,6 +1076,32 @@
    "entry_date": "2026-11-16"
   },
   {
+   "key": "arXiv:2611.25312",
+   "bibcode": "2026arXiv261125312W",
+   "arxiv": "2611.25312",
+   "doi": "10.48550/arXiv.2611.25312",
+   "title": "First $Ω_{\\rm m}-w$ Measurement Using Only Fast Radio Burst Observations",
+   "authors": [
+    "Wang, Yi-Ying",
+    "Gao, Shi-Jie",
+    "Zhang, Chi",
+    "Fan, Yi-Zhong"
+   ],
+   "n_authors": 4,
+   "pub": "arXiv e-prints",
+   "year": "2026",
+   "journal": false,
+   "refereed": false,
+   "self": false,
+   "cited": [
+    "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-27",
+   "baseline": false,
+   "journal_seen": null,
+   "entry_date": "2026-11-20"
+  },
+  {
    "key": "arXiv:2611.25797",
    "bibcode": "2026arXiv261125797P",
    "arxiv": "2611.25797",
@@ -1101,32 +1127,6 @@
    "self": false,
    "cited": [
     "2022PASP..134i4106L"
-   ],
-   "first_seen": "2026-11-27",
-   "baseline": false,
-   "journal_seen": null,
-   "entry_date": "2026-11-20"
-  },
-  {
-   "key": "arXiv:2611.25312",
-   "bibcode": "2026arXiv261125312W",
-   "arxiv": "2611.25312",
-   "doi": "10.48550/arXiv.2611.25312",
-   "title": "First $Ω_{\\rm m}-w$ Measurement Using Only Fast Radio Burst Observations",
-   "authors": [
-    "Wang, Yi-Ying",
-    "Gao, Shi-Jie",
-    "Zhang, Chi",
-    "Fan, Yi-Zhong"
-   ],
-   "n_authors": 4,
-   "pub": "arXiv e-prints",
-   "year": "2026",
-   "journal": false,
-   "refereed": false,
-   "self": false,
-   "cited": [
-    "2020ApJ...888..105Y"
    ],
    "first_seen": "2026-11-27",
    "baseline": false,
@@ -5830,33 +5830,6 @@
    "entry_date": "2025-11-16"
   },
   {
-   "key": "arXiv:2409.03255",
-   "bibcode": "2025ApJ...993..209S",
-   "arxiv": "2409.03255",
-   "doi": "10.3847/1538-4357/ae07c5",
-   "title": "Asking Fast Radio Bursts for More than Reionization History",
-   "authors": [
-    "Shaw, Abinash Kumar",
-    "Ghara, Raghunath",
-    "Beniamini, Paz",
-    "Zaroubi, Saleem",
-    "Kumar, Pawan"
-   ],
-   "n_authors": 5,
-   "pub": "The Astrophysical Journal",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2020ApJ...888..105Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-11-09"
-  },
-  {
    "key": "arXiv:2503.12741",
    "bibcode": "2025ApJ...993..162Z",
    "arxiv": "2503.12741",
@@ -5881,6 +5854,33 @@
    "self": false,
    "cited": [
     "2022PASP..134i4106L"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-11-09"
+  },
+  {
+   "key": "arXiv:2409.03255",
+   "bibcode": "2025ApJ...993..209S",
+   "arxiv": "2409.03255",
+   "doi": "10.3847/1538-4357/ae07c5",
+   "title": "Asking Fast Radio Bursts for More than Reionization History",
+   "authors": [
+    "Shaw, Abinash Kumar",
+    "Ghara, Raghunath",
+    "Beniamini, Paz",
+    "Zaroubi, Saleem",
+    "Kumar, Pawan"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2020ApJ...888..105Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -6669,31 +6669,6 @@
    "entry_date": "2025-08-17"
   },
   {
-   "key": "arXiv:2507.16365",
-   "bibcode": "2025ApJ...989..144L",
-   "arxiv": "2507.16365",
-   "doi": "10.3847/1538-4357/adf3a8",
-   "title": "A Unified Volumetric Rate─Energy Relation from Magnetar Radio Bursts to Fast Radio Bursts",
-   "authors": [
-    "Lan, Hao-Tian",
-    "Yi, Shuang-Xi",
-    "Wang, Fa-Yin"
-   ],
-   "n_authors": 3,
-   "pub": "The Astrophysical Journal",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2022MNRAS.511.1961H"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-08-17"
-  },
-  {
    "key": "arXiv:2506.21753",
    "bibcode": "2025ApJ...989..130B",
    "arxiv": "2506.21753",
@@ -6708,6 +6683,31 @@
     "Sammons, Mawson W."
    ],
    "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2022MNRAS.511.1961H"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-08-17"
+  },
+  {
+   "key": "arXiv:2507.16365",
+   "bibcode": "2025ApJ...989..144L",
+   "arxiv": "2507.16365",
+   "doi": "10.3847/1538-4357/adf3a8",
+   "title": "A Unified Volumetric Rate─Energy Relation from Magnetar Radio Bursts to Fast Radio Bursts",
+   "authors": [
+    "Lan, Hao-Tian",
+    "Yi, Shuang-Xi",
+    "Wang, Fa-Yin"
+   ],
+   "n_authors": 3,
    "pub": "The Astrophysical Journal",
    "year": "2025",
    "journal": true,
@@ -7874,33 +7874,6 @@
    "entry_date": "2025-03-30"
   },
   {
-   "key": "arXiv:2409.16852",
-   "bibcode": "2025MNRAS.538.2089N",
-   "arxiv": "2409.16852",
-   "doi": "10.1093/mnras/staf302",
-   "title": "Multiphysics framework for fast modelling of gamma-ray burst afterglows",
-   "authors": [
-    "Nedora, Vsevolod",
-    "Crosato Menegazzi, Ludovica",
-    "Peretti, Enrico",
-    "Dietrich, Tim",
-    "Shibata, Masaru"
-   ],
-   "n_authors": 5,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2022MNRAS.512.2142Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-03-30"
-  },
-  {
    "key": "arXiv:2411.09045",
    "bibcode": "2025ApJ...982..154N",
    "arxiv": "2411.09045",
@@ -7957,6 +7930,33 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-03-30"
+  },
+  {
+   "key": "arXiv:2409.16852",
+   "bibcode": "2025MNRAS.538.2089N",
+   "arxiv": "2409.16852",
+   "doi": "10.1093/mnras/staf302",
+   "title": "Multiphysics framework for fast modelling of gamma-ray burst afterglows",
+   "authors": [
+    "Nedora, Vsevolod",
+    "Crosato Menegazzi, Ludovica",
+    "Peretti, Enrico",
+    "Dietrich, Tim",
+    "Shibata, Masaru"
+   ],
+   "n_authors": 5,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2022MNRAS.512.2142Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -8025,32 +8025,6 @@
    "entry_date": "2025-03-23"
   },
   {
-   "key": "arXiv:2502.05838",
-   "bibcode": "2025ApJS..277...43M",
-   "arxiv": "2502.05838",
-   "doi": "10.3847/1538-4365/adb616",
-   "title": "The Dispersion Measure and Scattering of Fast Radio Bursts: Contributions from Multicomponents, and Clues for the Intrinsic Properties",
-   "authors": [
-    "Mo, Jian-feng",
-    "Zhu, Weishan",
-    "Feng, Long-Long"
-   ],
-   "n_authors": 3,
-   "pub": "The Astrophysical Journal Supplement Series",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2020ApJ...888..105Y",
-    "2022MNRAS.511.1961H"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-03-23"
-  },
-  {
    "key": "arXiv:2502.10153",
    "bibcode": "2025MNRAS.538.1800H",
    "arxiv": "2502.10153",
@@ -8076,6 +8050,32 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-03-23"
+  },
+  {
+   "key": "arXiv:2502.05838",
+   "bibcode": "2025ApJS..277...43M",
+   "arxiv": "2502.05838",
+   "doi": "10.3847/1538-4365/adb616",
+   "title": "The Dispersion Measure and Scattering of Fast Radio Bursts: Contributions from Multicomponents, and Clues for the Intrinsic Properties",
+   "authors": [
+    "Mo, Jian-feng",
+    "Zhu, Weishan",
+    "Feng, Long-Long"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2020ApJ...888..105Y",
+    "2022MNRAS.511.1961H"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -8141,32 +8141,6 @@
    "entry_date": "2025-03-16"
   },
   {
-   "key": "arXiv:2501.09093",
-   "bibcode": "2025MNRAS.538..281H",
-   "arxiv": "2501.09093",
-   "doi": "10.1093/mnras/staf123",
-   "title": "TeV afterglow emission from a structured GRB jet using the kinetic approach",
-   "authors": [
-    "Hope, John P.",
-    "van Eerten, Hendrik J.",
-    "Kundu, Sayan",
-    "Schady, Patricia"
-   ],
-   "n_authors": 4,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2022MNRAS.512.2142Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-03-12"
-  },
-  {
    "key": "arXiv:2412.12394",
    "bibcode": "2025MNRAS.538..408K",
    "arxiv": "2412.12394",
@@ -8186,6 +8160,32 @@
    "self": false,
    "cited": [
     "2022PASP..134i4106L"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-03-12"
+  },
+  {
+   "key": "arXiv:2501.09093",
+   "bibcode": "2025MNRAS.538..281H",
+   "arxiv": "2501.09093",
+   "doi": "10.1093/mnras/staf123",
+   "title": "TeV afterglow emission from a structured GRB jet using the kinetic approach",
+   "authors": [
+    "Hope, John P.",
+    "van Eerten, Hendrik J.",
+    "Kundu, Sayan",
+    "Schady, Patricia"
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2022MNRAS.512.2142Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -23322,5 +23322,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-12T10:20:39+00:00"
+ "updated": "2026-12-12T11:20:39+00:00"
 }
