@@ -1881,6 +1881,29 @@
    "entry_date": "2026-10-09"
   },
   {
+   "key": "arXiv:2508.04040",
+   "bibcode": "2025PhRvD.112k2013A",
+   "arxiv": "2508.04040",
+   "doi": "10.1103/2v9j-ncf4",
+   "title": "Benchmarks and applications of the nuclear deexcitation event generator NucDeEx",
+   "authors": [
+    "Abe, Seisho"
+   ],
+   "n_authors": 1,
+   "pub": "Physical Review D",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024NIMPA106569480A"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-10-08"
+  },
+  {
    "key": "arXiv:2508.18110",
    "bibcode": "2025PhRvC.112f4614M",
    "arxiv": "2508.18110",
@@ -1900,29 +1923,6 @@
    ],
    "n_authors": 267,
    "pub": "Physical Review C",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-08"
-  },
-  {
-   "key": "arXiv:2508.04040",
-   "bibcode": "2025PhRvD.112k2013A",
-   "arxiv": "2508.04040",
-   "doi": "10.1103/2v9j-ncf4",
-   "title": "Benchmarks and applications of the nuclear deexcitation event generator NucDeEx",
-   "authors": [
-    "Abe, Seisho"
-   ],
-   "n_authors": 1,
-   "pub": "Physical Review D",
    "year": "2025",
    "journal": true,
    "refereed": true,
@@ -2952,6 +2952,33 @@
    "entry_date": "2026-08-26"
   },
   {
+   "key": "2026ApJ..1007L..47M",
+   "bibcode": "2026ApJ..1007L..47M",
+   "arxiv": null,
+   "doi": "10.3847/2041-8213/ae96af",
+   "title": "The Circumgalactic Medium with Local Universe Fast Radio Bursts: Evidence of Strong Active Galactic Nucleus Feedback in a Massive Elliptical Galaxy",
+   "authors": [
+    "McCarty, Samuel",
+    "Connor, Liam",
+    "Konietzka, Ralf M."
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2020ApJ...888..105Y",
+    "2022PASP..134i4106L",
+    "2025A&A...698A.163H"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-08-23"
+  },
+  {
    "key": "arXiv:2608.09192",
    "bibcode": "2026PASP..138h4103R",
    "arxiv": "2608.09192",
@@ -2980,33 +3007,6 @@
     "2022PASP..134i4106L",
     "2023MNRAS.518.1398L",
     "2024MNRAS.52711158Y",
-    "2025A&A...698A.163H"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-08-23"
-  },
-  {
-   "key": "2026ApJ..1007L..47M",
-   "bibcode": "2026ApJ..1007L..47M",
-   "arxiv": null,
-   "doi": "10.3847/2041-8213/ae96af",
-   "title": "The Circumgalactic Medium with Local Universe Fast Radio Bursts: Evidence of Strong Active Galactic Nucleus Feedback in a Massive Elliptical Galaxy",
-   "authors": [
-    "McCarty, Samuel",
-    "Connor, Liam",
-    "Konietzka, Ralf M."
-   ],
-   "n_authors": 3,
-   "pub": "The Astrophysical Journal Letters",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2020ApJ...888..105Y",
-    "2022PASP..134i4106L",
     "2025A&A...698A.163H"
    ],
    "first_seen": "2026-11-24",
@@ -3794,6 +3794,33 @@
    "entry_date": "2026-05-31"
   },
   {
+   "key": "arXiv:2512.18012",
+   "bibcode": "2026ApJ..1003...24C",
+   "arxiv": "2512.18012",
+   "doi": "10.3847/1538-4357/ae5ba9",
+   "title": "A Shocked Wind Interpretation of an Odd Radio Circle",
+   "authors": [
+    "Coil, Alison L.",
+    "Rupke, David S. N.",
+    "Perrotta, Serena",
+    "Agrawal, Saloni",
+    "Lochhaas, Cassandra"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-05-24"
+  },
+  {
    "key": "2026ApJ..1003L...8X",
    "bibcode": "2026ApJ..1003L...8X",
    "arxiv": null,
@@ -3819,33 +3846,6 @@
    "self": false,
    "cited": [
     "2025ApJ...983L..16Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-05-24"
-  },
-  {
-   "key": "arXiv:2512.18012",
-   "bibcode": "2026ApJ..1003...24C",
-   "arxiv": "2512.18012",
-   "doi": "10.3847/1538-4357/ae5ba9",
-   "title": "A Shocked Wind Interpretation of an Odd Radio Circle",
-   "authors": [
-    "Coil, Alison L.",
-    "Rupke, David S. N.",
-    "Perrotta, Serena",
-    "Agrawal, Saloni",
-    "Lochhaas, Cassandra"
-   ],
-   "n_authors": 5,
-   "pub": "The Astrophysical Journal",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -4755,6 +4755,33 @@
    "entry_date": "2026-02-11"
   },
   {
+   "key": "arXiv:2508.00981",
+   "bibcode": "2026A&A...706A..80I",
+   "arxiv": "2508.00981",
+   "doi": "10.1051/0004-6361/202556716",
+   "title": "Cosmological zoom-in simulation of odd radio circles as merger-driven shocks in galaxy groups",
+   "authors": [
+    "Ivleva, Anna",
+    "Böss, Ludwig M.",
+    "Dolag, Klaus",
+    "Koribalski, Bärbel S.",
+    "Khabibullin, Ildar"
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-02-08"
+  },
+  {
    "key": "arXiv:2601.11122",
    "bibcode": "2026ApJ...998..127L",
    "arxiv": "2601.11122",
@@ -4802,33 +4829,6 @@
    "self": false,
    "cited": [
     "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-02-08"
-  },
-  {
-   "key": "arXiv:2508.00981",
-   "bibcode": "2026A&A...706A..80I",
-   "arxiv": "2508.00981",
-   "doi": "10.1051/0004-6361/202556716",
-   "title": "Cosmological zoom-in simulation of odd radio circles as merger-driven shocks in galaxy groups",
-   "authors": [
-    "Ivleva, Anna",
-    "Böss, Ludwig M.",
-    "Dolag, Klaus",
-    "Koribalski, Bärbel S.",
-    "Khabibullin, Ildar"
-   ],
-   "n_authors": 5,
-   "pub": "Astronomy and Astrophysics",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -5097,38 +5097,6 @@
    "entry_date": "2026-01-21"
   },
   {
-   "key": "arXiv:2509.05174",
-   "bibcode": "2026ApJ...996L..16M",
-   "arxiv": "2509.05174",
-   "doi": "10.3847/2041-8213/ae28c7",
-   "title": "A Milliarcsecond Localization Associates FRB 20190417A with a Compact Persistent Radio Source and an Extreme Magnetoionic Environment",
-   "authors": [
-    "Moroianu, Alexandra M.",
-    "Bhandari, Shivani",
-    "Drout, Maria R.",
-    "Hessels, Jason W. T.",
-    "Hewitt, Danté M.",
-    "Kirsten, Franz",
-    "Marcote, Benito",
-    "Pleunis, Ziggy",
-    "Snelders, Mark P.",
-    "Sridhar, Navin"
-   ],
-   "n_authors": 41,
-   "pub": "The Astrophysical Journal Letters",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2026ApJ...997L...6Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-01-18"
-  },
-  {
    "key": "arXiv:2508.07688",
    "bibcode": "2026ApJ...997L...6Y",
    "arxiv": "2508.07688",
@@ -5181,6 +5149,38 @@
    "self": false,
    "cited": [
     "2024MNRAS.52711158Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-01-18"
+  },
+  {
+   "key": "arXiv:2509.05174",
+   "bibcode": "2026ApJ...996L..16M",
+   "arxiv": "2509.05174",
+   "doi": "10.3847/2041-8213/ae28c7",
+   "title": "A Milliarcsecond Localization Associates FRB 20190417A with a Compact Persistent Radio Source and an Extreme Magnetoionic Environment",
+   "authors": [
+    "Moroianu, Alexandra M.",
+    "Bhandari, Shivani",
+    "Drout, Maria R.",
+    "Hessels, Jason W. T.",
+    "Hewitt, Danté M.",
+    "Kirsten, Franz",
+    "Marcote, Benito",
+    "Pleunis, Ziggy",
+    "Snelders, Mark P.",
+    "Sridhar, Navin"
+   ],
+   "n_authors": 41,
+   "pub": "The Astrophysical Journal Letters",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2026ApJ...997L...6Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -7964,35 +7964,6 @@
    "entry_date": "2025-03-30"
   },
   {
-   "key": "2025A&A...695A..68A",
-   "bibcode": "2025A&A...695A..68A",
-   "arxiv": null,
-   "doi": "10.1051/0004-6361/202452508",
-   "title": "Composite periodogram analysis for low-event-count fast radio burst repeaters",
-   "authors": [
-    "Aznam, Murthadza",
-    "Zainal Abidin, Zamri",
-    "Hashim, Norsiah",
-    "Goto, Tomotsugu",
-    "Hashimoto, Tetsuya",
-    "Zakie, Muhammad Hassan",
-    "Jayaganthan, Matdhesh Kummar"
-   ],
-   "n_authors": 7,
-   "pub": "Astronomy and Astrophysics",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-03-23"
-  },
-  {
    "key": "arXiv:2410.17474",
    "bibcode": "2025ApJ...982...46H",
    "arxiv": "2410.17474",
@@ -8012,6 +7983,35 @@
    ],
    "n_authors": 11,
    "pub": "The Astrophysical Journal",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.52711158Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-03-23"
+  },
+  {
+   "key": "2025A&A...695A..68A",
+   "bibcode": "2025A&A...695A..68A",
+   "arxiv": null,
+   "doi": "10.1051/0004-6361/202452508",
+   "title": "Composite periodogram analysis for low-event-count fast radio burst repeaters",
+   "authors": [
+    "Aznam, Murthadza",
+    "Zainal Abidin, Zamri",
+    "Hashim, Norsiah",
+    "Goto, Tomotsugu",
+    "Hashimoto, Tetsuya",
+    "Zakie, Muhammad Hassan",
+    "Jayaganthan, Matdhesh Kummar"
+   ],
+   "n_authors": 7,
+   "pub": "Astronomy and Astrophysics",
    "year": "2025",
    "journal": true,
    "refereed": true,
@@ -8888,6 +8888,29 @@
    "entry_date": "2024-12-01"
   },
   {
+   "key": "arXiv:2408.14100",
+   "bibcode": "2024ApJ...974..125K",
+   "arxiv": "2408.14100",
+   "doi": "10.3847/1538-4357/ad7382",
+   "title": "Correct Criterion of Crustal Failure Driven by Intense Magnetic Stress in Neutron Stars",
+   "authors": [
+    "Kojima, Yasufumi"
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "year": "2024",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528L.133Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2024-12-01"
+  },
+  {
    "key": "arXiv:2401.08207",
    "bibcode": "2024ApJ...974..269L",
    "arxiv": "2401.08207",
@@ -8905,29 +8928,6 @@
    "self": false,
    "cited": [
     "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2024-12-01"
-  },
-  {
-   "key": "arXiv:2408.14100",
-   "bibcode": "2024ApJ...974..125K",
-   "arxiv": "2408.14100",
-   "doi": "10.3847/1538-4357/ad7382",
-   "title": "Correct Criterion of Crustal Failure Driven by Intense Magnetic Stress in Neutron Stars",
-   "authors": [
-    "Kojima, Yasufumi"
-   ],
-   "n_authors": 1,
-   "pub": "The Astrophysical Journal",
-   "year": "2024",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528L.133Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -21361,32 +21361,6 @@
    "entry_date": "2026-11-13"
   },
   {
-   "key": "arXiv:2605.05174",
-   "bibcode": "2026A&A...714A.480P",
-   "arxiv": "2605.05174",
-   "doi": "10.1051/0004-6361/202660704",
-   "title": "J1248+4826: A diffuse radio source consistent with re-energized fossil plasma in a galaxy group",
-   "authors": [
-    "Polletta, M.",
-    "Coil, A. L.",
-    "Frye, B. L.",
-    "Dole, H."
-   ],
-   "n_authors": 4,
-   "pub": "Astronomy and Astrophysics",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-11-08",
-   "baseline": false,
-   "journal_seen": null,
-   "entry_date": "2026-11-08"
-  },
-  {
    "key": "arXiv:2512.24978",
    "bibcode": "2026ApJ..1011..238D",
    "arxiv": "2512.24978",
@@ -21406,6 +21380,32 @@
    "self": false,
    "cited": [
     "2024MNRAS.52711158Y"
+   ],
+   "first_seen": "2026-11-08",
+   "baseline": false,
+   "journal_seen": null,
+   "entry_date": "2026-11-08"
+  },
+  {
+   "key": "arXiv:2605.05174",
+   "bibcode": "2026A&A...714A.480P",
+   "arxiv": "2605.05174",
+   "doi": "10.1051/0004-6361/202660704",
+   "title": "J1248+4826: A diffuse radio source consistent with re-energized fossil plasma in a galaxy group",
+   "authors": [
+    "Polletta, M.",
+    "Coil, A. L.",
+    "Frye, B. L.",
+    "Dole, H."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
    ],
    "first_seen": "2026-11-08",
    "baseline": false,
@@ -23322,5 +23322,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-12T11:20:39+00:00"
+ "updated": "2026-12-12T12:20:27+00:00"
 }
