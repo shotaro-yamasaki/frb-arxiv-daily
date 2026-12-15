@@ -13940,31 +13940,6 @@
    "entry_date": "2022-02-13"
   },
   {
-   "key": "arXiv:2111.07417",
-   "bibcode": "2021ApJ...922L..31X",
-   "arxiv": "2111.07417",
-   "doi": "10.3847/2041-8213/ac399c",
-   "title": "Statistical Measurements of Dispersion Measure Fluctuations in Fast Radio Bursts",
-   "authors": [
-    "Xu, Siyao",
-    "Weinberg, David H.",
-    "Zhang, Bing"
-   ],
-   "n_authors": 3,
-   "pub": "The Astrophysical Journal Letters",
-   "year": "2021",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2022-01-02"
-  },
-  {
    "key": "arXiv:2108.08717",
    "bibcode": "2021PhRvD.104l3033K",
    "arxiv": "2108.08717",
@@ -13984,6 +13959,31 @@
    "self": false,
    "cited": [
     "2018PASJ...70...39Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2022-01-02"
+  },
+  {
+   "key": "arXiv:2111.07417",
+   "bibcode": "2021ApJ...922L..31X",
+   "arxiv": "2111.07417",
+   "doi": "10.3847/2041-8213/ac399c",
+   "title": "Statistical Measurements of Dispersion Measure Fluctuations in Fast Radio Bursts",
+   "authors": [
+    "Xu, Siyao",
+    "Weinberg, David H.",
+    "Zhang, Bing"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "year": "2021",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -14611,6 +14611,30 @@
    "entry_date": "2021-02-28"
   },
   {
+   "key": "arXiv:2101.06908",
+   "bibcode": "2021MNRAS.502.2482S",
+   "arxiv": "2101.06908",
+   "doi": "10.1093/mnras/stab153",
+   "title": "Precessing magnetars as central engines in short gamma-ray bursts",
+   "authors": [
+    "Suvorov, A. G.",
+    "Kokkotas, K. D."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2021",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2020arXiv201007796Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2021-02-14"
+  },
+  {
    "key": "arXiv:2010.01560",
    "bibcode": "2021MNRAS.502.2615T",
    "arxiv": "2010.01560",
@@ -14630,30 +14654,6 @@
    "self": false,
    "cited": [
     "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2021-02-14"
-  },
-  {
-   "key": "arXiv:2101.06908",
-   "bibcode": "2021MNRAS.502.2482S",
-   "arxiv": "2101.06908",
-   "doi": "10.1093/mnras/stab153",
-   "title": "Precessing magnetars as central engines in short gamma-ray bursts",
-   "authors": [
-    "Suvorov, A. G.",
-    "Kokkotas, K. D."
-   ],
-   "n_authors": 2,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2021",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2020arXiv201007796Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -19308,6 +19308,30 @@
    "entry_date": "2017-02-28"
   },
   {
+   "key": "arXiv:1609.00929",
+   "bibcode": "2017MNRAS.465.2286R",
+   "arxiv": "1609.00929",
+   "doi": "10.1093/mnras/stw2914",
+   "title": "Detecting fast radio bursts at decametric wavelengths",
+   "authors": [
+    "Rajwade, K. M.",
+    "Lorimer, D. R."
+   ],
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2017",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2017-02-28"
+  },
+  {
    "key": "arXiv:1610.09043",
    "bibcode": "2017MNRAS.465.2143J",
    "arxiv": "1610.09043",
@@ -19366,16 +19390,15 @@
    "entry_date": "2017-02-28"
   },
   {
-   "key": "arXiv:1609.00929",
-   "bibcode": "2017MNRAS.465.2286R",
-   "arxiv": "1609.00929",
-   "doi": "10.1093/mnras/stw2914",
-   "title": "Detecting fast radio bursts at decametric wavelengths",
+   "key": "arXiv:1609.04815",
+   "bibcode": "2017MNRAS.465L..30G",
+   "arxiv": "1609.04815",
+   "doi": "10.1093/mnrasl/slw202",
+   "title": "Synchrotron masers and fast radio bursts",
    "authors": [
-    "Rajwade, K. M.",
-    "Lorimer, D. R."
+    "Ghisellini, G."
    ],
-   "n_authors": 2,
+   "n_authors": 1,
    "pub": "Monthly Notices of the Royal Astronomical Society",
    "year": "2017",
    "journal": true,
@@ -19387,7 +19410,7 @@
    "first_seen": "2026-11-24",
    "baseline": true,
    "journal_seen": null,
-   "entry_date": "2017-02-28"
+   "entry_date": "2017-02-19"
   },
   {
    "key": "arXiv:1701.04538",
@@ -19409,29 +19432,6 @@
    ],
    "n_authors": 12,
    "pub": "The Astrophysical Journal Supplement Series",
-   "year": "2017",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2017-02-19"
-  },
-  {
-   "key": "arXiv:1609.04815",
-   "bibcode": "2017MNRAS.465L..30G",
-   "arxiv": "1609.04815",
-   "doi": "10.1093/mnrasl/slw202",
-   "title": "Synchrotron masers and fast radio bursts",
-   "authors": [
-    "Ghisellini, G."
-   ],
-   "n_authors": 1,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
    "year": "2017",
    "journal": true,
    "refereed": true,
@@ -23352,5 +23352,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-15T03:21:34+00:00"
+ "updated": "2026-12-15T04:20:29+00:00"
 }
