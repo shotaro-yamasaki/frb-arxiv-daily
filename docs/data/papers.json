@@ -1,6 +1,80 @@
 {
- "updated": "2026-12-15T04:20:25+00:00",
+ "updated": "2026-12-15T05:20:23+00:00",
  "papers": [
+  {
+   "id": "2612.21378",
+   "title": "Frequency drift of fast radio bursts: radius-to-frequency mapping in curvature radiation and inverse Compton scattering",
+   "abstract": "Frequency drifts of fast radio bursts can be read as a radius-to-frequency mapping. For curvature radiation with a constant Lorentz factor the drift is purely geometric: $ν\\propto r^{-1}$ at a fixed line of sight and $ν\\propto r^{-1/2}$ along a field line, so that $\\dotν\\proptoν^β$ with $β=2$ and 3. For coherent inverse Compton scattering the drift instead measures the radial profile of the Lorentz factor $γ\\propto[1+(r/R_{\\rm scale})^{s}]^{-1}$. We derive $β$ in closed form for two viewing geometries: a fixed line of sight is too shallow, whereas a single field line reproduces the observed $β\\simeq2$--$2.5$ for $7/6\\lesssim s\\lesssim3/2$ and predicts a brief upward drift near the turning point. If the seed frequency decays as $ν_0\\propto[1+(t/t_{\\rm scale})^{p}]^{-1}$, the exponent depends only on $2s+p$ (fixed line of sight) or $2s-1+p$ (along a field line), and a constant $γ$ with $p=1$ or 3 again gives $β=2$; the exponent alone then cannot separate a cooling bunch from a damping seed.",
+   "authors": [
+    "H. Tong"
+   ],
+   "categories": [
+    "astro-ph.HE"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-12-14",
+   "primary": "emission",
+   "tags": [
+    "emission"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
+  {
+   "id": "2612.20416",
+   "title": "Extragalactic Probes for a Galactic Model: Validating the NE2025 Galactic Electron Density Model using CHIME Fast Radio Bursts Scattering Measurements",
+   "abstract": "Free electrons in the Milky Way impart dispersion and scattering on radio waves traversing the Galaxy. NE2025 is the most recently published Galactic electron density model; here, we compare the model's prediction against measured properties of fast radio bursts (FRBs) from the second CHIME/FRB baseband catalog. First, we test the model's scattering predictions, using 289 arcminute-level localized FRBs. Scattering timescales are measured from coherently de-dispersed, microsecond-resolution baseband data along low ($|b|\\leq15^\\circ$) Galactic latitude sightlines. Our measured FRB scattering values are generally consistent with NE2025 predictions, the majority ($55.7%$) at least as scattered as estimated by the model. We identify a statistically significant cluster ($>4.1σ$) of bursts with scattering below maximum NE2025 predictions traversing a region ($\\ell\\in[144.5^\\circ,179^\\circ]$, $|b|\\leq7.5^\\circ$) of the Perseus arm of the Milky Way. In addition, we discuss FRB 20200124C, the only catalog source whose dispersion measure (DM) falls below the NE2025 Galactic disk maximum DM prediction; its localization places it behind the S117 Cygnus region clump, and PSR J2108+4516, a pulsar on an adjacent sightline, confirms that NE2025 overestimates the electron column density in that region. We suggest model revisions to both the Perseus arm's turbulence and the S117 geometry, demonstrating the direct use of FRBs in constraining Galactic electron density models. We also present a lookup table providing maximum Galactic DM predictions from major Galactic electron density models, for integration into FRB detection pipelines.",
+   "authors": [
+    "Daniel Amouyal",
+    "Chloé Legué",
+    "Calvin Leung",
+    "Kaitlyn Shin",
+    "Wenke Xia",
+    "Victoria M. Kaspi",
+    "Shion Andrew",
+    "Alice P. Curtin",
+    "Fengqiu Adam Dong",
+    "Maxwell Fine",
+    "Emmanuel Fonseca",
+    "B. M. Gaensler",
+    "Jason W. T. Hessels",
+    "Affan Khadir",
+    "Afrokk Khan",
+    "Robert Main",
+    "Kyle McGregor",
+    "Daniele Michilli",
+    "Nicole Mulyk",
+    "Mason Ng",
+    "Kenzie Nimmo",
+    "Ayush Pandhi",
+    "Swarali Shivraj Patil",
+    "Aaron B. Pearlman",
+    "Sachin Pradeep E. T.",
+    "Mawson W. Sammons",
+    "Ketan R. Sand",
+    "Paul Scholz",
+    "Kendrick Smith",
+    "Ingrid Stairs"
+   ],
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.HE"
+   ],
+   "primary_category": "astro-ph.GA",
+   "announce_type": "new",
+   "date": "2026-12-13",
+   "primary": "survey",
+   "tags": [
+    "survey",
+    "propagation",
+    "emission"
+   ],
+   "classified_by": "keywords",
+   "watch": [
+    "CHIME"
+   ]
+  },
   {
    "id": "2612.20072",
    "title": "Probing Dark Matter Substructure with Time-Delay Anomalies in Lensed FRBs",
