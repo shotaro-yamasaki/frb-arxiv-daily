@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-15T02:20:24+00:00",
+ "updated": "2026-12-15T03:21:29+00:00",
  "papers": [
+  {
+   "id": "2612.20072",
+   "title": "Probing Dark Matter Substructure with Time-Delay Anomalies in Lensed FRBs",
+   "abstract": "Dark matter substructures in galactic halos are key $Λ$CDM predictions but remain difficult to detect. Gravitational lensing offers a powerful probe. We propose time-delay anomalies in strongly lensed fast radio bursts (FRBs) as a tool to detect substructures in the lens galaxy. Using the semi-analytic model Galacticus, we generate physically motivated subhalo populations for lens galaxies across host-halo masses, including tidal stripping, tidal heating, and dynamical friction. These subhalos perturb the lensing potential and imprint signatures on measured time delays. We incorporate them into simulated double- and quadruple-image lensing systems and quantify their effects on time delays and on smooth-model reconstructions of the lensed host-galaxy images. We compare these contributions with an uncertainty budget including observational noise, line-of-sight structure, and cosmological-model uncertainty. For the adopted double-image configurations, substructure-induced contributions become appreciable for host-halo masses of $10^{11}$--$10^{12}\\,M_\\odot$, reaching a level comparable to the statistical uncertainty in the higher-mass case. Comparable or larger contributions appear for several image pairs in the corresponding quadruple-image systems. Controlled image-reconstruction tests provide complementary evidence that substructure can leave residuals not readily absorbed by smooth lens models. These results indicate potential sensitivity under the assumed modeling and observing conditions, rather than a calibrated detection significance or a universal host-mass threshold. Strongly lensed FRBs, especially repeaters suitable for precision timing, therefore offer a promising complementary probe of dark matter substructure.",
+   "authors": [
+    "Wei Wang",
+    "Zhengxiang Li",
+    "Zong-Hong Zhu"
+   ],
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "primary_category": "astro-ph.CO",
+   "announce_type": "new",
+   "date": "2026-12-12",
+   "primary": "propagation",
+   "tags": [
+    "propagation"
+   ],
+   "classified_by": "keywords",
+   "watch": [
+    "repeater"
+   ]
+  },
   {
    "id": "2612.17135",
    "title": "The frequency-dependent energy distribution of FRB 20240114A as revealed by the Nan\\c{c}ay Radio Telescope",
