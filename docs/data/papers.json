@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-16T01:20:18+00:00",
+ "updated": "2026-12-16T02:20:21+00:00",
  "papers": [
+  {
+   "id": "2612.23571",
+   "title": "Measuring the Hubble Constant with FRB--Galaxy Angular Cross-Correlations and Application to the Second CHIME/FRB Catalog",
+   "abstract": "The Hubble constant ($H_0$) remains one of the most fundamental yet debated parameters in modern cosmology. While fast radio bursts (FRBs) have emerged as powerful probes for cosmology, their utility has been limited by the small sample with identified host galaxies. In this Letter, we present a novel method to estimate $H_0$ using FRBs without identified host galaxies. These FRBs are more numerous than those with identified hosts. By evaluating the positional angular cross-correlation between dispersion measure ($\\mathrm{DM}$)-binned FRBs and redshift-binned galaxies, we reconstruct the probability distributions of $\\mathrm{DM}$ for different redshifts, from which $H_0$ can be extracted. Applying this method to FRBs from the Second CHIME/FRB Catalog and galaxies from the DESI Legacy Imaging Survey, we obtain $H_0=76.7_{-16.2}^{+25.0}\\,{\\rm km\\,s^{-1}\\,Mpc^{-1}}$ at the $1σ$ confidence level with a $p$-value of $0.014\\pm0.004$. Furthermore, we demonstrate that future samples with 10--30 times more FRBs than the current catalog can achieve a precision of approximately 10\\%, establishing this cross-correlation technique as a powerful, localization-free tool for precision cosmology in the FRB era.",
+   "authors": [
+    "Tomoki Wada",
+    "Tetsuya Hashimoto",
+    "Shotaro Yamasaki",
+    "Tomotsugu Goto"
+   ],
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.HE"
+   ],
+   "primary_category": "astro-ph.CO",
+   "announce_type": "new",
+   "date": "2026-12-15",
+   "primary": "cosmology",
+   "tags": [
+    "cosmology",
+    "survey"
+   ],
+   "classified_by": "keywords",
+   "watch": [
+    "CHIME"
+   ]
+  },
+  {
+   "id": "2612.23264",
+   "title": "A Crustal-Avalanche Mechanism for Repeating Fast Radio Bursts Lacking Earthquake-Like Productivity",
+   "abstract": "Repeating fast radio bursts show aftershock-like timing, but whether larger bursts trigger more successors, as larger earthquakes do, is poorly constrained. Using 17,025 burst entries from four sources observed with FAST, we count successors beyond the sub-second scale of single bursts and find no energy dependence, with a productivity exponent $a_{\\mathrm{eff}}=-0.030\\pm0.030$. Earthquake-like sequences, forward modeled through a stochastic conversion of quake energy to radio energy and a detection threshold, lie 3.8 sigma - 4.8 sigma above this value, and stay above it over a wide family of conversions. A dissipative crustal avalanche of the Olami-Feder-Christensen class, seen through the same conversion and threshold with parameters fixed without timing data, predicts both $a_{\\mathrm{eff}}=-0.027\\pm0.035$ and the weak clustering of the bursts.",
+   "authors": [
+    "Yoshiyuki Inoue",
+    "Shotaro Yamasaki",
+    "Takahiro Hatano"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "cond-mat.stat-mech",
+    "physics.geo-ph"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-12-14",
+   "primary": "repeater",
+   "tags": [
+    "repeater",
+    "progenitor"
+   ],
+   "classified_by": "keywords",
+   "watch": [
+    "FAST"
+   ]
+  },
   {
    "id": "2612.21378",
    "title": "Frequency drift of fast radio bursts: radius-to-frequency mapping in curvature radiation and inverse Compton scattering",
