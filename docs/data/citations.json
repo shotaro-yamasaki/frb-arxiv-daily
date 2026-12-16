@@ -1,9 +1,9 @@
 {
  "citations": [
   {
-   "key": "2026A&A...716A..33B",
+   "key": "arXiv:2610.31664",
    "bibcode": "2026A&A...716A..33B",
-   "arxiv": null,
+   "arxiv": "2610.31664",
    "doi": "10.1051/0004-6361/202662737",
    "title": "Odd radio circle J1555+2726: Observational evidence of shock re-acceleration of fossil plasma",
    "authors": [
@@ -27,9 +27,9 @@
    "cited": [
     "2024MNRAS.528.3854Y"
    ],
-   "first_seen": "2026-12-14",
-   "baseline": false,
-   "journal_seen": null,
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": "2026-12-16",
    "entry_date": "2026-12-13"
   },
   {
@@ -1338,38 +1338,6 @@
    "baseline": false,
    "journal_seen": "2026-11-25",
    "entry_date": "2026-11-22"
-  },
-  {
-   "key": "arXiv:2610.31664",
-   "bibcode": "2026arXiv261031664B",
-   "arxiv": "2610.31664",
-   "doi": "10.48550/arXiv.2610.31664",
-   "title": "Odd radio circle J1555+2726: Observational evidence for shock re-acceleration of fossil plasma",
-   "authors": [
-    "Bruno, L.",
-    "Koribalski, B.",
-    "Norris, R. P.",
-    "Ivleva, A.",
-    "Venturi, T.",
-    "Botteon, A.",
-    "Riseley, C. J.",
-    "Dolag, K.",
-    "Callingham, J. R.",
-    "Shimwell, T. W."
-   ],
-   "n_authors": 10,
-   "pub": "arXiv e-prints",
-   "year": "2026",
-   "journal": false,
-   "refereed": false,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-23"
   },
   {
    "key": "arXiv:2610.31365",
@@ -22931,7 +22899,6 @@
   "2611.24542": "done",
   "2611.24202": "done",
   "2611.21861": "done",
-  "2611.19811": "done",
   "2611.31069": "done",
   "2611.28334": "done",
   "2611.28251": "done",
@@ -22957,7 +22924,8 @@
   "2612.14589": "pending",
   "2612.16024": "pending",
   "2612.17135": "pending",
-  "2612.20072": "pending"
+  "2612.20072": "pending",
+  "2612.20416": "pending"
  },
  "baseline_date": "2026-11-24",
  "my_papers": [
@@ -23139,7 +23107,7 @@
    "arxiv": "2309.17451",
    "refereed": true,
    "citation_count": 20,
-   "new_30d": 2
+   "new_30d": 1
   },
   {
    "bibcode": "2024MNRAS.52711158Y",
@@ -23179,7 +23147,7 @@
    "arxiv": "2206.08983",
    "refereed": true,
    "citation_count": 97,
-   "new_30d": 10
+   "new_30d": 9
   },
   {
    "bibcode": "2022MNRAS.514.5987K",
@@ -23229,7 +23197,7 @@
    "arxiv": "2201.03574",
    "refereed": true,
    "citation_count": 77,
-   "new_30d": 5
+   "new_30d": 4
   },
   {
    "bibcode": "2020arXiv201007796Y",
@@ -23259,7 +23227,7 @@
    "arxiv": "1909.00849",
    "refereed": true,
    "citation_count": 139,
-   "new_30d": 6
+   "new_30d": 5
   },
   {
    "bibcode": "2019MNRAS.483.4175Y",
@@ -23352,5 +23320,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-15T19:38:45+00:00"
+ "updated": "2026-12-16T00:20:24+00:00"
 }
