@@ -853,38 +853,6 @@
    "entry_date": "2016-10-04"
   },
   {
-   "key": "arXiv:2608.22835",
-   "bibcode": "2026ApJ..1012L..32S",
-   "arxiv": "2608.22835",
-   "doi": "10.3847/2041-8213/aebece",
-   "title": "ASKAP Discovery of a Pair of Large Radio Bubbles: On the Origin of Odd Radio Circles",
-   "authors": [
-    "Su, Renzhi",
-    "Gu, Minfeng",
-    "Guo, Hengxiao",
-    "Amrutha, Neelesh",
-    "Chen, Liang",
-    "Shi, Fangzheng",
-    "Zuo, Wenwen",
-    "Zhang, Ruiyu",
-    "Mou, Guobin",
-    "Guo, Fulai"
-   ],
-   "n_authors": 12,
-   "pub": "The Astrophysical Journal Letters",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-12-02",
-   "baseline": false,
-   "journal_seen": "2026-12-02",
-   "entry_date": "2026-11-29"
-  },
-  {
    "key": "arXiv:2609.25810",
    "bibcode": "2026Univ...12..333S",
    "arxiv": "2609.25810",
@@ -931,6 +899,38 @@
    "self": false,
    "cited": [
     "2018PASJ...70...39Y"
+   ],
+   "first_seen": "2026-12-02",
+   "baseline": false,
+   "journal_seen": "2026-12-02",
+   "entry_date": "2026-11-29"
+  },
+  {
+   "key": "arXiv:2608.22835",
+   "bibcode": "2026ApJ..1012L..32S",
+   "arxiv": "2608.22835",
+   "doi": "10.3847/2041-8213/aebece",
+   "title": "ASKAP Discovery of a Pair of Large Radio Bubbles: On the Origin of Odd Radio Circles",
+   "authors": [
+    "Su, Renzhi",
+    "Gu, Minfeng",
+    "Guo, Hengxiao",
+    "Amrutha, Neelesh",
+    "Chen, Liang",
+    "Shi, Fangzheng",
+    "Zuo, Wenwen",
+    "Zhang, Ruiyu",
+    "Mou, Guobin",
+    "Guo, Fulai"
+   ],
+   "n_authors": 12,
+   "pub": "The Astrophysical Journal Letters",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
    ],
    "first_seen": "2026-12-02",
    "baseline": false,
@@ -3826,33 +3826,6 @@
    "entry_date": "2026-05-24"
   },
   {
-   "key": "arXiv:2512.18012",
-   "bibcode": "2026ApJ..1003...24C",
-   "arxiv": "2512.18012",
-   "doi": "10.3847/1538-4357/ae5ba9",
-   "title": "A Shocked Wind Interpretation of an Odd Radio Circle",
-   "authors": [
-    "Coil, Alison L.",
-    "Rupke, David S. N.",
-    "Perrotta, Serena",
-    "Agrawal, Saloni",
-    "Lochhaas, Cassandra"
-   ],
-   "n_authors": 5,
-   "pub": "The Astrophysical Journal",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-05-24"
-  },
-  {
    "key": "2026RAA....26i5008W",
    "bibcode": "2026RAA....26i5008W",
    "arxiv": null,
@@ -3878,6 +3851,33 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-05-24"
+  },
+  {
+   "key": "arXiv:2512.18012",
+   "bibcode": "2026ApJ..1003...24C",
+   "arxiv": "2512.18012",
+   "doi": "10.3847/1538-4357/ae5ba9",
+   "title": "A Shocked Wind Interpretation of an Odd Radio Circle",
+   "authors": [
+    "Coil, Alison L.",
+    "Rupke, David S. N.",
+    "Perrotta, Serena",
+    "Agrawal, Saloni",
+    "Lochhaas, Cassandra"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -3941,38 +3941,6 @@
    "entry_date": "2026-05-24"
   },
   {
-   "key": "arXiv:2602.18294",
-   "bibcode": "2026A&A...709A.154D",
-   "arxiv": "2602.18294",
-   "doi": "10.1051/0004-6361/202658988",
-   "title": "Single- and double-headed odd radio circles in the LOFAR surveys",
-   "authors": [
-    "De Gasperin, F.",
-    "Brüggen, M.",
-    "Pasini, T.",
-    "Andernach, H.",
-    "Ivleva, A.",
-    "Spingola, C.",
-    "Böss, L. M.",
-    "Callingham, J.",
-    "Hardcastle, M.",
-    "Di Gennaro, G."
-   ],
-   "n_authors": 10,
-   "pub": "Astronomy and Astrophysics",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-05-18"
-  },
-  {
    "key": "arXiv:2509.07097",
    "bibcode": "2026ApJ..1003....5L",
    "arxiv": "2509.07097",
@@ -3998,6 +3966,38 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-05-18"
+  },
+  {
+   "key": "arXiv:2602.18294",
+   "bibcode": "2026A&A...709A.154D",
+   "arxiv": "2602.18294",
+   "doi": "10.1051/0004-6361/202658988",
+   "title": "Single- and double-headed odd radio circles in the LOFAR surveys",
+   "authors": [
+    "De Gasperin, F.",
+    "Brüggen, M.",
+    "Pasini, T.",
+    "Andernach, H.",
+    "Ivleva, A.",
+    "Spingola, C.",
+    "Böss, L. M.",
+    "Callingham, J.",
+    "Hardcastle, M.",
+    "Di Gennaro, G."
+   ],
+   "n_authors": 10,
+   "pub": "Astronomy and Astrophysics",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -4782,33 +4782,6 @@
    "entry_date": "2026-02-08"
   },
   {
-   "key": "arXiv:2508.00981",
-   "bibcode": "2026A&A...706A..80I",
-   "arxiv": "2508.00981",
-   "doi": "10.1051/0004-6361/202556716",
-   "title": "Cosmological zoom-in simulation of odd radio circles as merger-driven shocks in galaxy groups",
-   "authors": [
-    "Ivleva, Anna",
-    "Böss, Ludwig M.",
-    "Dolag, Klaus",
-    "Koribalski, Bärbel S.",
-    "Khabibullin, Ildar"
-   ],
-   "n_authors": 5,
-   "pub": "Astronomy and Astrophysics",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-02-08"
-  },
-  {
    "key": "arXiv:2601.11122",
    "bibcode": "2026ApJ...998..127L",
    "arxiv": "2601.11122",
@@ -4914,6 +4887,33 @@
    "self": false,
    "cited": [
     "2016MNRAS.460.2875Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-02-08"
+  },
+  {
+   "key": "arXiv:2508.00981",
+   "bibcode": "2026A&A...706A..80I",
+   "arxiv": "2508.00981",
+   "doi": "10.1051/0004-6361/202556716",
+   "title": "Cosmological zoom-in simulation of odd radio circles as merger-driven shocks in galaxy groups",
+   "authors": [
+    "Ivleva, Anna",
+    "Böss, Ludwig M.",
+    "Dolag, Klaus",
+    "Koribalski, Bärbel S.",
+    "Khabibullin, Ildar"
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -5466,31 +5466,6 @@
    "entry_date": "2025-12-28"
   },
   {
-   "key": "arXiv:2512.11283",
-   "bibcode": "2026MNRAS.545f2043C",
-   "arxiv": "2512.11283",
-   "doi": "10.1093/mnras/staf2043",
-   "title": "The energy structure function of fast radio bursts supports a stochastic origin model",
-   "authors": [
-    "Chen, Yi-Nan",
-    "Zhang, Yong-Kun",
-    "Dai, Zi-Gao"
-   ],
-   "n_authors": 3,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528L.133Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-12-28"
-  },
-  {
    "key": "2026SSPMA..5639601B",
    "bibcode": "2026SSPMA..5639601B",
    "arxiv": null,
@@ -5509,6 +5484,31 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-12-28"
+  },
+  {
+   "key": "arXiv:2512.11283",
+   "bibcode": "2026MNRAS.545f2043C",
+   "arxiv": "2512.11283",
+   "doi": "10.1093/mnras/staf2043",
+   "title": "The energy structure function of fast radio bursts supports a stochastic origin model",
+   "authors": [
+    "Chen, Yi-Nan",
+    "Zhang, Yong-Kun",
+    "Dai, Zi-Gao"
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528L.133Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -5917,38 +5917,6 @@
    "entry_date": "2025-11-02"
   },
   {
-   "key": "arXiv:2509.04981",
-   "bibcode": "2025A&A...702A.219T",
-   "arxiv": "2509.04981",
-   "doi": "10.1051/0004-6361/202556065",
-   "title": "Deep polarimetry study reveals double ring odd radio circle-like structures",
-   "authors": [
-    "Taziaux, Sam",
-    "Bomans, Dominik J.",
-    "Riseley, Christopher J.",
-    "Thomson, Alec J. M.",
-    "Norris, Ray P.",
-    "Basu, Aritra",
-    "Heald, George H.",
-    "Galvin, Timothy J.",
-    "Adebahr, Björn",
-    "Filipović, Miroslav D."
-   ],
-   "n_authors": 13,
-   "pub": "Astronomy and Astrophysics",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-11-02"
-  },
-  {
    "key": "arXiv:2506.09138",
    "bibcode": "2025ApJ...993...37B",
    "arxiv": "2506.09138",
@@ -6024,6 +5992,38 @@
    "self": false,
    "cited": [
     "2022MNRAS.511.1961H"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-11-02"
+  },
+  {
+   "key": "arXiv:2509.04981",
+   "bibcode": "2025A&A...702A.219T",
+   "arxiv": "2509.04981",
+   "doi": "10.1051/0004-6361/202556065",
+   "title": "Deep polarimetry study reveals double ring odd radio circle-like structures",
+   "authors": [
+    "Taziaux, Sam",
+    "Bomans, Dominik J.",
+    "Riseley, Christopher J.",
+    "Thomson, Alec J. M.",
+    "Norris, Ray P.",
+    "Basu, Aritra",
+    "Heald, George H.",
+    "Galvin, Timothy J.",
+    "Adebahr, Björn",
+    "Filipović, Miroslav D."
+   ],
+   "n_authors": 13,
+   "pub": "Astronomy and Astrophysics",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -7158,31 +7158,6 @@
    "entry_date": "2025-07-02"
   },
   {
-   "key": "arXiv:2506.18556",
-   "bibcode": "2025ApJ...987...10K",
-   "arxiv": "2506.18556",
-   "doi": "10.3847/1538-4357/add69d",
-   "title": "Circular Mystery: Exploring Diffuse Emission Surrounding a Radio Galaxy with uGMRT and VLA Multiwavelength Observations",
-   "authors": [
-    "Kumari, Shobha",
-    "Pal, Sabyasachi",
-    "Manik, Souvik"
-   ],
-   "n_authors": 3,
-   "pub": "The Astrophysical Journal",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-06-29"
-  },
-  {
    "key": "arXiv:2411.03126",
    "bibcode": "2025SCPMA..6880406Z",
    "arxiv": "2411.03126",
@@ -7204,6 +7179,31 @@
    "self": false,
    "cited": [
     "2022PASP..134i4106L"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-06-29"
+  },
+  {
+   "key": "arXiv:2506.18556",
+   "bibcode": "2025ApJ...987...10K",
+   "arxiv": "2506.18556",
+   "doi": "10.3847/1538-4357/add69d",
+   "title": "Circular Mystery: Exploring Diffuse Emission Surrounding a Radio Galaxy with uGMRT and VLA Multiwavelength Observations",
+   "authors": [
+    "Kumari, Shobha",
+    "Pal, Sabyasachi",
+    "Manik, Souvik"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -8888,53 +8888,6 @@
    "entry_date": "2024-12-01"
   },
   {
-   "key": "arXiv:2401.08207",
-   "bibcode": "2024ApJ...974..269L",
-   "arxiv": "2401.08207",
-   "doi": "10.3847/1538-4357/ad70af",
-   "title": "Active Galactic Nucleus Jet-inflated Bubbles as Possible Origin of Odd Radio Circles",
-   "authors": [
-    "Lin, Yen-Hsing",
-    "Yang, H.-Y. Karen"
-   ],
-   "n_authors": 2,
-   "pub": "The Astrophysical Journal",
-   "year": "2024",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2024-12-01"
-  },
-  {
-   "key": "arXiv:2408.14100",
-   "bibcode": "2024ApJ...974..125K",
-   "arxiv": "2408.14100",
-   "doi": "10.3847/1538-4357/ad7382",
-   "title": "Correct Criterion of Crustal Failure Driven by Intense Magnetic Stress in Neutron Stars",
-   "authors": [
-    "Kojima, Yasufumi"
-   ],
-   "n_authors": 1,
-   "pub": "The Astrophysical Journal",
-   "year": "2024",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528L.133Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2024-12-01"
-  },
-  {
    "key": "arXiv:2409.11533",
    "bibcode": "2024ApJ...976..199I",
    "arxiv": "2409.11533",
@@ -9051,6 +9004,53 @@
    "self": false,
    "cited": [
     "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2024-12-01"
+  },
+  {
+   "key": "arXiv:2401.08207",
+   "bibcode": "2024ApJ...974..269L",
+   "arxiv": "2401.08207",
+   "doi": "10.3847/1538-4357/ad70af",
+   "title": "Active Galactic Nucleus Jet-inflated Bubbles as Possible Origin of Odd Radio Circles",
+   "authors": [
+    "Lin, Yen-Hsing",
+    "Yang, H.-Y. Karen"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
+   "year": "2024",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2024-12-01"
+  },
+  {
+   "key": "arXiv:2408.14100",
+   "bibcode": "2024ApJ...974..125K",
+   "arxiv": "2408.14100",
+   "doi": "10.3847/1538-4357/ad7382",
+   "title": "Correct Criterion of Crustal Failure Driven by Intense Magnetic Stress in Neutron Stars",
+   "authors": [
+    "Kojima, Yasufumi"
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "year": "2024",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528L.133Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -10263,38 +10263,6 @@
    "entry_date": "2024-08-04"
   },
   {
-   "key": "arXiv:2404.09522",
-   "bibcode": "2024MNRAS.532.3682K",
-   "arxiv": "2404.09522",
-   "doi": "10.1093/mnras/stae1669",
-   "title": "The Physalis system: discovery of ORC-like radio shells around a massive pair of interacting early-type galaxies with offset X-ray emission",
-   "authors": [
-    "Koribalski, Bärbel S.",
-    "Khabibullin, Ildar",
-    "Dolag, Klaus",
-    "Churazov, Eugene",
-    "Norris, Ray P.",
-    "Carretti, Ettore",
-    "Hopkins, Andrew M.",
-    "Vernstrom, Tessa",
-    "Shabala, Stanislav S.",
-    "Gupta, Nikhel"
-   ],
-   "n_authors": 10,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2024",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2024-08-04"
-  },
-  {
    "key": "arXiv:2406.18104",
    "bibcode": "2024PASJ...76..841S",
    "arxiv": "2406.18104",
@@ -10337,6 +10305,38 @@
    "self": false,
    "cited": [
     "2022MNRAS.512.2142Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2024-08-04"
+  },
+  {
+   "key": "arXiv:2404.09522",
+   "bibcode": "2024MNRAS.532.3682K",
+   "arxiv": "2404.09522",
+   "doi": "10.1093/mnras/stae1669",
+   "title": "The Physalis system: discovery of ORC-like radio shells around a massive pair of interacting early-type galaxies with offset X-ray emission",
+   "authors": [
+    "Koribalski, Bärbel S.",
+    "Khabibullin, Ildar",
+    "Dolag, Klaus",
+    "Churazov, Eugene",
+    "Norris, Ray P.",
+    "Carretti, Ettore",
+    "Hopkins, Andrew M.",
+    "Vernstrom, Tessa",
+    "Shabala, Stanislav S.",
+    "Gupta, Nikhel"
+   ],
+   "n_authors": 10,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2024",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -10657,38 +10657,6 @@
    "entry_date": "2024-05-14"
   },
   {
-   "key": "arXiv:2403.09808",
-   "bibcode": "2024A&A...685L...2B",
-   "arxiv": "2403.09808",
-   "doi": "10.1051/0004-6361/202449900",
-   "title": "The galaxy group merger origin of the Cloverleaf odd radio circle system",
-   "authors": [
-    "Bulbul, E.",
-    "Zhang, X.",
-    "Kluge, M.",
-    "Brüggen, M.",
-    "Koribalski, B.",
-    "Liu, A.",
-    "Artis, E.",
-    "Bahar, Y. E.",
-    "Balzer, F.",
-    "Garrel, C."
-   ],
-   "n_authors": 17,
-   "pub": "Astronomy and Astrophysics",
-   "year": "2024",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2024-05-05"
-  },
-  {
    "key": "arXiv:2404.14283",
    "bibcode": "2024ApJ...966L..25X",
    "arxiv": "2404.14283",
@@ -10732,6 +10700,38 @@
    "self": false,
    "cited": [
     "2022MNRAS.511.1961H"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2024-05-05"
+  },
+  {
+   "key": "arXiv:2403.09808",
+   "bibcode": "2024A&A...685L...2B",
+   "arxiv": "2403.09808",
+   "doi": "10.1051/0004-6361/202449900",
+   "title": "The galaxy group merger origin of the Cloverleaf odd radio circle system",
+   "authors": [
+    "Bulbul, E.",
+    "Zhang, X.",
+    "Kluge, M.",
+    "Brüggen, M.",
+    "Koribalski, B.",
+    "Liu, A.",
+    "Artis, E.",
+    "Bahar, Y. E.",
+    "Balzer, F.",
+    "Garrel, C."
+   ],
+   "n_authors": 17,
+   "pub": "Astronomy and Astrophysics",
+   "year": "2024",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -21387,32 +21387,6 @@
    "entry_date": "2026-11-08"
   },
   {
-   "key": "arXiv:2605.05174",
-   "bibcode": "2026A&A...714A.480P",
-   "arxiv": "2605.05174",
-   "doi": "10.1051/0004-6361/202660704",
-   "title": "J1248+4826: A diffuse radio source consistent with re-energized fossil plasma in a galaxy group",
-   "authors": [
-    "Polletta, M.",
-    "Coil, A. L.",
-    "Frye, B. L.",
-    "Dole, H."
-   ],
-   "n_authors": 4,
-   "pub": "Astronomy and Astrophysics",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-11-08",
-   "baseline": false,
-   "journal_seen": null,
-   "entry_date": "2026-11-08"
-  },
-  {
    "key": "arXiv:2607.04792",
    "bibcode": "2026ApJ..1011..184Z",
    "arxiv": "2607.04792",
@@ -21462,6 +21436,32 @@
    "self": false,
    "cited": [
     "2022PASP..134i4106L"
+   ],
+   "first_seen": "2026-11-08",
+   "baseline": false,
+   "journal_seen": null,
+   "entry_date": "2026-11-08"
+  },
+  {
+   "key": "arXiv:2605.05174",
+   "bibcode": "2026A&A...714A.480P",
+   "arxiv": "2605.05174",
+   "doi": "10.1051/0004-6361/202660704",
+   "title": "J1248+4826: A diffuse radio source consistent with re-energized fossil plasma in a galaxy group",
+   "authors": [
+    "Polletta, M.",
+    "Coil, A. L.",
+    "Frye, B. L.",
+    "Dole, H."
+   ],
+   "n_authors": 4,
+   "pub": "Astronomy and Astrophysics",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
    ],
    "first_seen": "2026-11-08",
    "baseline": false,
@@ -22940,6 +22940,26 @@
    "new_30d": 0
   },
   {
+   "bibcode": "2026arXiv261223571W",
+   "title": "Measuring the Hubble Constant with FRB--Galaxy Angular Cross-Correlations and Application to the Second CHIME/FRB Catalog",
+   "year": "2026",
+   "pub": "arXiv e-prints",
+   "arxiv": "2612.23571",
+   "refereed": false,
+   "citation_count": 0,
+   "new_30d": 0
+  },
+  {
+   "bibcode": "2026arXiv261223264I",
+   "title": "A Crustal-Avalanche Mechanism for Repeating Fast Radio Bursts Lacking Earthquake-Like Productivity",
+   "year": "2026",
+   "pub": "arXiv e-prints",
+   "arxiv": "2612.23264",
+   "refereed": false,
+   "citation_count": 0,
+   "new_30d": 0
+  },
+  {
    "bibcode": "2026arXiv261124202Y",
    "title": "A Butterfly Collector's View of Fast Radio Bursts: Repeating Sources Go Quiet within a Few Years",
    "year": "2026",
@@ -23320,5 +23340,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-16T09:20:51+00:00"
+ "updated": "2026-12-16T10:20:31+00:00"
 }
