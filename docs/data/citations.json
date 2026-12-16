@@ -1881,29 +1881,6 @@
    "entry_date": "2026-10-09"
   },
   {
-   "key": "arXiv:2508.04040",
-   "bibcode": "2025PhRvD.112k2013A",
-   "arxiv": "2508.04040",
-   "doi": "10.1103/2v9j-ncf4",
-   "title": "Benchmarks and applications of the nuclear deexcitation event generator NucDeEx",
-   "authors": [
-    "Abe, Seisho"
-   ],
-   "n_authors": 1,
-   "pub": "Physical Review D",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-08"
-  },
-  {
    "key": "arXiv:2508.18110",
    "bibcode": "2025PhRvC.112f4614M",
    "arxiv": "2508.18110",
@@ -1923,6 +1900,29 @@
    ],
    "n_authors": 267,
    "pub": "Physical Review C",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024NIMPA106569480A"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-10-08"
+  },
+  {
+   "key": "arXiv:2508.04040",
+   "bibcode": "2025PhRvD.112k2013A",
+   "arxiv": "2508.04040",
+   "doi": "10.1103/2v9j-ncf4",
+   "title": "Benchmarks and applications of the nuclear deexcitation event generator NucDeEx",
+   "authors": [
+    "Abe, Seisho"
+   ],
+   "n_authors": 1,
+   "pub": "Physical Review D",
    "year": "2025",
    "journal": true,
    "refereed": true,
@@ -3713,34 +3713,6 @@
    "entry_date": "2026-06-08"
   },
   {
-   "key": "arXiv:2604.26574",
-   "bibcode": "2026ApJ..1003..179J",
-   "arxiv": "2604.26574",
-   "doi": "10.3847/1538-4357/ae665c",
-   "title": "Cosmological Evolution of Fast Radio Bursts and Its Rapid Decline Relative to Star Formation Rate",
-   "authors": [
-    "Jia, X. D.",
-    "Gao, D. H.",
-    "Chen, J. H.",
-    "Wu, Q.",
-    "Yi, S. X.",
-    "Wang, F. Y."
-   ],
-   "n_authors": 6,
-   "pub": "The Astrophysical Journal",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2022MNRAS.511.1961H"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-05-31"
-  },
-  {
    "key": "arXiv:2601.19135",
    "bibcode": "2026ApJ..1003..242W",
    "arxiv": "2601.19135",
@@ -3762,6 +3734,34 @@
    "self": false,
    "cited": [
     "2022MNRAS.512.2142Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-05-31"
+  },
+  {
+   "key": "arXiv:2604.26574",
+   "bibcode": "2026ApJ..1003..179J",
+   "arxiv": "2604.26574",
+   "doi": "10.3847/1538-4357/ae665c",
+   "title": "Cosmological Evolution of Fast Radio Bursts and Its Rapid Decline Relative to Star Formation Rate",
+   "authors": [
+    "Jia, X. D.",
+    "Gao, D. H.",
+    "Chen, J. H.",
+    "Wu, Q.",
+    "Yi, S. X.",
+    "Wang, F. Y."
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2022MNRAS.511.1961H"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -17759,6 +17759,31 @@
    "entry_date": "2018-06-24"
   },
   {
+   "key": "arXiv:1805.12265",
+   "bibcode": "2018ApJ...860L...7W",
+   "arxiv": "1805.12265",
+   "doi": "10.3847/2041-8213/aac8e2",
+   "title": "Cosmology with Gravitational Wave/Fast Radio Burst Associations",
+   "authors": [
+    "Wei, Jun-Jie",
+    "Wu, Xue-Feng",
+    "Gao, He"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
+   "year": "2018",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2018PASJ...70...39Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2018-06-17"
+  },
+  {
    "key": "arXiv:1802.09525",
    "bibcode": "2018ApJ...860...73E",
    "arxiv": "1802.09525",
@@ -17778,31 +17803,6 @@
    "self": false,
    "cited": [
     "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2018-06-17"
-  },
-  {
-   "key": "arXiv:1805.12265",
-   "bibcode": "2018ApJ...860L...7W",
-   "arxiv": "1805.12265",
-   "doi": "10.3847/2041-8213/aac8e2",
-   "title": "Cosmology with Gravitational Wave/Fast Radio Burst Associations",
-   "authors": [
-    "Wei, Jun-Jie",
-    "Wu, Xue-Feng",
-    "Gao, He"
-   ],
-   "n_authors": 3,
-   "pub": "The Astrophysical Journal Letters",
-   "year": "2018",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2018PASJ...70...39Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -19436,6 +19436,30 @@
    "entry_date": "2017-02-12"
   },
   {
+   "key": "arXiv:1611.06481",
+   "bibcode": "2017ApJ...835L..21G",
+   "arxiv": "1611.06481",
+   "doi": "10.3847/2041-8213/835/2/L21",
+   "title": "Implications from the Upper Limit of Radio Afterglow Emission of FRB 131104/Swift J0644.5-5111",
+   "authors": [
+    "Gao, He",
+    "Zhang, Bing"
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "year": "2017",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2017-02-12"
+  },
+  {
    "key": "arXiv:1611.03848",
    "bibcode": "2017ApJ...836L...6M",
    "arxiv": "1611.03848",
@@ -19454,30 +19478,6 @@
    "self": false,
    "cited": [
     "2016MNRAS.460.2875Y",
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2017-02-12"
-  },
-  {
-   "key": "arXiv:1611.06481",
-   "bibcode": "2017ApJ...835L..21G",
-   "arxiv": "1611.06481",
-   "doi": "10.3847/2041-8213/835/2/L21",
-   "title": "Implications from the Upper Limit of Radio Afterglow Emission of FRB 131104/Swift J0644.5-5111",
-   "authors": [
-    "Gao, He",
-    "Zhang, Bing"
-   ],
-   "n_authors": 2,
-   "pub": "The Astrophysical Journal Letters",
-   "year": "2017",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
     "2016Natur.530..453K"
    ],
    "first_seen": "2026-11-24",
@@ -20017,32 +20017,6 @@
    "entry_date": "2016-10-09"
   },
   {
-   "key": "arXiv:1603.08207",
-   "bibcode": "2016ApJ...829...27D",
-   "arxiv": "1603.08207",
-   "doi": "10.3847/0004-637X/829/1/27",
-   "title": "Repeating Fast Radio Bursts from Highly Magnetized Pulsars Traveling through Asteroid Belts",
-   "authors": [
-    "Dai, Z. G.",
-    "Wang, J. S.",
-    "Wu, X. F.",
-    "Huang, Y. F."
-   ],
-   "n_authors": 4,
-   "pub": "The Astrophysical Journal",
-   "year": "2016",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2016-09-25"
-  },
-  {
    "key": "arXiv:1608.02345",
    "bibcode": "2016PASA...33...47B",
    "arxiv": "1608.02345",
@@ -20062,6 +20036,32 @@
    ],
    "n_authors": 13,
    "pub": "Publications of the Astronomical Society of Australia",
+   "year": "2016",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2016-09-25"
+  },
+  {
+   "key": "arXiv:1603.08207",
+   "bibcode": "2016ApJ...829...27D",
+   "arxiv": "1603.08207",
+   "doi": "10.3847/0004-637X/829/1/27",
+   "title": "Repeating Fast Radio Bursts from Highly Magnetized Pulsars Traveling through Asteroid Belts",
+   "authors": [
+    "Dai, Z. G.",
+    "Wang, J. S.",
+    "Wu, X. F.",
+    "Huang, Y. F."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
    "year": "2016",
    "journal": true,
    "refereed": true,
@@ -20310,6 +20310,31 @@
    "entry_date": "2016-08-14"
   },
   {
+   "key": "arXiv:1604.03077",
+   "bibcode": "2016MNRAS.460.2875Y",
+   "arxiv": "1604.03077",
+   "doi": "10.1093/mnras/stw1206",
+   "title": "A blind search for prompt gamma-ray counterparts of fast radio bursts with Fermi-LAT data",
+   "authors": [
+    "Yamasaki, Shotaro",
+    "Totani, Tomonori",
+    "Kawanaka, Norita"
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2016",
+   "journal": true,
+   "refereed": true,
+   "self": true,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2016-08-14"
+  },
+  {
    "key": "arXiv:1605.07606",
    "bibcode": "2016ApJ...826..223B",
    "arxiv": "1605.07606",
@@ -20333,31 +20358,6 @@
    "journal": true,
    "refereed": true,
    "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2016-08-14"
-  },
-  {
-   "key": "arXiv:1604.03077",
-   "bibcode": "2016MNRAS.460.2875Y",
-   "arxiv": "1604.03077",
-   "doi": "10.1093/mnras/stw1206",
-   "title": "A blind search for prompt gamma-ray counterparts of fast radio bursts with Fermi-LAT data",
-   "authors": [
-    "Yamasaki, Shotaro",
-    "Totani, Tomonori",
-    "Kawanaka, Norita"
-   ],
-   "n_authors": 3,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2016",
-   "journal": true,
-   "refereed": true,
-   "self": true,
    "cited": [
     "2016Natur.530..453K"
    ],
@@ -20398,15 +20398,16 @@
    "entry_date": "2016-08-14"
   },
   {
-   "key": "arXiv:1601.03636",
-   "bibcode": "2016ApJ...821L...2N",
-   "arxiv": "1601.03636",
-   "doi": "10.3847/2041-8205/821/1/L2",
-   "title": "On Testing the Equivalence Principle with Extragalactic Bursts",
+   "key": "arXiv:1602.07643",
+   "bibcode": "2016ApJ...820L..31T",
+   "arxiv": "1602.07643",
+   "doi": "10.3847/2041-8205/820/2/L31",
+   "title": "Limits on Einstein’s Equivalence Principle from the First Localized Fast Radio Burst FRB 150418",
    "authors": [
-    "Nusser, Adi"
+    "Tingay, S. J.",
+    "Kaplan, D. L."
    ],
-   "n_authors": 1,
+   "n_authors": 2,
    "pub": "The Astrophysical Journal Letters",
    "year": "2016",
    "journal": true,
@@ -20421,16 +20422,15 @@
    "entry_date": "2016-08-14"
   },
   {
-   "key": "arXiv:1602.07643",
-   "bibcode": "2016ApJ...820L..31T",
-   "arxiv": "1602.07643",
-   "doi": "10.3847/2041-8205/820/2/L31",
-   "title": "Limits on Einstein’s Equivalence Principle from the First Localized Fast Radio Burst FRB 150418",
+   "key": "arXiv:1601.03636",
+   "bibcode": "2016ApJ...821L...2N",
+   "arxiv": "1601.03636",
+   "doi": "10.3847/2041-8205/821/1/L2",
+   "title": "On Testing the Equivalence Principle with Extragalactic Bursts",
    "authors": [
-    "Tingay, S. J.",
-    "Kaplan, D. L."
+    "Nusser, Adi"
    ],
-   "n_authors": 2,
+   "n_authors": 1,
    "pub": "The Astrophysical Journal Letters",
    "year": "2016",
    "journal": true,
@@ -20684,32 +20684,6 @@
    "entry_date": "2016-06-12"
   },
   {
-   "key": "arXiv:1604.03546",
-   "bibcode": "2016ApJ...823...93H",
-   "arxiv": "1604.03546",
-   "doi": "10.3847/0004-637X/823/2/93",
-   "title": "A Search for Sub-second Radio Variability Predicted to Arise toward 3C 84 from Intergalactic Dispersion",
-   "authors": [
-    "Hales, C. A.",
-    "Max-Moerbeck, W.",
-    "Roshi, D. A.",
-    "Rupen, M. P."
-   ],
-   "n_authors": 4,
-   "pub": "The Astrophysical Journal",
-   "year": "2016",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2016-06-05"
-  },
-  {
    "key": "arXiv:1603.04880",
    "bibcode": "2016ApJ...824L...3A",
    "arxiv": "1603.04880",
@@ -20734,20 +20708,19 @@
    "entry_date": "2016-06-05"
   },
   {
-   "key": "arXiv:1603.02014",
-   "bibcode": "2016ApJ...822L...7W",
-   "arxiv": "1603.02014",
-   "doi": "10.3847/2041-8205/822/1/L7",
-   "title": "Fast Radio Bursts from the Inspiral of Double Neutron Stars",
+   "key": "arXiv:1604.03546",
+   "bibcode": "2016ApJ...823...93H",
+   "arxiv": "1604.03546",
+   "doi": "10.3847/0004-637X/823/2/93",
+   "title": "A Search for Sub-second Radio Variability Predicted to Arise toward 3C 84 from Intergalactic Dispersion",
    "authors": [
-    "Wang, Jie-Shuang",
-    "Yang, Yuan-Pei",
-    "Wu, Xue-Feng",
-    "Dai, Zi-Gao",
-    "Wang, Fa-Yin"
+    "Hales, C. A.",
+    "Max-Moerbeck, W.",
+    "Roshi, D. A.",
+    "Rupen, M. P."
    ],
-   "n_authors": 5,
-   "pub": "The Astrophysical Journal Letters",
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
    "year": "2016",
    "journal": true,
    "refereed": true,
@@ -20795,6 +20768,33 @@
    ],
    "n_authors": 2,
    "pub": "Journal of Cosmology and Astroparticle Physics",
+   "year": "2016",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2016-06-05"
+  },
+  {
+   "key": "arXiv:1603.02014",
+   "bibcode": "2016ApJ...822L...7W",
+   "arxiv": "1603.02014",
+   "doi": "10.3847/2041-8205/822/1/L7",
+   "title": "Fast Radio Bursts from the Inspiral of Double Neutron Stars",
+   "authors": [
+    "Wang, Jie-Shuang",
+    "Yang, Yuan-Pei",
+    "Wu, Xue-Feng",
+    "Dai, Zi-Gao",
+    "Wang, Fa-Yin"
+   ],
+   "n_authors": 5,
+   "pub": "The Astrophysical Journal Letters",
    "year": "2016",
    "journal": true,
    "refereed": true,
@@ -23340,5 +23340,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-16T11:20:23+00:00"
+ "updated": "2026-12-16T11:47:50+00:00"
 }
