@@ -1,6 +1,102 @@
 {
- "updated": "2026-12-17T04:21:14+00:00",
+ "updated": "2026-12-17T05:20:29+00:00",
  "papers": [
+  {
+   "id": "2612.27156",
+   "title": "Probing Baryonic Feedback with Fast Radio Bursts: Forward Modeling Dispersion Measures across Hydrodynamical Simulations",
+   "abstract": "By tracing the ionized gas density, fast radio burst (FRB) dispersion measures (DMs) open a new window on baryonic feedback models in cosmological simulations. Forward modeling the FRB host and cosmic web DMs in TNG, Illustris, and Simba, we show that the shape of the DM distribution is a sensitive diagnostic of feedback. Stronger feedback, as in Illustris and Simba, removes baryons from halos more efficiently and results in a smaller cosmic DM variance and a lower host DM than the moderate feedback in TNG. Within the cosmic web, diffuse gas carries most of the mean DM, foreground halos of $10^{12}$-$10^{13.5}\\,\\mathrm{M}_{\\odot}$ dominate the distribution width, and more massive halos populate the high-DM tail. We compare the simulations with localized FRBs using a direct, model-agnostic approach and an indirect decomposition approach based on a new model for the cosmic DM distribution, $p(\\mathrm{DM}|z)$. For $10^{11}$-$10^{12.5}\\,\\mathrm{M}_{\\odot}$ halos, probed by the host, TNG provides an upper bound on the amount of ionized gas. For $10^{12}$-$10^{13.5}\\,\\mathrm{M}_{\\odot}$ halos, the cosmic DM distribution is consistent with TNG ($<1σ$), but disfavors the stronger gas redistribution in Simba and Illustris at $2$-$3σ$, and a no-feedback scenario at $3σ$. Constraints above $10^{13.5}\\,\\mathrm{M}_{\\odot}$ remain uncertain, as they depend on the sparsely sampled high-DM tail and the assumed distribution shape. We attribute the previously reported preference for strong feedback to modeling choices that are not supported by the simulations. Our results establish FRBs as a direct probe of baryonic feedback across a broad halo mass range, complementary to kSZ and X-ray observations.",
+   "authors": [
+    "Ralf M. Konietzka",
+    "Daniel J. Eisenstein",
+    "Vadim A. Semenov",
+    "Oliver Zier",
+    "Liam Connor",
+    "Volker Springel",
+    "Romeel Davé",
+    "Lars Hernquist"
+   ],
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "primary_category": "astro-ph.CO",
+   "announce_type": "new",
+   "date": "2026-12-16",
+   "primary": "cosmology",
+   "tags": [
+    "cosmology"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
+  {
+   "id": "2612.27077",
+   "title": "Evidence for the Redshift Evolution of Fast Radio Burst Host Dispersion Measures from Hydrodynamical Simulations and Observations",
+   "abstract": "The host contribution to fast radio burst (FRB) dispersion measures (DMs) is usually treated as a nuisance term that stays constant in the rest frame of each source. Here, we examine the FRB host DM evolution across the hydrodynamical simulations TNG, Illustris, and Simba. Contrary to the common assumption, we find that the host DM evolves strongly with redshift and depends on the baryonic feedback model. Both the median and width of the signal follow a broken power law in redshift, exhibiting a single slope below $z \\simeq 1$ in all three suites. This is in tension with a non-evolving rest-frame host DM, which implies an observed signal that decreases with redshift following a power-law slope of $-1$. We show that stronger feedback produces systematically steeper evolutions and lower amplitudes. The host DM is dominated by halos with masses of $10^{11}$-$10^{12.5}\\,\\mathrm{M}_{\\odot}$ for FRBs tracing young stellar populations, and $10^{11}$-$10^{14}\\,\\mathrm{M}_{\\odot}$ for FRBs tracing older ones. The choice of the progenitor population matters little in Illustris and moderately in TNG, while in Simba, tracing older stellar populations produces a much more extended high-DM tail. We further demonstrate that the star formation rate of the host galaxy provides a good approximation for the host DM. Using localized FRBs, we constrain the mean host DM evolution, finding a slope $β= 0.08 \\pm 0.68$ in the observer frame at redshift $0.3$, which corresponds to $1.08$ in the FRB rest frame. This assumes a fixed cosmic fraction of dispersive electrons, the dominant systematic uncertainty in our study.",
+   "authors": [
+    "Ralf M. Konietzka",
+    "Daniel J. Eisenstein",
+    "Vadim A. Semenov",
+    "Oliver Zier",
+    "Liam Connor",
+    "Volker Springel",
+    "Romeel Davé",
+    "Lars Hernquist"
+   ],
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.CO"
+   ],
+   "primary_category": "astro-ph.GA",
+   "announce_type": "new",
+   "date": "2026-12-16",
+   "primary": "host",
+   "tags": [
+    "host",
+    "cosmology"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
+  {
+   "id": "2612.26082",
+   "title": "A Fast Radio Burst Associated to a 29th Magnitude Host Galaxy by JWST: Implications for FRB Progenitors",
+   "abstract": "Detected by the Australian Square Kilometre Array Pathfinder in 2021, FRB 20210912A is a fast radio burst whose dispersion measure of 1234 pc cm$^{-3}$ places its host galaxy at a redshift of $z \\lesssim 1.8$. Its temporal-polarimetric features are both strikingly similar to those of an otherwise unrelated source (FRB 20181112A) and compatible with widely applied models for neutron star emission, which gave rise to a prediction (based on the known redshift of FRB 20181112A) that FRB~20210912A should have originated at a redshift of $z\\sim1.33$, well within the plausible range allowed by the burst dispersion measure. However, despite a precise localization and very deep optical/near-infrared follow-up (R$>$26.7 mag, K$>$24.9 mag), no host could be identified from ground-based imaging. In this paper, we present JWST/NIRCam imaging that reveals an extremely faint (29th magnitude) galaxy coincident with its location, which is confidently associated as the FRB host. In deep JWST/NIRSpec spectroscopy of this host galaxy, no significant ($>$3$σ$) features are visible, and the host's spectroscopic redshift remains unconfirmed. Within the plausible redshift range given the properties of the FRB and host ($z=1.41_{-0.25}^{+0.21}$), however, it must be an extremely low luminosity dwarf galaxy (lower than any other known host of a non-repeating FRB), and we discuss implications for the FRB host population.",
+   "authors": [
+    "Adam T. Deller",
+    "Themiya Nanayakkara",
+    "Alexa C. Gordon",
+    "Clancy W. James",
+    "Lordrick A. Kahinga",
+    "Lalitwadee Kawinwanichakij",
+    "Akhil Jaini",
+    "Karl Glazebrook",
+    "Keith W. Bannister",
+    "Apurba Bera",
+    "J. Xavier Prochaska",
+    "Ryan M. Shannon",
+    "Wen-fai Fong",
+    "Marcin Glowacki",
+    "Jordan L. Hoffmann",
+    "Lachlan Marnoch",
+    "Stuart D. Ryder",
+    "Nicolas Tejos",
+    "Yuanming Wang"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-12-16",
+   "primary": "host",
+   "tags": [
+    "host",
+    "progenitor"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
   {
    "id": "2612.24466",
    "title": "Induced Cold Anisotropies on CMB Temperature by Cosmic-Web Optical Depth: A New Probe to the Missing Baryon Problem",
