@@ -1,6 +1,35 @@
 {
- "updated": "2026-12-18T01:20:43+00:00",
+ "updated": "2026-12-18T02:20:27+00:00",
  "papers": [
+  {
+   "id": "2612.27819",
+   "title": "A Model Comparison of Power-law Forms for the Differential Energy Distribution of the Hyperactive Repeating FRB 20240114A",
+   "abstract": "Fast Radio Bursts (FRBs) are intense, millisecond-duration radio transients whose physical origin remains unclear. We present a simple framework of power-law functions for the differential energy distribution of repeating FRBs. Starting from $E^{-α}$, we allow three optional modifications: a threshold shift $E\\to E+E_0$ in the power-law factor, a low-energy factor $\\exp(-E_b/E)$, and a high-energy factor $\\exp(-E/E_c)$. Their combinations give eight models. We apply them to a sample of $11{,}553$ bursts of the hyperactive repeater FRB 20240114A detected by FAST. Forms without a high-energy cutoff are disfavoured, whereas the three BIC-competitive cutoff models (TCPL, Lb-CPL and Lb-TCPL) describe the full sample well ($χ^2_ν=0.86$--$1.14$). The time-resolved fits show that the index steepens from the burst-rich to the later, less active phase of the campaign. The cutoff energy shows no monotonic trend. The aim of this work is therefore to provide a simple framework that describes the energy distribution of the FAST repeater sample and that can be applied to larger samples.",
+   "authors": [
+    "Wen-Long Zhang",
+    "Sheng-Lun Xie",
+    "Jun-Jie Wei",
+    "Di Xiao",
+    "Shuang-Xi Yi",
+    "Xue-Feng Wu"
+   ],
+   "categories": [
+    "astro-ph.HE"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-12-17",
+   "primary": "repeater",
+   "tags": [
+    "repeater"
+   ],
+   "classified_by": "keywords",
+   "watch": [
+    "FAST",
+    "20240114A",
+    "repeater"
+   ]
+  },
   {
    "id": "2612.27156",
    "title": "Probing Baryonic Feedback with Fast Radio Bursts: Forward Modeling Dispersion Measures across Hydrodynamical Simulations",
