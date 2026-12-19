@@ -1,5 +1,15 @@
 [
   {
+    "id": "rec-ncts-postdoc-paper",
+    "title": "NCTS 物理組 博士後研究論文獎(Postdoc Paper Award)2027",
+    "funder": "NCTS (Taiwan)",
+    "region": "Taiwan",
+    "url": "https://phys.ncts.ntu.edu.tw/en/program/postdoc_paper_award",
+    "deadline": "2027-04-20",
+    "deadline_estimated": true,
+    "note_ja": "台湾で働く理論系ポスドク向けの論文賞(NCTS 所属でなくてよい)。代表論文1本(2027年の回は2026年中に出版された論文の見込み)、申請書・CV・論文リストをウェブで提出。賞金2万台湾ドル、年最大2名。2026年は3/20公募・4/20締切だったので、2027年の締切は目安。國科會のポスドク賞を先に受けると資格を失うので、こちらを先に出す。公募は ASROC のメール転送ページにも流れる。"
+  },
+  {
     "id": "rec-nstc-rfp",
     "title": "國科會 計畫徵求專區(すべての公募の一覧)",
     "funder": "NSTC (Taiwan)",

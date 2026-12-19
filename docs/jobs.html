@@ -281,8 +281,8 @@ function render(){
     const items = sortItems(D.grants.filter(g => (S.ui.showHidden || (!S.hide[g.id] && g.eligible !== "no")) && (!S.ui.starOnly || S.star[g.id]) && matchQ(g)));
     html += `<div class="note">國科會の計畫徵求専区と、中興大學・台湾大学の研発処が転知している公募を毎日集めています(産学・人文・医療系は除外)。機関内の締切は國科會の締切より早いことが多いので、中興の研発処の公告を優先して確認してください。</div>`;
     html += `<div class="grp">集めた公募</div>` + (items.length ? items.map(grantCard).join("") : '<div class="empty">該当なし</div>');
-    html += `<div class="grp">定期的に出る公募(公式ページで時期と資格を確認)</div>` + (D.recurring_grants||[]).filter(matchQ).map(g => `
-      <div class="card" style="--c:var(--violet)"><div class="badges"><span class="bd" style="--c:var(--cool)">${esc(g.funder)}</span><span class="bd" style="--c:var(--muted)">${esc(REGION[g.region]||g.region)}</span></div>
+    html += `<div class="grp">定期的に出る公募・賞(公式ページで時期と資格を確認)</div>` + (D.recurring_grants||[]).filter(matchQ).slice().sort((x, y) => (x.deadline||"9999").localeCompare(y.deadline||"9999")).map(g => `
+      <div class="card" style="--c:var(--violet)"><div class="badges"><span class="bd" style="--c:var(--cool)">${esc(g.funder)}</span><span class="bd" style="--c:var(--muted)">${esc(REGION[g.region]||g.region)}</span>${g.deadline?deadlineBadge(g.deadline):""}${g.deadline&&g.deadline_estimated?'<span class="bd" style="--c:var(--muted)">締切は目安</span>':""}</div>
       <h3 class="title"><a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.title)}</a></h3><div class="sum">${esc(g.note_ja)}</div></div>`).join("");
   }
   html += `<div class="src"><details><summary>データ源の状態</summary><table>${(D.sources||[]).map(s => `<tr><td class="${s.ok?"ok":"ng"}">${s.ok?"OK":"失敗"}</td><td>${esc(s.name)}</td><td>${s.ok?s.n+" 件":esc(s.error||"")}</td></tr>`).join("")}</table></details></div>`;

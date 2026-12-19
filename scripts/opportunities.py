@@ -1042,6 +1042,8 @@ def grants_pages(old):
             title = one_line(to_text(m.group(2)))
             if len(title) < 10 or not GRANT_KW.search(title) or GRANT_EXCLUDE.search(title):
                 continue
+            if not re.search(r"\d|徵求|徵件|受理|申請|Call|call|Application", title):  # menu links, not announcements
+                continue
             url = absurl(page["url"], m.group(1))
             if url.rstrip("/") == page["url"].rstrip("/") or url.startswith("javascript"):
                 continue
