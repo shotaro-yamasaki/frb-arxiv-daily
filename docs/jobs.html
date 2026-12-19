@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Opportunities · FRB arXiv Daily</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#06070b; --bg2:#0b0d14; --panel:#10131c; --panel2:#151927; --line:#1f2435; --line2:#2a3047;
+  --ink:#e8ebf4; --muted:#8a91a8; --dim:#5a6178;
+  --hot:#ff6a3d; --hot2:#ffb547; --cool:#5ad1ff; --green:#7ee081; --pink:#ff5d8f; --violet:#c792ff;
+  --display:"Space Grotesk","Noto Sans JP",system-ui,sans-serif;
+  --body:"Noto Sans JP",system-ui,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button,input{font:inherit;color:inherit}
+.hero{border-bottom:1px solid var(--line);background:radial-gradient(900px 300px at 85% 0%,rgba(90,209,255,.10),transparent 70%),radial-gradient(700px 260px at 10% 0%,rgba(126,224,129,.07),transparent 70%)}
+.hero-in{max-width:1240px;margin:0 auto;padding:22px 28px 26px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:34px}
+.back{font:500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none}
+.back:hover{color:var(--ink)}
+.upd{font:12px var(--mono);color:var(--dim)}
+.eyebrow{font:500 11.5px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--green);display:flex;align-items:center;gap:10px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+h1{font:700 clamp(30px,4.6vw,50px)/1.08 var(--display);letter-spacing:-.02em;margin:10px 0 0}
+h1 .f{background:linear-gradient(95deg,var(--green),var(--cool));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stats{display:flex;gap:34px;margin-top:22px;flex-wrap:wrap}
+.stat b{display:block;font:600 26px/1.1 var(--display)}
+.stat span{font:500 11px var(--mono);letter-spacing:.08em;color:var(--dim)}
+.stat.a b{color:var(--cool)} .stat.b b{color:var(--green)} .stat.c b{color:var(--hot2)} .stat.d b{color:var(--pink)}
+
+.bar{position:sticky;top:0;z-index:20;background:rgba(6,7,11,.86);backdrop-filter:blur(14px) saturate(1.4);border-bottom:1px solid var(--line)}
+.bar-in{max-width:1240px;margin:0 auto;padding:10px 28px;display:flex;gap:8px 10px;align-items:center;flex-wrap:wrap}
+.tabs{display:flex;gap:4px;margin-right:6px}
+.tab{white-space:nowrap;border:0;background:none;padding:8px 14px;border-radius:9px;cursor:pointer;color:var(--muted);font:500 14.5px var(--display);display:flex;gap:8px;align-items:center}
+.tab:hover{color:var(--ink)}
+.tab.on{background:var(--panel2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line2)}
+.tab .n{font:500 11px var(--mono);background:var(--line);border-radius:999px;padding:1px 7px;color:var(--muted)}
+.tab.on .n{background:var(--green);color:#0d1a0e}
+.seg{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:3px}
+.seg button{border:0;background:none;padding:5px 11px;border-radius:7px;font-size:13px;color:var(--muted);cursor:pointer;white-space:nowrap}
+.seg button.on{background:var(--panel2);color:var(--ink);box-shadow:inset 0 0 0 1px var(--line2)}
+.tog{border:1px solid var(--line);background:var(--panel);border-radius:10px;padding:6px 11px;font-size:13px;color:var(--muted);cursor:pointer;white-space:nowrap}
+.tog.on{color:var(--green);border-color:rgba(126,224,129,.4);background:rgba(126,224,129,.08)}
+.search{flex:1;min-width:160px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:13.5px;outline:none}
+.search:focus{border-color:var(--line2)}
+.sub{max-width:1240px;margin:0 auto;padding:0 28px 10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.lbl{font:500 11px var(--mono);color:var(--dim);letter-spacing:.08em;margin-right:2px}
+
+main{max-width:1240px;margin:0 auto;padding:20px 28px 60px}
+.note{font-size:13px;color:var(--muted);border:1px solid var(--line);border-radius:12px;padding:11px 16px;margin-bottom:16px;background:var(--bg2)}
+.grp{font:500 12px var(--mono);letter-spacing:.12em;color:var(--green);margin:26px 0 2px;display:flex;align-items:center;gap:12px}
+.grp::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(126,224,129,.35),transparent)}
+.card{position:relative;background:linear-gradient(180deg,var(--panel),var(--bg2));border:1px solid var(--line);border-radius:14px;padding:16px 18px 14px 22px;margin:10px 0;overflow:hidden}
+.card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--c,var(--line2))}
+.card:hover{border-color:var(--line2)}
+.card.dim{opacity:.5}
+.badges{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:7px}
+.bd{font:600 10.5px var(--mono);letter-spacing:.06em;border-radius:6px;padding:2px 8px;color:var(--c);border:1px solid color-mix(in srgb,var(--c) 45%,transparent);background:color-mix(in srgb,var(--c) 10%,transparent);white-space:nowrap}
+.title{font:600 16.5px/1.45 var(--display);margin:0}
+.title a{text-decoration:none}
+.title a:hover{color:var(--cool)}
+.inst{color:var(--muted);font-size:13.5px;margin-top:3px}
+.sum{margin-top:8px;font-size:14px}
+.snip{margin-top:8px;font-size:13px;color:var(--muted);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.why{margin-top:6px;font-size:12.5px;color:var(--hot2)}
+.kw{display:flex;gap:5px;flex-wrap:wrap;margin-top:8px}
+.kw span{font:11px var(--mono);color:var(--cool);background:rgba(90,209,255,.08);border-radius:5px;padding:1px 7px}
+.foot{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.meta{font:11.5px var(--mono);color:var(--dim);display:flex;gap:4px 14px;flex-wrap:wrap}
+.acts{display:flex;gap:6px}
+.act{border:1px solid var(--line);background:none;border-radius:8px;padding:3px 10px;font-size:12px;color:var(--muted);cursor:pointer}
+.act:hover{color:var(--ink);border-color:var(--line2)}
+.act.on{color:var(--hot2);border-color:rgba(255,181,71,.45)}
+.act.done.on{color:var(--green);border-color:rgba(126,224,129,.45)}
+.empty{color:var(--dim);text-align:center;padding:40px 0}
+.dl{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.src{margin-top:40px;border-top:1px solid var(--line);padding-top:18px;font:12px var(--mono);color:var(--dim)}
+.src table{border-collapse:collapse;margin-top:8px}
+.src td{padding:2px 14px 2px 0}
+.ok{color:var(--green)} .ng{color:var(--pink)}
+details summary{cursor:pointer;color:var(--muted)}
+@media (max-width:700px){.hero-in,.bar-in,main,.sub{padding-left:16px;padding-right:16px}}
+</style>
+</head>
+<body>
+<div class="hero"><div class="hero-in">
+  <div class="top"><a class="back" href="index.html">← FRB arXiv Daily</a><span class="upd" id="upd"></span></div>
+  <div class="eyebrow"><i></i>Opportunities · 毎朝更新</div>
+  <h1>公募・会議・<span class="f">グラント</span></h1>
+  <div class="stats" id="stats"></div>
+</div></div>
+
+<div class="bar"><div class="bar-in">
+  <div class="tabs" id="tabs"></div>
+  <input class="search" id="q" placeholder="検索(機関・分野・キーワード)">
+</div>
+<div class="sub" id="sub"></div>
+</div>
+
+<main id="main"><div class="empty">読み込み中…</div></main>
+
+<script>
+const S = (() => { try { return JSON.parse(localStorage.getItem("opp-state") || "{}"); } catch (e) { return {}; } })();
+S.star = S.star || {}; S.done = S.done || {}; S.hide = S.hide || {};
+S.ui = Object.assign({tab:"jobs", region:"tw", fit:"astro", ranks:["postdoc","fellowship","faculty","research","other"], newOnly:false, starOnly:false, showHidden:false, sort:"deadline", cregion:"all", cfit:"astro"}, S.ui || {});
+function save(){ try { localStorage.setItem("opp-state", JSON.stringify(S)); } catch (e) {} }
+
+let D = null;
+const today = new Date(); today.setHours(0,0,0,0);
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const days = d => d ? Math.round((new Date(d + "T00:00:00") - today) / 864e5) : null;
+const isNew = it => days(it.first_seen) !== null && days(it.first_seen) >= -3;
+const dlOf = it => it.llm_deadline || it.deadline || null;
+
+const RANK = {postdoc:["ポスドク","--cool"], fellowship:["フェロー","--violet"], faculty:["教員","--green"], research:["研究職","--cool"], senior:["シニア","--dim"], student:["学生","--dim"], staff:["スタッフ","--dim"], other:["その他","--muted"]};
+const TIER = {core:["専門ど真ん中","--hot"], astro:["天文","--hot2"], open:["分野不問","--muted"], offtopic:["分野外?","--dim"], none:["",""]};
+const REGION = {Taiwan:"台湾", Asia:"アジア", Europe:"欧州", "North America":"北米", Oceania:"オセアニア", Other:"その他"};
+
+fetch("data/opportunities.json?" + Date.now()).then(r => r.json()).then(j => { D = j; render(); })
+  .catch(() => { document.getElementById("main").innerHTML = '<div class="empty">データがまだありません。Actions の初回実行を待ってください。</div>'; });
+
+function rankOf(j){ return j.llm_rank && RANK[j.llm_rank] ? j.llm_rank : j.rank; }
+function jobVisible(j){
+  const r = rankOf(j);
+  if (["student","staff"].includes(r) || j.field_ok === false || j.eligible === "no" || r === "senior") return false;
+  return true;
+}
+function fitOK(it, level){
+  if (level === "all") return true;
+  if (level === "phys") return it.tier !== "offtopic";
+  if (level === "core") return it.tier === "core" || (it.fit ?? 0) >= 4;
+  return it.tier === "core" || it.tier === "astro" || (it.fit ?? 0) >= 3;
+}
+function matchQ(it){
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  if (!q) return true;
+  return [it.title, it.institution, it.dept, it.location, it.summary_ja, it.snippet, (it.matched||[]).join(" "), it.funder].join(" ").toLowerCase().includes(q);
+}
+
+function deadlineBadge(d){
+  const n = days(d);
+  if (n === null) return "";
+  const c = n < 0 ? "--dim" : n <= 14 ? "--pink" : n <= 45 ? "--hot2" : "--muted";
+  const t = n < 0 ? "締切済" : n === 0 ? "今日締切" : `締切 ${d}(あと${n}日)`;
+  return `<span class="bd" style="--c:var(${c})">${t}</span>`;
+}
+function actions(id, doneLabel = "応募済み"){
+  return `<div class="acts">
+    <button class="act ${S.star[id]?"on":""}" data-a="star" data-id="${esc(id)}">★</button>
+    <button class="act done ${S.done[id]?"on":""}" data-a="done" data-id="${esc(id)}">${doneLabel}</button>
+    <button class="act" data-a="hide" data-id="${esc(id)}">${S.hide[id]?"戻す":"非表示"}</button></div>`;
+}
+
+function jobCard(j){
+  const r = rankOf(j), t = TIER[j.tier] || TIER.none;
+  const reg = REGION[j.region] || j.region;
+  const elig = j.eligible === "yes" ? '<span class="bd" style="--c:var(--green)">応募可</span>' : j.eligible === "maybe" ? '<span class="bd" style="--c:var(--hot2)">要確認</span>' : j.eligible === "no" ? '<span class="bd" style="--c:var(--pink)">対象外?</span>' : "";
+  const color = j.tier === "core" ? "--hot" : j.tier === "astro" ? "--hot2" : "--line2";
+  return `<div class="card ${S.hide[j.id]||S.done[j.id]?"dim":""}" style="--c:var(${color})">
+    <div class="badges">
+      ${isNew(j)?'<span class="bd" style="--c:var(--green)">NEW</span>':""}
+      <span class="bd" style="--c:var(--cool)">${esc(reg)}</span>
+      <span class="bd" style="--c:var(${RANK[r]?.[1]||"--muted"})">${RANK[r]?.[0]||r}</span>
+      ${t[0]?`<span class="bd" style="--c:var(${t[1]})">${t[0]}</span>`:""}
+      ${j.fit!=null?`<span class="bd" style="--c:var(--violet)">適合 ${j.fit}/5</span>`:""}
+      ${elig}${deadlineBadge(dlOf(j))}
+    </div>
+    <h3 class="title"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
+    <div class="inst">${esc([j.institution, j.dept].filter(Boolean).join(" · "))}${j.location?` — ${esc(j.location)}`:""}</div>
+    ${j.summary_ja?`<div class="sum">${esc(j.summary_ja)}</div>`:`<div class="snip">${esc(j.snippet||"")}</div>`}
+    ${j.why_ja?`<div class="why">${esc(j.why_ja)}</div>`:""}
+    ${(j.matched||[]).length?`<div class="kw">${j.matched.map(m=>`<span>${esc(m)}</span>`).join("")}</div>`:""}
+    <div class="foot"><div class="meta"><span>${esc(j.source)}</span>${j.posted?`<span>掲載 ${esc(j.posted)}</span>`:""}<span>初出 ${esc(j.first_seen||"")}</span></div>${actions(j.id)}</div>
+  </div>`;
+}
+
+function confCard(c){
+  const t = TIER[c.tier] || TIER.none, n = days(c.start);
+  const color = c.tier === "core" ? "--hot" : c.tier === "astro" ? "--hot2" : "--line2";
+  const dls = (c.deadlines||[]).filter(d => days(d.date) >= -1).map(d => `<span class="bd" style="--c:var(${days(d.date)<=14?"--pink":"--hot2"})">${esc(d.label)} ${esc(d.date)}</span>`).join("");
+  return `<div class="card ${S.hide[c.id]?"dim":""}" style="--c:var(${color})">
+    <div class="badges">
+      ${isNew(c)?'<span class="bd" style="--c:var(--green)">NEW</span>':""}
+      <span class="bd" style="--c:var(--cool)">${esc(REGION[c.region]||c.region)}</span>
+      ${t[0]?`<span class="bd" style="--c:var(${t[1]})">${t[0]}</span>`:""}
+      ${c.fit!=null?`<span class="bd" style="--c:var(--violet)">適合 ${c.fit}/5</span>`:""}
+      ${c.open==="no"?'<span class="bd" style="--c:var(--pink)">招待制?</span>':""}
+      <span class="bd" style="--c:var(--muted)">${n>0?`あと${n}日`:"開催中"}</span>
+    </div>
+    <h3 class="title"><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.title)}</a></h3>
+    <div class="inst">${esc(c.start)}${c.end&&c.end!==c.start?` – ${esc(c.end)}`:""}${c.location?` · ${esc(c.location)}`:""}</div>
+    ${c.summary_ja?`<div class="sum">${esc(c.summary_ja)}</div>`:""}
+    ${dls?`<div class="dl">${dls}</div>`:""}
+    ${(c.matched||[]).length?`<div class="kw">${c.matched.map(m=>`<span>${esc(m)}</span>`).join("")}</div>`:""}
+    <div class="foot"><div class="meta"><span>${esc((c.sources||[c.source]).join(" / "))}</span></div>${actions(c.id, "参加予定")}</div>
+  </div>`;
+}
+
+function grantCard(g){
+  const elig = g.eligible === "yes" ? '<span class="bd" style="--c:var(--green)">申請可</span>' : g.eligible === "maybe" ? '<span class="bd" style="--c:var(--hot2)">資格要確認</span>' : g.eligible === "no" ? '<span class="bd" style="--c:var(--pink)">対象外?</span>' : "";
+  return `<div class="card ${S.hide[g.id]||S.done[g.id]?"dim":""}" style="--c:var(${g.score>=4?"--hot2":"--line2"})">
+    <div class="badges">${isNew(g)?'<span class="bd" style="--c:var(--green)">NEW</span>':""}
+      <span class="bd" style="--c:var(--cool)">${esc(g.funder||g.source)}</span>${elig}
+      ${g.fit!=null?`<span class="bd" style="--c:var(--violet)">関連 ${g.fit}/5</span>`:""}${deadlineBadge(dlOf(g))}</div>
+    <h3 class="title"><a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.title)}</a></h3>
+    ${g.summary_ja?`<div class="sum">${esc(g.summary_ja)}</div>`:""}
+    ${g.why_ja?`<div class="why">${esc(g.why_ja)}</div>`:""}
+    <div class="foot"><div class="meta"><span>${esc(g.source)}</span><span>初出 ${esc(g.first_seen||"")}</span></div>${actions(g.id)}</div>
+  </div>`;
+}
+
+function seg(key, opts){
+  return `<div class="seg">${opts.map(([v,l]) => `<button class="${S.ui[key]===v?"on":""}" data-seg="${key}" data-v="${v}">${l}</button>`).join("")}</div>`;
+}
+function tog(key, label){ return `<button class="tog ${S.ui[key]?"on":""}" data-tog="${key}">${label}</button>`; }
+
+function filteredJobs(){
+  return D.jobs.filter(j => {
+    if (!S.ui.showHidden && (S.hide[j.id] || !jobVisible(j))) return false;
+    if (S.ui.region === "tw" && j.region !== "Taiwan") return false;
+    if (S.ui.region === "ov" && j.region === "Taiwan") return false;
+    if (!S.ui.ranks.includes(rankOf(j)) && !S.ui.showHidden) return false;
+    const lvl = (S.ui.region === "tw" && S.ui.fit === "astro") ? "phys" : S.ui.fit;
+    if (!fitOK(j, lvl)) return false;
+    if (S.ui.newOnly && !isNew(j)) return false;
+    if (S.ui.starOnly && !S.star[j.id]) return false;
+    return matchQ(j);
+  });
+}
+function sortItems(a){
+  const k = S.ui.sort;
+  return a.sort((x, y) => k === "new" ? (y.first_seen||"").localeCompare(x.first_seen||"") || (y.score - x.score)
+    : k === "fit" ? ((y.fit ?? y.score/4) - (x.fit ?? x.score/4)) || (y.score - x.score)
+    : (dlOf(x)||"9999").localeCompare(dlOf(y)||"9999"));
+}
+
+function render(){
+  if (!D) return;
+  const visJobs = D.jobs.filter(j => jobVisible(j) && j.tier !== "offtopic");
+  const soon = visJobs.filter(j => { const n = days(dlOf(j)); return n !== null && n >= 0 && n <= 14 && fitOK(j,"astro"); }).length;
+  document.getElementById("upd").textContent = "更新 " + new Date(D.updated).toLocaleString("ja-JP", {timeZone:"Asia/Taipei"}) + "(台湾時間)";
+  document.getElementById("stats").innerHTML = `
+    <div class="stat a"><b>${visJobs.filter(j=>j.region==="Taiwan").length}</b><span>台湾の求人</span></div>
+    <div class="stat b"><b>${visJobs.filter(j=>j.region!=="Taiwan"&&fitOK(j,"astro")).length}</b><span>海外(天文以上)</span></div>
+    <div class="stat c"><b>${visJobs.filter(j => isNew(j) && (j.region === "Taiwan" || fitOK(j,"astro"))).length}</b><span>3日以内の新着</span></div>
+    <div class="stat d"><b>${soon}</b><span>2週間以内に締切</span></div>`;
+  const tabs = [["jobs","求人",visJobs.length],["confs","国際会議",D.conferences.length],["grants","グラント",D.grants.length+(D.recurring_grants||[]).length]];
+  document.getElementById("tabs").innerHTML = tabs.map(([k,l,n]) => `<button class="tab ${S.ui.tab===k?"on":""}" data-tab="${k}">${l}<span class="n">${n}</span></button>`).join("");
+  const sub = document.getElementById("sub"), main = document.getElementById("main");
+  let html = "";
+  if (S.ui.tab === "jobs"){
+    sub.innerHTML = seg("region",[["tw","台湾"],["ov","海外"],["all","すべて"]]) +
+      seg("fit",[["core","専門ど真ん中"],["astro",S.ui.region==="tw"?"台湾は全分野":"天文以上"],["all","すべて"]]) +
+      `<span class="lbl">職種</span>` + ["postdoc","fellowship","faculty","research","other"].map(r => `<button class="tog ${S.ui.ranks.includes(r)?"on":""}" data-rank="${r}">${RANK[r][0]}</button>`).join("") +
+      tog("newOnly","新着") + tog("starOnly","★") + tog("showHidden","除外分も表示") +
+      `<span class="lbl" style="margin-left:6px">並び</span>` + seg("sort",[["deadline","締切"],["new","新着"],["fit","適合度"]]);
+    const items = sortItems(filteredJobs());
+    html += `<div class="note">台湾の求人は物理・天文系の全分野、海外は天文・天体物理に関係するものを表示します。学生・技術職・シニア限定・分野外は除外しています(「除外分も表示」で確認可)。${D.llm?"「応募可/要確認」と日本語要約は Claude の自動判定なので、最終確認は必ず元の公募で。":"ANTHROPIC_API_KEY を設定すると応募資格の自動判定と日本語要約が付きます。"}</div>`;
+    html += items.length ? items.map(jobCard).join("") : '<div class="empty">該当なし</div>';
+  } else if (S.ui.tab === "confs"){
+    sub.innerHTML = seg("cregion",[["asia","台湾・アジア"],["all","すべて"]]) + seg("cfit",[["core","専門ど真ん中"],["astro","天文以上"],["all","すべて"]]) + tog("starOnly","★") + tog("showHidden","非表示も表示");
+    const items = D.conferences.filter(c => (S.ui.showHidden || !S.hide[c.id]) && (S.ui.cregion==="all" || ["Taiwan","Asia"].includes(c.region)) && fitOK(c,S.ui.cfit) && (!S.ui.starOnly || S.star[c.id]) && (c.open !== "no" || S.ui.showHidden) && matchQ(c));
+    html += `<div class="note">これから開かれる天文・天体物理の会議(HEASARC・conference-calendar・INSPIRE から)。月ごとに開催日順。アブストラクト・登録締切が分かるものは表示しています。旅費は「グラント」タブの國科會「出席國際學術會議」補助も参照。</div>`;
+    let month = "";
+    for (const c of items){
+      const m = (c.start||"").slice(0,7);
+      if (m !== month){ month = m; html += `<div class="grp">${m.replace("-","年")}月</div>`; }
+      html += confCard(c);
+    }
+    if (!items.length) html += '<div class="empty">該当なし</div>';
+  } else {
+    sub.innerHTML = tog("starOnly","★") + tog("showHidden","非表示・対象外も表示");
+    const items = sortItems(D.grants.filter(g => (S.ui.showHidden || (!S.hide[g.id] && g.eligible !== "no")) && (!S.ui.starOnly || S.star[g.id]) && matchQ(g)));
+    html += `<div class="note">國科會の計畫徵求専区と、中興大學・台湾大学の研発処が転知している公募を毎日集めています(産学・人文・医療系は除外)。機関内の締切は國科會の締切より早いことが多いので、中興の研発処の公告を優先して確認してください。</div>`;
+    html += `<div class="grp">集めた公募</div>` + (items.length ? items.map(grantCard).join("") : '<div class="empty">該当なし</div>');
+    html += `<div class="grp">定期的に出る公募(公式ページで時期と資格を確認)</div>` + (D.recurring_grants||[]).filter(matchQ).map(g => `
+      <div class="card" style="--c:var(--violet)"><div class="badges"><span class="bd" style="--c:var(--cool)">${esc(g.funder)}</span><span class="bd" style="--c:var(--muted)">${esc(REGION[g.region]||g.region)}</span></div>
+      <h3 class="title"><a href="${esc(g.url)}" target="_blank" rel="noopener">${esc(g.title)}</a></h3><div class="sum">${esc(g.note_ja)}</div></div>`).join("");
+  }
+  html += `<div class="src"><details><summary>データ源の状態</summary><table>${(D.sources||[]).map(s => `<tr><td class="${s.ok?"ok":"ng"}">${s.ok?"OK":"失敗"}</td><td>${esc(s.name)}</td><td>${s.ok?s.n+" 件":esc(s.error||"")}</td></tr>`).join("")}</table></details></div>`;
+  main.innerHTML = html;
+}
+
+document.addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.dataset.tab){ S.ui.tab = b.dataset.tab; }
+  else if (b.dataset.seg){ S.ui[b.dataset.seg] = b.dataset.v; }
+  else if (b.dataset.tog){ S.ui[b.dataset.tog] = !S.ui[b.dataset.tog]; }
+  else if (b.dataset.rank){ const r = b.dataset.rank, a = S.ui.ranks; S.ui.ranks = a.includes(r) ? a.filter(x=>x!==r) : a.concat(r); }
+  else if (b.dataset.a){ const m = S[b.dataset.a], id = b.dataset.id; if (m[id]) delete m[id]; else m[id] = 1; }
+  else return;
+  save(); render();
+});
+document.getElementById("q").addEventListener("input", render);
+</script>
+</body>
+</html>

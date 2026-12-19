@@ -69,3 +69,18 @@ python tests/test_citations.py   # 偽の ADS 応答でロジックを確認(ネ
 - `scripts/phase_manual.json` や `scripts/build_phase.py` を変えると、毎日のワークフローが自動で作り直す。手元では `python scripts/build_phase.py <Transient_Phase_Space> <FRBs/FRB> --cat2 data/chimefrbcat2.csv`。
 - 長周期電波トランジェントと高エネルギー・光学の各種類の値は `scripts/phase_manual.json` に手で入れてある(出典つき)。新しい天体はここに足す。
 - FRBs/Transient_Phase_Space のデータは GPL-3.0(E. Keane)。ページの下に出典を表示している。
+
+## 隠しページ:Opportunities(公募・国際会議・グラント)
+
+`docs/jobs.html` は、自分が応募できそうな求人・参加できそうな国際会議・申請できるグラントを毎朝まとめるページ。トップページからはリンクしていない。トップページで(検索欄の外で)`j` `o` `b` `s` と続けて押すと開く。直接 `…/frb-arxiv-daily/jobs.html` を開いてもよい。
+
+- **求人**: 台湾は TPS(台灣物理學會)徵才訊息・大專教師人才網・NTNU 物理系の公告から物理・天文系の全分野、海外は AcademicJobsOnline と INSPIRE Jobs から天文・天体物理に関係するもの。学生・技術職・シニア限定・分野外は除外(「除外分も表示」で確認できる)。
+- **国際会議**: HEASARC の会議リスト、nbody6ppgpu/conference-calendar、INSPIRE Conferences から、これから開かれる天文・天体物理の会議。
+- **グラント**: 國科會 計畫徵求專區、中興大學研發處の計畫公告、台湾大学研発処の Call for proposals から(産学・人文・工学系などは除外)。定期公募(JSPS 海外特別研究員、MSCA、Humboldt など)は `data/grants_recurring.json` に手で書いたリスト。
+- **適合度**: `opportunities_config.json` の `relevance` のキーワード(FRB、magnetar、neutron star、transient など)で採点し、「専門ど真ん中/天文/分野不問」に分ける。`profile` を書き換えると判定の基準が変わる。
+- **自動判定(任意)**: Secret `ANTHROPIC_API_KEY` を設定すると、Claude が新着ごとに応募資格(応募可/要確認/対象外?)・適合度(0–5)・日本語要約・締切を付ける。結果は保存されるので、費用がかかるのは新着の分だけ。`profile.phd_year` に博士取得年を入れると、「博士取得後 N 年以内」の条件も判定できる。
+- **更新**: ワークフロー "Update opportunities" が毎朝 07:43(台湾時間)に実行し、`docs/data/opportunities.json` を更新する。サイトへの反映は直後の "Update FRB papers" の実行時。手動実行もできる(`only` に `jobs` などを入れると一部だけ更新)。
+- ★・応募済み・非表示はブラウザに保存される(端末ごと)。
+- AAS Job Register は自動アクセスを拒否する(HTTP 403)ため対象外。AAS の求人は手で確認する。
+
+ローカルで試す: `pip install pyyaml && python scripts/opportunities.py`(一部だけなら `python scripts/opportunities.py conferences`)。
