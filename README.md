@@ -72,7 +72,7 @@ python tests/test_citations.py   # 偽の ADS 応答でロジックを確認(ネ
 
 ## 隠しページ:Opportunities(公募・国際会議・グラント)
 
-`docs/jobs.html` は、自分が応募できそうな求人・参加できそうな国際会議・申請できるグラントを毎朝まとめるページ。トップページからはリンクしていない。トップページで(検索欄の外で)`j` `o` `b` `s` と続けて押すと開く。直接 `…/frb-arxiv-daily/jobs.html` を開いてもよい。
+`docs/jobs.html` は、自分が応募できそうな求人・参加できそうな国際会議・申請できるグラントを毎朝まとめるページ。トップページからはリンクしていない。トップページで(検索欄の外で)`j` `o` `b` と続けて押すと開く。直接 `…/frb-arxiv-daily/jobs.html` を開いてもよい。
 
 - **求人**: 台湾は TPS(台灣物理學會)徵才訊息・大專教師人才網・NTNU 物理系の公告から物理・天文系の全分野、海外は AcademicJobsOnline と INSPIRE Jobs から天文・天体物理に関係するもの。学生・技術職・シニア限定・分野外は除外(「除外分も表示」で確認できる)。
 - **国際会議**: HEASARC の会議リスト、nbody6ppgpu/conference-calendar、INSPIRE Conferences から、これから開かれる天文・天体物理の会議。
