@@ -50,6 +50,9 @@ def fetch(url, timeout=40, data=None, headers=None, tries=2):
             with urllib.request.urlopen(req, timeout=timeout) as r:
                 raw = r.read()
                 cs = r.headers.get_content_charset() or "utf-8"
+            if raw[:2] == b"\x1f\x8b":  # some servers gzip even when not asked
+                import gzip  # noqa: PLC0415
+                raw = gzip.decompress(raw)
             try:
                 return raw.decode(cs, errors="replace")
             except LookupError:
@@ -371,7 +374,11 @@ def jobs_tjn(old):
     def get(url, data=None):
         req = urllib.request.Request(url, data=data, headers={"User-Agent": UA})
         with opener.open(req, timeout=60) as r:
-            return r.read().decode("utf-8", errors="replace")
+            raw = r.read()
+        if raw[:2] == b"\x1f\x8b":
+            import gzip  # noqa: PLC0415
+            raw = gzip.decompress(raw)
+        return raw.decode("utf-8", errors="replace")
 
     first = get(base + "Index")
     tok = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', first)
@@ -391,7 +398,7 @@ def jobs_tjn(old):
             new = [r for r in got if r[0] not in rows]
             for r in got:
                 rows[r[0]] = r
-            if not new:
+            if not got or (page_no > 1 and not new):
                 break
         except Exception as e:  # noqa: BLE001
             errors.append(f"search: {e}")
