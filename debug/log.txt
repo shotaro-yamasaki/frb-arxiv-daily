@@ -1,0 +1,19 @@
+Traceback (most recent call last):
+  File "/home/runner/work/frb-arxiv-daily/frb-arxiv-daily/scripts/opportunities.py", line 311, in run_source
+    items = fn(*args)
+            ^^^^^^^^^
+  File "/home/runner/work/frb-arxiv-daily/frb-arxiv-daily/scripts/opportunities.py", line 643, in jobs_aas
+    raise RuntimeError(errs[0])
+RuntimeError: HTTPError: HTTP Error 403: Forbidden
+[ok] TPS 徵才訊息: 12
+  tjn: 20 rows, 0 physics/astro; errors: []
+[ok] 大專教師人才網: 0
+  ajo: 1 list page(s), 0 candidates
+[ok] AcademicJobsOnline: 0
+[FAIL] AAS Job Register: HTTPError: HTTP Error 403: Forbidden
+[ok] INSPIRE Jobs: 21
+[ok] HEASARC meetings: 19
+[ok] conference-calendar (GitHub): 9
+[ok] INSPIRE Conferences: 0
+jobs=31 conferences=27 grants=33
+Failed sources: AAS Job Register
