@@ -30,7 +30,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((ROOT / "opportunities_config.json").read_text())
-OUT = ROOT / "docs" / "data" / "opportunities.json"
+OUT = ROOT / "docs" / "data" / "opportunities.json"          # what the page loads (no full texts)
+STATE = ROOT / "data" / "opportunities_state.json"           # full texts, LLM results: the cache
 RECURRING = ROOT / "data" / "grants_recurring.json"
 TODAY = dt.date.today()
 NOW = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -314,11 +315,12 @@ def llm_grant(g):
 # ---------------------------------------------------------------- state
 
 def load_state():
-    if OUT.exists():
-        try:
-            return json.loads(OUT.read_text())
-        except json.JSONDecodeError:
-            pass
+    for f in (STATE, OUT):
+        if f.exists():
+            try:
+                return json.loads(f.read_text())
+            except json.JSONDecodeError:
+                pass
     return {"jobs": [], "conferences": [], "grants": []}
 
 
@@ -1132,8 +1134,13 @@ def main():
         "grants": sorted((slim(g) for g in grants), key=lambda g: (g.get("llm_deadline") or g.get("deadline") or "9999")),
         "recurring_grants": recurring,
     }
+    STATE.parent.mkdir(parents=True, exist_ok=True)
+    STATE.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
+    public = dict(out)
+    for key in ("jobs", "conferences", "grants"):
+        public[key] = [{k: v for k, v in it.items() if k != "desc"} for it in out[key]]
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")))
+    OUT.write_text(json.dumps(public, ensure_ascii=False, separators=(",", ":")))
     print(f"jobs={len(out['jobs'])} conferences={len(out['conferences'])} grants={len(out['grants'])}")
     bad = [s["name"] for s in SOURCES if not s["ok"]]
     if bad:

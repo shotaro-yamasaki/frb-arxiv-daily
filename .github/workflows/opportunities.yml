@@ -37,7 +37,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data/opportunities.json
+          git add docs/data/opportunities.json data/opportunities_state.json
           if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git commit -m "Update opportunities $(date -u +%Y-%m-%d)"
           for i in 1 2 3; do
