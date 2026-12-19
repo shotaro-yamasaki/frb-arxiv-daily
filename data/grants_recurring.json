@@ -1,0 +1,66 @@
+[
+  {
+    "id": "rec-nstc-rfp",
+    "title": "國科會 計畫徵求專區(すべての公募の一覧)",
+    "funder": "NSTC (Taiwan)",
+    "region": "Taiwan",
+    "url": "https://www.nstc.gov.tw/folksonomy/rfpList",
+    "note_ja": "国科会の公募はすべてここに出る。下の自動収集でも拾っているが、念のため直接確認用。"
+  },
+  {
+    "id": "rec-nstc-general",
+    "title": "國科會 專題研究計畫(一般研究計畫)",
+    "funder": "NSTC (Taiwan)",
+    "region": "Taiwan",
+    "url": "https://www.nstc.gov.tw/",
+    "note_ja": "毎年冬に受付(機関内締切は国科会の締切より早い)。主持人資格(専任・専案教員/研究員)が必要なので、現在の身分で申請できるか研発処に確認する。"
+  },
+  {
+    "id": "rec-nstc-young",
+    "title": "國科會 青穗學者 / 2030跨世代年輕學者方案",
+    "funder": "NSTC (Taiwan)",
+    "region": "Taiwan",
+    "url": "https://www.nstc.gov.tw/",
+    "note_ja": "若手向けの大型支援。年度ごとに徵求公告が出る。資格(年齢・博士取得後年数・所属)は公告で確認。"
+  },
+  {
+    "id": "rec-nstc-travel",
+    "title": "國科會 補助國內專家學者出席國際學術會議",
+    "funder": "NSTC (Taiwan)",
+    "region": "Taiwan",
+    "url": "https://www.nstc.gov.tw/",
+    "note_ja": "国際会議の旅費補助。会議ごとに申請。会議タブの候補と合わせて使う。"
+  },
+  {
+    "id": "rec-jsps-ab",
+    "title": "JSPS 海外特別研究員",
+    "funder": "JSPS (Japan)",
+    "region": "Japan",
+    "url": "https://www.jsps.go.jp/j-ab/ab_sin.html",
+    "note_ja": "日本の若手研究者が海外の研究機関で長期に研究するための支援。日本の大学等に所属する研究者またはそれを志望する者が対象。博士取得後年数などの資格は毎年の募集要項で確認。"
+  },
+  {
+    "id": "rec-jsps-rra",
+    "title": "JSPS 海外特別研究員-RRA",
+    "funder": "JSPS (Japan)",
+    "region": "Japan",
+    "url": "https://www.jsps.go.jp/j-ab/rra_sin.html",
+    "note_ja": "出産・育児などで研究を中断した研究者向けの海外特別研究員。"
+  },
+  {
+    "id": "rec-msca-pf",
+    "title": "Marie Skłodowska-Curie Postdoctoral Fellowships",
+    "funder": "European Commission",
+    "region": "Europe",
+    "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships",
+    "note_ja": "欧州の受入機関と組んで申請する個人フェローシップ。年1回の公募。移動要件(受入国での居住歴)がある。"
+  },
+  {
+    "id": "rec-humboldt",
+    "title": "Humboldt Research Fellowship",
+    "funder": "Alexander von Humboldt Foundation",
+    "region": "Europe",
+    "url": "https://www.humboldt-foundation.de/en/apply/sponsorship-programmes/humboldt-research-fellowship",
+    "note_ja": "ドイツの受入研究者と組んで申請。締切なしの随時受付。"
+  }
+]

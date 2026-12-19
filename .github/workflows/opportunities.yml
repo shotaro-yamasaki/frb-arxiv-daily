@@ -1,0 +1,50 @@
+name: Update opportunities (jobs, conferences, grants)
+
+on:
+  schedule:
+    # 07:43 Taipei time every day; the hourly "Update FRB papers" run then republishes the site.
+    - cron: "43 23 * * *"
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Run only some parts (space separated: jobs conferences grants). Empty = all"
+        default: ""
+  push:
+    branches: [opportunities-dev]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-papers
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml
+      - name: Collect
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+          CONTACT: ${{ vars.ARXIV_CONTACT }}
+        run: python scripts/opportunities.py ${{ inputs.only }}
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/opportunities.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "Update opportunities $(date -u +%Y-%m-%d)"
+          for i in 1 2 3; do
+            git push origin HEAD:${GITHUB_REF_NAME} && exit 0
+            sleep $((i * 5))
+            git pull --rebase -X theirs origin ${GITHUB_REF_NAME}
+          done
+          exit 1

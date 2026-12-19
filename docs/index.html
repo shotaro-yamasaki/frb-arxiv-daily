@@ -509,13 +509,14 @@ document.querySelector(".lang").addEventListener("click", e => {
   store.lang = b.dataset.lang; save(); applyLang(); renderStats(); render();
 });
 
-/* hidden: type "cite" anywhere (outside the search box) to open the citation page */
+/* hidden: type "cite" (citation page) or "jobs" (opportunities page) anywhere outside the search box */
 (function () {
   let buf = "";
   addEventListener("keydown", e => {
     if (e.target.closest("input, textarea") || e.metaKey || e.ctrlKey || e.altKey) return;
     buf = (buf + e.key.toLowerCase()).slice(-4);
     if (buf === "cite") location.href = "me.html";
+    if (buf === "jobs") location.href = "jobs.html";
   });
   // On phones: tap the title 5 times quickly.
   let taps = 0, timer = null;
