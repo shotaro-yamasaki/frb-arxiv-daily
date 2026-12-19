@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="zh-tw" data-root="/EduJin">
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <!-- Meta, title, CSS, favicons, etc. -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- <link rel="icon" href="~/images/favicon.ico" type="image/ico" /> -->
+
+    <title>&#x6559;&#x80B2;&#x90E8;&#x5168;&#x570B;&#x5927;&#x5C08;&#x6559;&#x5E2B;&#x4EBA;&#x624D;&#x7DB2; - &#x641C;&#x5C0B;&#x7D50;&#x679C;</title>
+    <!-- Bootstrap -->
+    <link href="/EduJin/lib/bootstrap/dist/css/bootstrap.css" rel="stylesheet" />
+    <!-- Font Awesome -->
+    <link href="/EduJin/vendors/font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    <!-- NProgress -->
+    <link href="/EduJin/vendors/nprogress/nprogress.css" rel="stylesheet">
+    <link href="/EduJin/css/CustomStyle.css" rel="stylesheet" />
+
+    <link href="/EduJin/css/datatables.min.css" rel="stylesheet" />
+
+    <!-- Custom Theme Style -->
+    <link href="/EduJin/css/select2.css" rel="stylesheet" />
+    <link href="/EduJin/css/sweetalert.css" rel="stylesheet" />
+
+    <!-- datepicker -->
+    <link href="/EduJin/css/datepicker/bootstrap-datepicker3.css" rel="stylesheet" />
+
+    
+
+</head>
+<style>
+    h2 {
+        font-size: 1.5rem;
+    }
+</style>
+<body>
+   
+
+    <!-- jQuery -->
+    <script src="/EduJin/vendors/jquery/jq3.6.js"></script>
+    
+<style>
+    @media(max-width: 992px) and (min-width: 767px) {
+        .keyWord {
+            width: 135px !important;
+        }
+    }
+
+    @media(min-width: 767px) {
+        .mdHidden {
+            display: block !important;
+        }
+
+        .mdShow {
+            display: none !important;
+        }
+    }
+
+    @media(max-width: 767px) {
+        .mdHidden {
+            display: none !important;
+        }
+
+        header {
+            padding: 0;
+        }
+
+        .title-br-hidden {
+            display: none;
+        }
+
+        .title-br-show {
+            display: block;
+        }
+        .mdShow {
+            display: flex !important;
+            padding: 0;
+            margin: 0;
+            max-width: 100%;
+            width: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            background-color: #e8e8e8;
+            z-index: 999;
+        }
+
+        #collapsibleNavbar {
+            position: fixed;
+            top: 0;
+            right: -300px;
+            z-index: 9999;
+            background-color: #f3f3f3;
+            height: 100vh;
+            overflow: scroll;
+        }
+      
+    }
+
+    @media(max-width: 500px) {
+
+        .title-br-hidden {
+            display: none;
+        }
+
+        .title-br-show {
+            display: block;
+        }
+    }
+
+    @media(min-width: 500px) {
+        .title-br-hidden {
+            display: block;
+        }
+
+        .title-br-show {
+            display: none;
+        }
+    }
+
+    #SearchBtn {
+        color: #000000;
+        text-decoration: none
+    }
+
+   
+        #SearchBtn:hover {
+            color: #0f4fa3;
+        }
+
+    #SearchBtn:focus {
+        color: #0f4fa3;
+    }
+    .SearchBtn {
+        display: none;
+        width: 100%;
+    }
+
+    .btn-login, .btn-primary, .btn-info {
+        color: black;
+    }
+
+        .btn-login:hover {
+            color: #ffffff;
+        }
+
+    :focus {
+        outline: #ffc107 3px solid !important;
+    }
+
+    .navbar-toggler :focus {
+        outline: #ffc107 3px solid;
+    }
+    .linkBTN {
+        margin-left: 10px;
+    }
+</style>
+<noscript>您的瀏覽器不支援JavaScript功能，若網頁功能無法正常使用時，請開啟瀏覽器JavaScript狀態</noscript>
+
+<header class="d-xs-none">
+    <a href="#mainContent" id="gotocenter" title="移至主要內容" tabindex="1" class="sr-only sr-only-focusable">跳到主要內容</a>
+    <div class="container mdHidden">
+        <div class="row align-self-stretch">
+            <div class="col-md-8 col-xs-8">
+                <a class="@*d-flex*@ align-items-center" href="/EduJin">
+                    <img src="/EduJin/images/logo-1.png" alt="">
+                    <h1>教育部全國大專教師人才網</h1>
+                    <img src="/EduJin/images/logo-2.png" alt="">
+                </a>
+            </div>
+            <div class="col-md-4 col-xs-4 d-flex align-items-center">
+                <div class="ml-auto">
+                    <a title="上方功能區" accesskey="U" id="U" href="#U">:::</a>
+                    <input class="btn btn-primary linkBTN" href="/EduJin/Member/Register" type="button" value="&#x8A3B;&#x518A;"></input>
+                    <input class="btn btn-login linkBTN" href="/EduJin/Member/Login" type="button" value="&#x767B;&#x5165;"></input>
+                    
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+</header>
+
+<nav class="navbar navbar-expand-md bg-dark navbar-dark">
+    <div class="container mdHidden">
+        <a class="navbar-brand d-md-none d-lg-none" href="#">
+            教育部全國大專教師人才網
+        </a>
+        <div class="collapse navbar-collapse">
+            <style>
+    .useful {
+        background-color: #54b6b9;
+    }
+</style>
+
+<ul class="navbar-nav mr-auto">
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/EduJin/Front/Index">
+                            &#x9996;&#x9801;
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/EduJin/News/Index">
+                            &#x6700;&#x65B0;&#x6D88;&#x606F;
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/EduJin/Opening/Index">
+                            &#x8077;&#x7F3A;&#x67E5;&#x8A62;
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/EduJin/QA/Index">
+                            Q&amp;A
+                                        </a>
+                                    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="/EduJin/Front/SiteMap"  >
+            網站導覽
+        </a>
+    </li>
+
+</ul>
+
+
+
+<form action="/EduJin/Opening/KeyWordSearch" id="KeyWordSearchForm" method="post">                <div class="input-group">
+                    <input class="form-control keyWord" type="search" placeholder="請輸入文字" required="required" aria-label="Search" name="keyWord">
+                    <div class="input-group-append">
+                        <button class="btn btn-info" type="submit" name="KeyWordSearch">
+                            <span class="sr-only">關鍵字查詢</span>
+                            <i class="fa fa-search" aria-hidden="true"></i>
+                        </button>
+                    </div>
+                </div>
+<input name="__RequestVerificationToken" type="hidden" value="CfDJ8NoEPsC61kxNnKOGn445rcSpCtn3BTjkdWDVu5YybRK6DGFI53u2xQ-R9u6nV1yRzYgJiaPLXTKGF6Mb-RZ8W4GsHDDu84Dd9IHYh3kIYSve9Tv8oO1wHI0Qd2xPrBkh5pbmN06jYKM_DfvxdRiQsYU" /></form>        </div>
+    </div>
+
+    <div class="container mdShow">
+        <div class="row align-self-stretch w-100">
+            <div class="col mr-auto">
+                <a class="d-flex align-items-center m-0" href="/EduJin">
+                    <img src="/EduJin/images/logo-1.png" alt="" style="padding: 3px;">
+                    <div class="title-br-hidden">
+                        <span class="d-inline-block" style="font-size: 1.875rem">教育部全國大專教師人才網</span>
+                    </div>
+                    <div class="title-br-show" style="width: 160px;">
+                        <span class="d-inline-block" style="font-size: 1.875rem">教育部</span>
+                        <br />
+                        <span class="d-inline-block" style="font-size: 1.375rem">大專教師人才網</span>
+                    </div>
+                </a>
+            </div>
+            <div class="d-flex align-items-center">
+                <div class="ml-auto">
+                    <button class="navbar-toggler" type="button" onclick="rightMenu()" aria-label="漢堡選單" aria-expanded="false">
+                        <p class="d-none">防止button內無value</p>
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+<form action="/EduJin/Opening/KeyWordSearch" class="mt-2 SearchBtn" id="KeyWordSearchForm" method="post">            <div class="input-group">
+                <input class="form-control keyWord" type="search" placeholder="請輸入文字" required="required" aria-label="Search" name="keyWord" aria-labelledby="KeyWordSearch">
+                <div class="input-group-append">
+                    <button class="btn btn-info" type="submit" name="KeyWordSearch" id="KeyWordSearch">
+                        <span class="sr-only">關鍵字查詢</span>
+                        <i class="fa fa-search" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+<input name="__RequestVerificationToken" type="hidden" value="CfDJ8NoEPsC61kxNnKOGn445rcSpCtn3BTjkdWDVu5YybRK6DGFI53u2xQ-R9u6nV1yRzYgJiaPLXTKGF6Mb-RZ8W4GsHDDu84Dd9IHYh3kIYSve9Tv8oO1wHI0Qd2xPrBkh5pbmN06jYKM_DfvxdRiQsYU" /></form>
+        <div class="navbar-collapse p-2 " id="collapsibleNavbar" aria-hidden="true" tabindex="-1">
+            <div class="w-100">
+                <a href="javascript:void(0);" style="color:black;text-decoration: none;" aria-label="關閉選單" onclick="closeMenu()">x</a>
+
+            </div>
+            <input class="btn btn-primary linkBTN" href="/EduJin/Member/Register" type="button" value="&#x8A3B;&#x518A;"></input>
+            <input class="btn btn-login linkBTN" href="/EduJin/Member/Login" type="button" value="&#x767B;&#x5165;"></input>
+            
+
+            <div class="w-100" style="padding:10px 0 8px">
+                <a href="javascript:void(0);" class="" id="SearchBtn" onclick="SearchShow()" aria-label="搜尋">搜尋</a>
+
+            </div>
+
+            <style>
+    .useful {
+        background-color: #54b6b9;
+    }
+</style>
+
+<ul class="navbar-nav mr-auto">
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/EduJin/Front/Index">
+                            &#x9996;&#x9801;
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/EduJin/News/Index">
+                            &#x6700;&#x65B0;&#x6D88;&#x606F;
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/EduJin/Opening/Index">
+                            &#x8077;&#x7F3A;&#x67E5;&#x8A62;
+                                        </a>
+                                    </li>
+                                    <li class="nav-item">
+                                        <a class="nav-link" href="/EduJin/QA/Index">
+                            Q&amp;A
+                                        </a>
+                                    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="/EduJin/Front/SiteMap"  >
+            網站導覽
+        </a>
+    </li>
+
+</ul>
+
+
+
+        </div>
+    </div>
+</nav>
+<div class="modal modal-background col-lg-12 in" id="TimeoutDiv" role="dialog" style="display: none;position: fixed;overflow:visible !important"></div>
+
+<!-- sweetalert -->
+<script src="/EduJin/js/sweetalert.min.js"></script>
+<link href="/EduJin/css/sweetalert.css" rel="stylesheet" />
+<script>
+    function rightMenu() {
+        if (!$("#collapsibleNavbar").hasClass("rightShow")) {
+             $("#collapsibleNavbar").addClass("rightShow").animate({ right: 0 }, 400);
+        } 
+       SetMenu();
+
+    }
+       function closeMenu() {
+        if ($("#collapsibleNavbar").hasClass("rightShow")) {
+             $("#collapsibleNavbar").removeClass("rightShow").animate({ right: -300 }, 400);
+        }  
+        SetMenu();
+
+    }
+    function SetMenu() {
+      const $menu = $("#collapsibleNavbar");
+
+      const focusableSelectors = 'a, button, input, select, textarea, [tabindex]';
+
+      const isOpen = $menu.hasClass("rightShow");
+
+      if (isOpen) {
+        $menu.attr("aria-hidden", "false");
+        $(".navbar-toggler").attr("aria-expanded", "true");
+        $menu.find(focusableSelectors).each(function () {
+          const $el = $(this);
+          const originalTab = $el.attr("data-original-tabindex");
+
+          if (originalTab !== undefined) {
+            $el.attr("tabindex", originalTab);
+          } else {
+            this.removeAttribute('tabindex');
+          }
+        });
+
+      } else {
+        $menu.attr("aria-hidden", "true");
+        $(".navbar-toggler").attr("aria-expanded", "false");
+
+        $menu.find(focusableSelectors).each(function () {
+          const $el = $(this);
+          const currentTab = $el.attr("tabindex");
+
+          // 如果目前已經是 -1，就不處理
+          if (currentTab === "-1") return;
+
+          // 如果沒有被記錄過，就存起來
+          if ($el.attr("data-original-tabindex") === undefined) {
+            if (currentTab !== undefined) {
+              $el.attr("data-original-tabindex", currentTab);
+            }
+          }
+
+          $el.attr("tabindex", "-1");
+        });
+      }
+    }
+
+    function SearchShow() {
+        $(".SearchBtn").css("display", "initial");
+         $('input[name="keyWord"]').focus();
+        $("#collapsibleNavbar").removeClass("rightShow").animate({ right: -300 }, 400);
+    }
+
+    var sessionTimout = 0;
+    var sessionTimout_second;
+    var approximateStart;
+    var resetTimout;
+    var approximateReset;
+    var isReset;
+
+    $(document).ready(function() {
+        GetTimeOut();
+    SetMenu();
+    $(document).on('focusin', function(e) {
+      const focused = e.target;
+      console.log('目前焦點元素是:', focused);
+      // 如果想要元素的 id 或 class
+      console.log('ID:', focused.id);
+      console.log('class:', focused.className);
+    });
+
+
+        const $menu = $('#collapsibleNavbar');
+
+    $menu.on('focusout', function () {
+      setTimeout(function () {
+        if (!$(document.activeElement).closest('#collapsibleNavbar').length) {
+          // 呼叫你的關閉函式
+           $("#collapsibleNavbar").removeClass("rightShow").animate({ right: -300 }, 400);
+             SetMenu();
+        }
+      }, 0);
+    });
+
+        $('input[name="keyWord"]').on('keydown', function (e) {
+      if (e.key === 'Enter') {
+        e.preventDefault(); // 阻止輸入框按 Enter 送出
+      }
+    });
+
+
+    $(document).off("keydown.scriptEscape").on("keydown.scriptEscape", function (event) {
+            if (event.key === "Escape" || event.key === "Esc") {
+                var $menuBtn = $(".navbar-toggler");
+                if ($menuBtn.attr("aria-expanded") === "true") {
+                    closeMenu();
+                     $menuBtn.focus();
+                }
+            }
+        });
+    });
+
+ 
+
+
+    function GetTimeOut() {
+        $.ajax({
+            url: "/EduJin/Member/CheckLoging",
+            type: 'POST',
+            async: true,
+            dataType: "json",
+            cache: false, //防止ie8一直取到舊資料的話，請設定為false
+            success: function(response) {
+                if (response.isSave) {
+                    sessionTimout = response.sessionTimout;
+                    resetTimout = response.resetTimout;
+                    isReset = true;
+                    InitCountDown();
+                    startCountDown()
+                    //計算session timeout時間
+                }
+            }
+        });
+    }
+
+    //mod by 建一自動登出功能，15分鐘或20分鐘自動登出。 20230317
+    function InitCountDown() {
+        $('#TimeoutDiv').modal('hide');
+        isReset = true;
+        sessionTimout_second = sessionTimout * 60;
+        var resetSecond = (sessionTimout - resetTimout) * 60;
+        approximateStart = new Date();
+        approximateReset = new Date();
+        approximateStart.setSeconds(approximateStart.getSeconds() + (sessionTimout_second));
+        approximateReset.setSeconds(approximateReset.getSeconds() + (resetSecond));
+        sessionTimout_send = sessionTimout_second;
+    }
+
+    function startCountDown() {
+        setTimeout(function() {
+            var now = new Date();
+            if (now >= approximateStart) {
+                $('#TimeoutDiv').modal('hide');
+                window.location = $('#Logout').attr("href");
+                alert("操作逾時");
+            }
+            else {
+                if (approximateReset <= now && isReset) {
+                    showTimeout();
+                    isReset = false;
+                }
+                startCountDown();
+            }
+        }, 1000);
+    }
+
+    function showTimeout() {
+        $.ajax({
+            url: "/EduJin/Member/ShowTimeOut",
+            type: 'POST',
+            async: true,
+            dataType: "html",
+            cache: false, //防止ie8一直取到舊資料的話，請設定為false
+            success: function(response) {
+                $('#TimeoutDiv').html(response);
+                $('#LastTime').html("操作時間剩餘" + resetTimout + "分鐘，是否需要重置");
+                $('#TimeoutDiv').modal('show'); //顯示畫面
+            }
+        });
+    }
+
+</script>
+
+
+    <section id="TopBanner" class="py-5">
+    </section>
+
+    <section class="my-5 py-3">
+        <div class="container" id="mainContent">
+            <a title="中央內容區塊" accesskey="C" id="C" href="#C" >:::</a>
+
+
+            
+<style>
+    .table td {
+        border-top: solid #dee2e6;
+    }
+
+    .dotted-line {
+        width: 100%;
+        height: 1px;
+        margin: 15px 0;
+        background-image: linear-gradient(to right, #d2d2d2 0%, #d2d2d2 50%, transparent 50%);
+        background-size: 28px 1px;
+        background-repeat: repeat-x;
+    }
+
+    .keyWordColor {
+        color: #E74C3C;
+    }
+</style>
+<div class="table-responsive" id="keyWordSearch">
+    <div class="thead-title col-md-12 mb-3">
+        <h2>
+            <i class="fa fa-male" aria-hidden="true"></i>
+            搜尋結果
+        </h2>
+    </div>
+    <span>您搜尋的關鍵字</span>
+    <span class="keyWordColor">&#x5929;&#x6587;</span>
+    <span>共有 0 筆結果</span>
+
+    <div class="p-3">
+    </div>
+</div>
+
+
+
+
+        </div>
+    </section>
+ 
+    
+
+
+<section id="footer-webside" class="py-4">
+    <div class="container">
+        <div class="row">
+            <a title="下方網站資訊區塊" accesskey="Z" id="Z" href="#Z" >:::</a>
+            <div class="col-md-12">
+                <h3>
+                    相關連結
+                </h3>
+                <hr>
+            </div>
+
+            <div id="webside-list" class="col-md-12 d-flex justify-content-around flex-wrap">
+                <div class="mt-3">
+                    <a href="https://www.edu.tw/" target="_blank" title="教育部全球資訊網 [另開新視窗]">
+                        <img src="/EduJin/images/webside1.svg" alt="">
+                        <p>教育部全球資訊網</p>
+                    </a>
+                </div>
+
+                <div class="mt-3">
+                    <a href="https://web3.dgpa.gov.tw/want03front/ap/wantf00001.aspx" target="_blank" title="事求人機關徵才系統 [另開新視窗]">
+                        <img src="/EduJin/images/webside2.svg" alt="">
+                        <p>事求人機關徵才系統</p>
+                    </a>
+                </div>
+
+                <div class="mt-3">
+                    <a href="https://www.phdmatch.org.tw/" target="_blank" title="大專校院高等教育人力 躍升培訓及媒合平臺 [另開新視窗]">
+                        <img src="/EduJin/images/webside3.svg" alt="">
+                        <p>大專校院高等教育人力 躍升培訓及媒合平臺</p>
+                    </a>
+                </div>
+
+                <div class="mt-3">
+                    <a href="https://ecpa.dgpa.gov.tw/" target="_blank" title="eCPA人事服務網 人事行政總處 [另開新視窗]">
+                        <img src="/EduJin/images/webside4.svg" alt="">
+                        <p>eCPA人事服務網 人事行政總處</p>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section id="Newsletter">
+    <div class="container d-flex justify-content-center flex-wrap py-4">
+        <div class="d-flex align-items-center">
+            <p class="py-2 my-0" style="font-size: 2rem">訂閱職缺電子報</p>
+            <p class="mx-2 py-2 my-0" style="color: #FFFFFF; font-size: 2.5rem"><span class="fa fa-fw fa-envelope-o"></span></p>
+        </div>
+        <div class="d-flex align-items-center">
+            <p class="mr-2 py-2 my-0" style="font-size: 1.5rem">馬上訂閱掌握 <br>最新職缺消息</p>
+            <p class="ml-3 py-2 my-0" style="font-size: 1.75rem"><a class="btn btn-danger btn-lg" title="訂閱電子報" href="/EduJin/Member/SubscribeNewsletter">立即訂閱</a></p>
+        </div>
+    </div>
+</section>
+
+<footer class="py-5">
+    <div class="container">
+        <div class="Link" style=" text-align: center; margin-bottom: 20px;">
+            <a title="政府網站資料開放宣告" style=" border-right: solid;color:#ffffff" href="/EduJin/Front/Declare?uid=1">政府網站資料開放宣告</a>
+            <a title="資通安全及隱私政策" style=" color:#ffffff" href="/EduJin/Front/Declare?uid=2">資通安全及隱私政策</a>
+
+
+        </div>
+        <div class="d-flex align-self-stretch flex-wrap">
+            <div class="d-flex mr-auto p-2 align-items-center">
+                
+                    <img src="/EduJin/images/logo-1.png" alt="" class="mr-2">
+                <p style="font-size: 2.5rem">教育部全球資訊網</p>
+            </div>
+            <div class="d-flex p-2 align-items-center">
+                <div class="">
+                    <p>瀏覽人次：5,640,326 <b>人次</b> </p>
+                    <p>通訊地址：100217臺北市中正區中山南路5號 <a class="pointer" style="color: #fafa00;" title="交通指引 [另開新視窗]" href="javascript:;" onclick="window.open('https://tjn.moe.edu.tw/EduJin/Front/_map?link=臺北市中正區中山南路5號', 'MapWindow', 'width=800,height=600');">[交通指引]</a></p>
+                    <p>電話總線：(02)7736-6666  (代表號)</p>
+                    <p>客服電話：<span id="CSTel"></span></p>
+                    <p>客服信箱：<span id="CSEmail"></span></p>
+                    <a href="https://accessibility.moda.gov.tw/Applications/Detail?category=20250806175841" title="無障礙網站"><img src="/EduJin/images/無障礙AA.png" width="141" alt="通過AA無障礙網頁檢測" />      </a>
+    
+                </div>
+            </div>
+        </div>
+
+    </div>
+         
+</footer>
+
+<a href="#site-wrap" class="CursorPointer gotop" id="G" name="G" accesskey="G" title="移至網頁開頭"><i class="fa fa-angle-up fa-3x" aria-hidden="true"></i><span style=" position: absolute !important;clip: rect(0, 0, 0, 0) !important;">Top</span></a>
+
+
+
+    <!-- popperjs -->
+
+    <script src="/EduJin/js/popper.min.js"></script>
+
+    <!-- Bootstrap -->
+    <script src="/EduJin/vendors/bootstrap/js/bootstrap.min.js"></script>
+    <!-- tw-city-selector -->
+    <script src="/EduJin/build/js/tw-city-selector.js"></script>
+    <!-- select2 -->
+    <script src="/EduJin/js/select2.js"></script>
+    <!-- sweetalert -->
+    <script src="/EduJin/js/sweetalert.min.js"></script>
+    <!-- jquery.blockUI -->
+    <script src="/EduJin/js/jquery.blockUI.js"></script>
+    <!-- Common -->
+    <script src="/EduJin/js/Common.js"></script>
+    <!-- Custom -->
+    <script src="/EduJin/build/js/custom.js"></script>
+    <!-- datatables -->
+    <script src="/EduJin/js/datatables.min.js"></script>
+    <!-- datepicker -->
+    <script src="/EduJin/js/datapicker/bootstrap-datepicker.js"></script>
+    <script src="/EduJin/js/datapicker/bootstrap-datepicker.zh-TW.js"></script>
+    <script>
+        $(function () {
+            $(".linkBTN").click(function () {
+
+                window.location.href = $(this).attr("href");
+            });
+            $.ajax({
+                url: "/EduJin/Home/SettingSearch",
+                type: 'POST',
+                async: true,
+                dataType: "json",
+                cache: false, //防止ie8一直取到舊資料的話，請設定為false
+                success: function (response) {
+
+                    //客服資訊 customer service
+                    $("#CSTel").text(response.tel);
+                    $("#CSEmail").text(response.email);
+                }
+            });
+        });
+
+    </script>
+    
+    <script>
+        $(function () {
+            ////把上完色的標題呈現出來
+            //$.each($("#keyWordSearch span[name='title']"), function () {
+            //    $(this).html($(this).text());
+            //});
+
+            ////把上完色的內文呈現出來
+            //$.each($("#keyWordSearch span[name='dsc']"), function () {
+            //    $(this).html($(this).text());
+            //});
+        });
+    </script>
+
+
+</body>
+</html>
