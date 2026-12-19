@@ -1,0 +1,10 @@
+[ok] TPS 徵才訊息: 12
+  tjn: 438 rows, 10 physics/astro; errors: []
+[ok] 大專教師人才網: 10
+  ajo: 1 list page(s), 1115 candidates
+[ok] AcademicJobsOnline: 407
+[ok] INSPIRE Jobs: 21
+[ok] HEASARC meetings: 19
+[ok] conference-calendar (GitHub): 9
+[ok] INSPIRE Conferences: 58
+jobs=295 conferences=84 grants=33
