@@ -355,9 +355,9 @@ def jobs_tps(old):
 def _tjn_rows(page):
     rows = []
     for row in re.findall(r"(?is)<tr[^>]*>(.*?)</tr>", page):
-        m = re.search(r'href="([^"]*Opening/Detail\?num=(\d+))"', row)
+        m = re.search(r'href="[^"]*Opening/Detail\?num=(\d+)"', row) or re.search(r'name="num"[^>]*>\s*(\d+)\s*<', row)
         if m:
-            rows.append(("tjn-" + m.group(2), m.group(1), one_line(to_text(row))))
+            rows.append(("tjn-" + m.group(1), "Detail?num=" + m.group(1), one_line(to_text(row))))
     return rows
 
 
@@ -379,7 +379,7 @@ def jobs_tjn(old):
     rows = {r[0]: r for r in _tjn_rows(first)}
     errors = []
     # 1) the whole list in one page through the search form
-    for page_no in range(1, 6):
+    for page_no in range(1, 25):
         try:
             body = urllib.parse.urlencode({"PageSize": "200", "Page": str(page_no), "SortDirection": "", "SortName": "",
                                            "PostDateStart": "", "PostDateEnd": "", "Academic_expertise": "",
@@ -457,7 +457,7 @@ def jobs_dept_pages(old):
         n, budget = 0, 30
         for href, inner in re.findall(r'(?is)<a[^>]+href="([^"#]+)"[^>]*>(.*?)</a>', html):
             title = one_line(to_text(inner))
-            if len(title) < 8 or not RECRUIT_RX.search(title):
+            if len(title) < 4 or not RECRUIT_RX.search(title):
                 continue
             if re.search(r"(?i)助教|\bTA\b|研究助理|工讀|招生|admission|學生|獎學金", title):
                 continue
@@ -522,6 +522,7 @@ def jobs_ajo(old):
     if m:
         try:
             pages = [fetch(absurl(base, m.group(1)), timeout=120)]
+            dump("ajo_all", pages[0])
         except Exception:  # noqa: BLE001
             pages = [html]
     if len(pages) == 1 and pages[0] is html:
@@ -1084,7 +1085,7 @@ def main():
         grants = old_grants
     recurring = json.loads(RECURRING.read_text()) if RECURRING.exists() else []
 
-    prev_sources = {s["name"]: s for s in state.get("sources", [])}
+    prev_sources = {} if not only else {s["name"]: s for s in state.get("sources", [])}
     for s in SOURCES:
         prev_sources[s["name"]] = s
     out = {

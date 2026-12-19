@@ -35,7 +35,10 @@ jobs:
           ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
           CONTACT: ${{ vars.ARXIV_CONTACT }}
           DEBUG_DUMP: ${{ github.ref_name == 'opportunities-dev' && '1' || '' }}
-        run: python scripts/opportunities.py ${{ inputs.only }}
+        run: |
+          mkdir -p debug
+          python scripts/opportunities.py ${{ inputs.only }} 2>&1 | tee debug/log.txt
+          [ -n "$DEBUG_DUMP" ] || rm -rf debug
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
