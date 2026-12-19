@@ -496,17 +496,16 @@
    "entry_date": "2017-02-28"
   },
   {
-   "key": "arXiv:1611.06481",
-   "bibcode": "2017ApJ...835L..21G",
-   "arxiv": "1611.06481",
-   "doi": "10.3847/2041-8213/835/2/L21",
-   "title": "Implications from the Upper Limit of Radio Afterglow Emission of FRB 131104/Swift J0644.5-5111",
+   "key": "arXiv:1701.01209",
+   "bibcode": "2017A&A...598A..88Z",
+   "arxiv": "1701.01209",
+   "doi": "10.1051/0004-6361/201629254",
+   "title": "Pulsar magnetospheric convulsions induced by an external magnetic field",
    "authors": [
-    "Gao, He",
-    "Zhang, Bing"
+    "Zhang, Fan"
    ],
-   "n_authors": 2,
-   "pub": "The Astrophysical Journal Letters",
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
    "year": "2017",
    "journal": true,
    "refereed": true,
@@ -520,16 +519,17 @@
    "entry_date": "2017-02-12"
   },
   {
-   "key": "arXiv:1701.01209",
-   "bibcode": "2017A&A...598A..88Z",
-   "arxiv": "1701.01209",
-   "doi": "10.1051/0004-6361/201629254",
-   "title": "Pulsar magnetospheric convulsions induced by an external magnetic field",
+   "key": "arXiv:1611.06481",
+   "bibcode": "2017ApJ...835L..21G",
+   "arxiv": "1611.06481",
+   "doi": "10.3847/2041-8213/835/2/L21",
+   "title": "Implications from the Upper Limit of Radio Afterglow Emission of FRB 131104/Swift J0644.5-5111",
    "authors": [
-    "Zhang, Fan"
+    "Gao, He",
+    "Zhang, Bing"
    ],
-   "n_authors": 1,
-   "pub": "Astronomy and Astrophysics",
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
    "year": "2017",
    "journal": true,
    "refereed": true,
@@ -23343,5 +23343,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-19T10:20:26+00:00"
+ "updated": "2026-12-19T10:43:59+00:00"
 }
