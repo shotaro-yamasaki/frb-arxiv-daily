@@ -121,7 +121,7 @@ const isNew = it => days(it.first_seen) !== null && days(it.first_seen) >= -3;
 const dlOf = it => it.llm_deadline || it.deadline || null;
 
 const RANK = {postdoc:["ポスドク","--cool"], fellowship:["フェロー","--violet"], faculty:["教員","--green"], research:["研究職","--cool"], senior:["シニア","--dim"], student:["学生","--dim"], staff:["スタッフ","--dim"], other:["その他","--muted"]};
-const TIER = {core:["専門ど真ん中","--hot"], astro:["天文","--hot2"], open:["分野不問","--muted"], none:["",""]};
+const TIER = {core:["専門ど真ん中","--hot"], astro:["天文","--hot2"], open:["分野不問","--muted"], offtopic:["分野外?","--dim"], none:["",""]};
 const REGION = {Taiwan:"台湾", Asia:"アジア", Europe:"欧州", "North America":"北米", Oceania:"オセアニア", Other:"その他"};
 
 fetch("data/opportunities.json?" + Date.now()).then(r => r.json()).then(j => { D = j; render(); })
@@ -135,6 +135,7 @@ function jobVisible(j){
 }
 function fitOK(it, level){
   if (level === "all") return true;
+  if (level === "phys") return it.tier !== "offtopic";
   if (level === "core") return it.tier === "core" || (it.fit ?? 0) >= 4;
   return it.tier === "core" || it.tier === "astro" || (it.fit ?? 0) >= 3;
 }
@@ -227,7 +228,7 @@ function filteredJobs(){
     if (S.ui.region === "tw" && j.region !== "Taiwan") return false;
     if (S.ui.region === "ov" && j.region === "Taiwan") return false;
     if (!S.ui.ranks.includes(rankOf(j)) && !S.ui.showHidden) return false;
-    const lvl = (S.ui.region === "tw" && S.ui.fit === "astro") ? "all" : S.ui.fit;
+    const lvl = (S.ui.region === "tw" && S.ui.fit === "astro") ? "phys" : S.ui.fit;
     if (!fitOK(j, lvl)) return false;
     if (S.ui.newOnly && !isNew(j)) return false;
     if (S.ui.starOnly && !S.star[j.id]) return false;

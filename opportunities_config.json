@@ -34,7 +34,7 @@
   ],
   "grant_exclude": ["產學", "industry", "人文", "humanities", "社會科學", "social science", "醫", "medical", "health", "CDC", "疾管", "農", "agricultur", "教育部.*教學實踐", "性別", "gender", "運動", "sport", "藝術", "art(s)? ", "產業", "商品化", "法律", "法學"],
   "limits": {
-    "detail_fetch_per_source": 150,
+    "detail_fetch_per_source": 300,
     "llm_jobs_per_run": 80,
     "llm_confs_per_run": 40,
     "llm_grants_per_run": 30

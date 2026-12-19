@@ -184,7 +184,16 @@ def _compile(group):
 GROUPS = {g: _compile(g) for g in ("core", "astro", "broad", "open")}
 
 
-def score_text(text):
+OFFTOPIC = re.compile(r"(?i)condensed matter|quantum (materials|science|information|computing|technolog)|\bAMO\b|"
+                      r"atomic,? molecular|optic|photonic|semiconductor|biophys|soft matter|materials|nano|"
+                      r"earth science|geophys|atmospher|ocean|climate|nuclear (structure|experiment)|accelerator|"
+                      r"CMP|凝態|材料|光電|生物物理|奈米|半導體")
+
+
+def score_text(text, title=None):
+    """Score text against the profile. Words in the 'broad' group (astronomy, astrophysics) only set the
+    tier when they appear in `title` (title + subject), since many department names contain them."""
+    head = text if title is None else title
     matched, score, tier = [], 0, None
     for g in ("core", "astro", "broad", "open"):
         w = CONFIG["relevance"][g]["weight"]
@@ -193,8 +202,10 @@ def score_text(text):
             if m:
                 matched.append(m.group(0))
                 score += w
-                if tier is None:
+                if tier is None and (g != "broad" or rx.search(head)):
                     tier = "astro" if g == "broad" else g
+    if tier in ("astro", "open", None) and OFFTOPIC.search(head) and not any(rx.search(head) for rx in GROUPS["astro"] + GROUPS["broad"]):
+        tier = "offtopic"
     seen, uniq = set(), []
     for x in matched:
         if x.lower() not in seen:
@@ -206,18 +217,21 @@ def score_text(text):
 FIELD_RX = re.compile(r"(?i)astro|cosmo|physic|gravit|space science|radio|天文|物理|太空|宇宙")
 
 RANK_RULES = [
-    ("student", re.compile(r"(?i)ph\.?\s?d\.?\s*(student|position|candidate|studentship|scholarship|program)|graduate (student|research assistant)|doctoral (student|candidate|position)|master'?s?\b|undergrad|intern(ship)?\b|summer (student|school)|碩士|博士生|博士班|大學部")),
+    ("student", re.compile(r"(?i)ph\.?\s?d\.?\s*(student|position|candidate|studentship|scholarship|program)|graduate (student|research assistant)|(?<!post)(?<!post-)doctoral (student|candidate|position)|master'?s?\b|undergrad|intern(ship)?\b|summer (student|school)|碩士|博士生|博士班|大學部")),
     ("staff", re.compile(r"(?i)\bengineers?\b|technician|software|developer|administrat|manager|coordinator|operator|secretary|support staff|IT (staff|specialist)|研究助理|行政|技術員|工程師|助教")),
+    ("research", re.compile(r"(?i)(assistant|associate|full)[^,;]{0,12}research fellow|研究員")),
     ("fellowship", re.compile(r"(?i)fellow(ship)?s?\b|prize|載物|學者計畫")),
     ("postdoc", re.compile(r"(?i)post-?doc|postdoctoral|博士後|research associate")),
     ("faculty", re.compile(r"(?i)assistant prof|associate prof|lecturer|tenure|faculty|open[- ]rank|all ranks|any rank|professor|reader|助理教授|副教授|專任教師|教師|師資")),
     ("research", re.compile(r"(?i)research scientist|staff scientist|scientist|astronomer|researcher|研究員")),
 ]
-SENIOR_ONLY = re.compile(r"(?i)\b(full professor|chair(ed)? professor|head of|director|dean)\b|講座教授")
+SENIOR_ONLY = re.compile(r"(?i)\b(full professor|chair(ed)? professor|head of|director|dean|division head)\b|講座教授|主任")
 JUNIORISH = re.compile(r"(?i)assistant|associate|open[- ]rank|all ranks|any rank|junior|early[- ]career|lecturer|助理|副教授|以上")
 
 
 def rank_of(title, body=""):
+    if SENIOR_ONLY.search(title) and not JUNIORISH.search(title):
+        return "senior"
     for text in (title, (body or "")[:600]):
         for name, rx in RANK_RULES:
             if rx.search(text or ""):
@@ -360,7 +374,8 @@ def _tjn_rows(page):
     for row in re.findall(r"(?is)<tr[^>]*>(.*?)</tr>", page):
         m = re.search(r'href="[^"]*Opening/Detail\?num=(\d+)"', row) or re.search(r'name="num"[^>]*>\s*(\d+)\s*<', row)
         if m:
-            rows.append(("tjn-" + m.group(1), "Detail?num=" + m.group(1), one_line(to_text(row))))
+            cells = [one_line(to_text(c)) for c in re.findall(r"(?is)<td[^>]*>(.*?)</td>", row)]
+            rows.append(("tjn-" + m.group(1), "Detail?num=" + m.group(1), one_line(to_text(row)), cells))
     return rows
 
 
@@ -418,10 +433,11 @@ def jobs_tjn(old):
     cand = [r for r in rows.values() if TW_FIELD.search(r[2])]
     print(f"  tjn: {len(rows)} rows, {len(cand)} physics/astro; errors: {errors[:2]}")
     out, budget = [], LIMITS["detail_fetch_per_source"]
-    for jid, href, row in cand:
+    for jid, href, row, cells in cand:
+        cells = cells + [""] * 6
         url = absurl(base, href)
         prev = oldmap.get(jid)
-        if prev and prev.get("desc"):
+        if prev and prev.get("desc") and not prev.get("title", "").startswith("跳到"):
             out.append({k: prev[k] for k in CARRY if k in prev})
             continue
         if budget <= 0:
@@ -436,15 +452,14 @@ def jobs_tjn(old):
         def field(label):
             m = re.search(label + r"\s*[:：]\s*([^\n]+)", d)
             return one_line(m.group(1)) if m else ""
-        m = re.search(r"職缺明細\s*\n\s*([^\n]+)", d)
-        title = one_line(m.group(1)) if m else row[:120]
-        unit = field("公告單位")
-        body = d.split("公告內容", 1)[-1][:6000]
+        title = cells[1] or row[:120]
+        unit = cells[0] or field("公告單位")
+        body = d.split("公告內容", 1)[-1].split("相關連結", 1)[0][:6000]
         out.append({"id": jid, "source": "大專教師人才網", "title": title,
-                    "institution": unit or title, "dept": field("徵才單位"),
-                    "location": "Taiwan", "region": "Taiwan", "url": url,
-                    "posted": iso(parse_iso(field("職缺公告日期").replace("/", "-"))),
-                    "deadline": iso(parse_iso(field("報名截止日期").replace("/", "-"))) or iso(find_deadline(body)),
+                    "institution": unit, "dept": field("徵才單位"),
+                    "location": cells[2] or "Taiwan", "region": "Taiwan", "url": url,
+                    "posted": iso(parse_iso(cells[3].replace("/", "-"))),
+                    "deadline": iso(parse_iso(cells[4].replace("/", "-"))) or iso(find_deadline(body)),
                     "desc": body})
     if not rows and errors:
         raise RuntimeError("; ".join(errors[:3]))
@@ -554,6 +569,7 @@ def jobs_ajo(old):
                 if not jm:
                     continue
                 title = re.sub(r"^\[[^\]]*\]\s*", "", one_line(to_text(li)))
+                title = re.sub(r"\s*(ez\s+)?Apply\s*$", "", title).strip()
                 dl = None
                 dm = re.search(r"\(deadline\s+([^)]*)\)", title)
                 if dm:
@@ -563,6 +579,7 @@ def jobs_ajo(old):
                 cand.append({"id": "ajo-" + jm.group(2), "url": absurl(base, jm.group(1)), "title": title,
                              "institution": inst, "dept": dept, "deadline": iso(dl)})
     out, seen, budget, errs = [], set(), LIMITS["detail_fetch_per_source"], []
+    cand.sort(key=lambda c: -score_text(f"{c['title']} {c['dept']} {c['institution']}")[0])
     print(f"  ajo: {len(pages)} list page(s), {len(cand)} candidates")
     for c in cand:
         if c["id"] in seen:
@@ -720,7 +737,7 @@ def finalize_jobs(new_items, old):
             if k in prev:
                 j[k] = prev[k]
         text = f"{j['title']} {j.get('institution', '')} {j.get('dept', '')} {j.get('subject', '')} {j.get('desc') or ''}"
-        j["score"], j["tier"], j["matched"] = score_text(text)
+        j["score"], j["tier"], j["matched"] = score_text(text, f"{j['title']} {j.get('subject', '')}")
         field_ok = j["source"] in ("AAS Job Register", "INSPIRE Jobs") or bool(FIELD_RX.search(text))
         rank = rank_of(j["title"], f"{j.get('ptype', '')} {j.get('category', '')} {j.get('desc') or ''}")
         if j.get("ranks"):
@@ -736,6 +753,9 @@ def finalize_jobs(new_items, old):
         j["field_ok"] = field_ok
         if j["tier"] == "none" and field_ok and j["region"] == "Taiwan":
             j["tier"] = "open"
+        if j["tier"] == "offtopic" and j["region"] != "Taiwan":
+            field_ok = False
+        j["field_ok"] = field_ok
         result.append(j)
     # Items from a source that failed today are kept for up to 10 days.
     failed = {s["name"] for s in SOURCES if not s["ok"]}
@@ -885,9 +905,8 @@ def conf_nbody(old):
 
 def conf_inspire(old):
     out = []
-    for q in (f"opening_date>={TODAY.isoformat()} and inspire_categories.term:Astrophysics",
-              f"opening_date>={TODAY.isoformat()} and (title:astro* or title:cosmolog* or title:gravitation*)"):
-        url = "https://inspirehep.net/api/conferences?size=250&sort=dateasc&q=" + urllib.parse.quote(q)
+    for q in ("inspire_categories.term:Astrophysics", "astrophysics", ""):
+        url = "https://inspirehep.net/api/conferences?size=250&sort=dateasc&start_date=upcoming&q=" + urllib.parse.quote(q)
         data = json.loads(fetch(url, timeout=60))
         for h in data.get("hits", {}).get("hits", []):
             md = h["metadata"]
@@ -896,7 +915,7 @@ def conf_inspire(old):
             loc = ", ".join(x for x in [", ".join(addr.get("cities", [])), addr.get("country", "")] if x)
             urls = md.get("urls") or []
             s, e = parse_iso(md.get("opening_date")), parse_iso(md.get("closing_date"))
-            if not s:
+            if not s or (e or s) < TODAY:
                 continue
             sd = md.get("short_description")
             desc = to_text(sd.get("value", "") if isinstance(sd, dict) else str(sd or ""))
@@ -1069,7 +1088,6 @@ def main():
         jobs += run_source("大專教師人才網", jobs_tjn, old_jobs)
         jobs += jobs_dept_pages(old_jobs)
         jobs += run_source("AcademicJobsOnline", jobs_ajo, old_jobs)
-        jobs += run_source("AAS Job Register", jobs_aas, old_jobs)
         jobs += run_source("INSPIRE Jobs", jobs_inspire, old_jobs)
         jobs = finalize_jobs(jobs, old_jobs)
         apply_llm_jobs(jobs)
