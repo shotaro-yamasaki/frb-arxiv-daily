@@ -60,6 +60,14 @@ def fetch(url, timeout=40, data=None, headers=None, tries=2):
     raise last
 
 
+def dump(name, text):
+    """With DEBUG_DUMP=1, keep a raw copy of a fetched page for parser debugging."""
+    if os.environ.get("DEBUG_DUMP"):
+        d = ROOT / "debug"
+        d.mkdir(exist_ok=True)
+        (d / (re.sub(r"\W+", "_", name) + ".html")).write_text(text or "")
+
+
 def to_text(fragment):
     s = re.sub(r"(?is)<(script|style|noscript)[^>]*>.*?</\1>", " ", fragment or "")
     s = re.sub(r"(?i)<br\s*/?>|</(p|li|tr|h\d|div|dt|dd|td|th)>", "\n", s)
@@ -196,7 +204,7 @@ FIELD_RX = re.compile(r"(?i)astro|cosmo|physic|gravit|space science|radio|天文
 
 RANK_RULES = [
     ("student", re.compile(r"(?i)ph\.?\s?d\.?\s*(student|position|candidate|studentship|scholarship|program)|graduate (student|research assistant)|doctoral (student|candidate|position)|master'?s?\b|undergrad|intern(ship)?\b|summer (student|school)|碩士|博士生|博士班|大學部")),
-    ("staff", re.compile(r"(?i)engineer|technician|software|developer|administrat|manager|coordinator|operator|secretary|support staff|IT (staff|specialist)|研究助理|行政|技術員|工程師|助教")),
+    ("staff", re.compile(r"(?i)\bengineers?\b|technician|software|developer|administrat|manager|coordinator|operator|secretary|support staff|IT (staff|specialist)|研究助理|行政|技術員|工程師|助教")),
     ("fellowship", re.compile(r"(?i)fellow(ship)?s?\b|prize|載物|學者計畫")),
     ("postdoc", re.compile(r"(?i)post-?doc|postdoctoral|博士後|research associate")),
     ("faculty", re.compile(r"(?i)assistant prof|associate prof|lecturer|tenure|faculty|open[- ]rank|all ranks|any rank|professor|reader|助理教授|副教授|專任教師|教師|師資")),
@@ -348,6 +356,7 @@ def jobs_tjn(old):
     oldmap = {j["id"]: j for j in old}
     base = "https://tjn.moe.edu.tw/EduJin/Opening/Index"
     first = fetch(base)
+    dump("tjn_list", first)
     pages = [int(x) for x in re.findall(r"Opening/Index\?page=(\d+)", first)]
     last = max(pages) if pages else 1
     rows = []
@@ -402,6 +411,7 @@ def jobs_dept_pages(old):
     for page in CONFIG["taiwan_dept_pages"]:
         try:
             html = fetch(page["url"])
+            dump("dept_" + page["name"], html)
         except Exception as e:  # noqa: BLE001
             SOURCES.append({"name": page["name"], "ok": False, "n": 0, "error": f"{type(e).__name__}: {e}"[:200]})
             continue
@@ -467,6 +477,7 @@ def jobs_ajo(old):
     oldmap = {j["id"]: j for j in old}
     base = "https://academicjobsonline.org/ajo/jobs"
     html = fetch(base, timeout=60)
+    dump("ajo_jobs", html)
     pages = [html]
     m = re.search(r'(?is)<a[^>]+href="([^"]*joblst[^"]*)"[^>]*>\s*all', html)
     if m:
@@ -558,6 +569,7 @@ def jobs_aas(old):
     for url in (base, base + "?f%5B0%5D=category%3A511", base + "?f%5B0%5D=category%3A509"):
         try:
             html = fetch(url, timeout=60)
+            dump("aas_" + url[-12:], html)
         except Exception:  # noqa: BLE001
             continue
         heads = sorted((m.start(), c) for c in AAS_CATS for m in re.finditer(re.escape(c), html))
@@ -1012,7 +1024,6 @@ def main():
     if want("conferences"):
         confs = []
         confs += run_source("HEASARC meetings", conf_heasarc, old_confs)
-        confs += run_source("AAS Calendar", conf_aas, old_confs)
         confs += run_source("conference-calendar (GitHub)", conf_nbody, old_confs)
         confs += run_source("INSPIRE Conferences", conf_inspire, old_confs)
         confs = [c for c in finalize_confs(confs, old_confs) if (parse_iso(c["end"]) or TODAY) >= TODAY]
