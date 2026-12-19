@@ -4,6 +4,13 @@ on:
   schedule:
     # 07:43 Taipei time every day; the hourly "Update FRB papers" run then republishes the site.
     - cron: "43 23 * * *"
+  push:
+    branches: [main]
+    paths:
+      - scripts/opportunities.py
+      - opportunities_config.json
+      - data/conferences_manual.json
+      - data/grants_recurring.json
   workflow_dispatch:
     inputs:
       only:

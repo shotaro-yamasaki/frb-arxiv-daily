@@ -820,6 +820,10 @@ def parse_range(s):
         y2 = int(m[4]) if m[4] else y1
         m2 = _mon(m[5]) if m[5] else m1
         return _mk(y1, m1, d1), _mk(y2, m2, int(m[6]))
+    m = re.search(r"\b([A-Za-z]{3})[a-z]*\.?\s+(\d{1,2})\s*-\s*(?:([A-Za-z]{3})[a-z]*\.?\s+)?(\d{1,2}),?\s+(20\d\d)", s)
+    if m and _mon(m[1]):
+        m2 = _mon(m[3]) if m[3] else _mon(m[1])
+        return _mk(int(m[5]), _mon(m[1]), int(m[2])), _mk(int(m[5]), m2, int(m[4]))
     m = re.search(r"(\d{1,2})\s*(?:([A-Za-z]{3})[a-z]*\.?\s*)?-\s*(\d{1,2})\s+([A-Za-z]{3})[a-z]*\.?\s+(20\d\d)", s)
     if m and _mon(m[4]):
         m2 = _mon(m[4])
@@ -887,6 +891,44 @@ def conf_aas(old):
     return out
 
 
+def conf_iau(old):
+    """IAU division meeting lists: <li><a href=...>Title</a>, dates, place</li>."""
+    out = []
+    for page in CONFIG.get("iau_meeting_pages", []):
+        html = fetch(page["url"], timeout=60)
+        dump("iau_" + page["name"], html)
+        upcoming = re.split(r"(?i)past\s+(division|related)", html)[0]
+        for li in re.findall(r"(?is)<li[^>]*>(.*?)</li>", upcoming):
+            am = re.search(r'(?is)<a[^>]+href="([^"]+)"[^>]*>(.*?)</a>', li)
+            if not am:
+                continue
+            title = one_line(to_text(am.group(2))).strip('"“” ')
+            rest = one_line(to_text(li[am.end():])).strip(" ,;:-–")
+            s, e = parse_range(rest)
+            if not s or len(title) < 6 or (e or s) < TODAY:
+                continue
+            loc = re.sub(r"^.*?20\d\d\s*[,;:]?\s*", "", rest).strip(" ,;")
+            out.append({"id": "iau-" + re.sub(r"\W+", "", title.lower())[:50] + s.strftime("%Y%m"),
+                        "source": page["name"], "title": title, "url": absurl(page["url"], am.group(1)),
+                        "start": iso(s), "end": iso(e or s), "location": loc, "region": region_of(loc),
+                        "deadlines": [], "desc": ""})
+    return out
+
+
+def conf_manual(old):
+    f = ROOT / "data" / "conferences_manual.json"
+    out = []
+    for c in json.loads(f.read_text()) if f.exists() else []:
+        s, e = parse_iso(c.get("start")), parse_iso(c.get("end") or c.get("start"))
+        if not s or (e or s) < TODAY:
+            continue
+        out.append({"id": "manual-" + re.sub(r"\W+", "", c["title"].lower())[:50] + s.strftime("%Y%m"),
+                    "source": "手動リスト", "title": c["title"], "url": c.get("url", ""), "start": iso(s),
+                    "end": iso(e or s), "location": c.get("location", ""), "region": region_of(c.get("location", "")),
+                    "deadlines": c.get("deadlines", []), "desc": c.get("note", "")})
+    return out
+
+
 def conf_nbody(old):
     import yaml  # noqa: PLC0415
     raw = fetch("https://raw.githubusercontent.com/nbody6ppgpu/conference-calendar/main/data/conferences.yml")
@@ -942,7 +984,7 @@ def finalize_confs(items, old):
     oldmap = {c["id"]: c for c in old}
     merged = {}
     for c in items:
-        key = (norm_title(c["title"]), (c["start"] or "")[:7])
+        key = (norm_title(c["title"])[:12], (c["start"] or "")[:10])
         if key in merged:
             m = merged[key]
             m["sources"] = sorted(set(m["sources"] + [c["source"]]))
@@ -1109,6 +1151,8 @@ def main():
 
     if want("conferences"):
         confs = []
+        confs += run_source("手動リスト", conf_manual, old_confs)
+        confs += run_source("IAU Division meetings", conf_iau, old_confs)
         confs += run_source("HEASARC meetings", conf_heasarc, old_confs)
         confs += run_source("conference-calendar (GitHub)", conf_nbody, old_confs)
         confs += run_source("INSPIRE Conferences", conf_inspire, old_confs)

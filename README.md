@@ -75,7 +75,7 @@ python tests/test_citations.py   # 偽の ADS 応答でロジックを確認(ネ
 `docs/jobs.html` は、自分が応募できそうな求人・参加できそうな国際会議・申請できるグラントを毎朝まとめるページ。トップページからはリンクしていない。トップページで(検索欄の外で)`j` `o` `b` と続けて押すと開く。直接 `…/frb-arxiv-daily/jobs.html` を開いてもよい。
 
 - **求人**: 台湾は TPS(台灣物理學會)徵才訊息・大專教師人才網・NTNU 物理系の公告から物理・天文系の全分野、海外は AcademicJobsOnline と INSPIRE Jobs から天文・天体物理に関係するもの。学生・技術職・シニア限定・分野外は除外(「除外分も表示」で確認できる)。
-- **国際会議**: HEASARC の会議リスト、nbody6ppgpu/conference-calendar、INSPIRE Conferences から、これから開かれる天文・天体物理の会議。
+- **国際会議**: IAU Division D の会議リスト、HEASARC の会議リスト、nbody6ppgpu/conference-calendar、INSPIRE Conferences から、これから開かれる天文・天体物理の会議。どこにも載らない会議は `data/conferences_manual.json` に手で足す(GitHub 上で編集して保存すると自動で再集計される)。
 - **グラント**: 國科會 計畫徵求專區、中興大學研發處の計畫公告、台湾大学研発処の Call for proposals から(産学・人文・工学系などは除外)。定期公募(JSPS 海外特別研究員、MSCA、Humboldt など)は `data/grants_recurring.json` に手で書いたリスト。
 - **適合度**: `opportunities_config.json` の `relevance` のキーワード(FRB、magnetar、neutron star、transient など)で採点し、「専門ど真ん中/天文/分野不問」に分ける。`profile` を書き換えると判定の基準が変わる。
 - **自動判定(任意)**: Secret `ANTHROPIC_API_KEY` を設定すると、Claude が新着ごとに応募資格(応募可/要確認/対象外?)・適合度(0–5)・日本語要約・締切を付ける。結果は保存されるので、費用がかかるのは新着の分だけ。`profile.phd_year` に博士取得年を入れると、「博士取得後 N 年以内」の条件も判定できる。

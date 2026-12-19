@@ -268,7 +268,7 @@ function render(){
   } else if (S.ui.tab === "confs"){
     sub.innerHTML = seg("cregion",[["asia","台湾・アジア"],["all","すべて"]]) + seg("cfit",[["core","専門ど真ん中"],["astro","天文以上"],["all","すべて"]]) + tog("starOnly","★") + tog("showHidden","非表示も表示");
     const items = D.conferences.filter(c => (S.ui.showHidden || !S.hide[c.id]) && (S.ui.cregion==="all" || ["Taiwan","Asia"].includes(c.region)) && fitOK(c,S.ui.cfit) && (!S.ui.starOnly || S.star[c.id]) && (c.open !== "no" || S.ui.showHidden) && matchQ(c));
-    html += `<div class="note">これから開かれる天文・天体物理の会議(HEASARC・conference-calendar・INSPIRE から)。月ごとに開催日順。アブストラクト・登録締切が分かるものは表示しています。旅費は「グラント」タブの國科會「出席國際學術會議」補助も参照。</div>`;
+    html += `<div class="note">これから開かれる天文・天体物理の会議(IAU Division D・HEASARC・conference-calendar・INSPIRE と手動リストから)。月ごとに開催日順。アブストラクト・登録締切が分かるものは表示しています。旅費は「グラント」タブの國科會「出席國際學術會議」補助も参照。</div>`;
     let month = "";
     for (const c of items){
       const m = (c.start||"").slice(0,7);

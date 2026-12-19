@@ -9,34 +9,156 @@
   "relevance": {
     "core": {
       "weight": 5,
-      "patterns": ["fast radio bursts?", "\\bFRBs?\\b", "magnetars?", "neutron stars?", "pulsars?", "radio transients?", "compact objects?", "time[- ]domain", "transients?", "high[- ]energy astrophysics", "gamma[- ]ray bursts?", "\\bGRBs?\\b", "multi[- ]?messenger", "coherent (radio )?emission", "plasma astrophysics", "\\bCHIME\\b", "\\bFAST\\b", "\\bSKA\\b", "\\bBURSTT\\b", "\\bDSA[- ]?(110|2000)\\b", "radio astronomy", "x[- ]ray astronomy", "black holes?", "accretion", "relativistic astrophysics", "快速電波爆發", "中子星", "磁星", "高能天文"]
+      "patterns": [
+        "fast radio bursts?",
+        "\\bFRBs?\\b",
+        "magnetars?",
+        "neutron stars?",
+        "pulsars?",
+        "radio transients?",
+        "compact objects?",
+        "time[- ]domain",
+        "transients?",
+        "high[- ]energy astrophysics",
+        "gamma[- ]ray bursts?",
+        "\\bGRBs?\\b",
+        "multi[- ]?messenger",
+        "coherent (radio )?emission",
+        "plasma astrophysics",
+        "\\bCHIME\\b",
+        "\\bFAST\\b",
+        "\\bSKA\\b",
+        "\\bBURSTT\\b",
+        "\\bDSA[- ]?(110|2000)\\b",
+        "radio astronomy",
+        "x[- ]ray astronomy",
+        "black holes?",
+        "accretion",
+        "relativistic astrophysics",
+        "快速電波爆發",
+        "中子星",
+        "磁星",
+        "高能天文",
+        "neutron stars? &",
+        "\\bFRB\\s?20\\d\\d\\b",
+        "relativistic astrophysics",
+        "GW170817",
+        "SN ?1987A"
+      ]
     },
     "astro": {
       "weight": 2,
-      "patterns": ["theoretical (and computational )?astrophysics", "cosmology", "intergalactic", "circumgalactic", "astroparticle", "gravitational waves?", "galax(y|ies)", "astrostatistics", "radio telescope", "天文物理", "宇宙論", "重力波"]
+      "patterns": [
+        "theoretical (and computational )?astrophysics",
+        "cosmology",
+        "intergalactic",
+        "circumgalactic",
+        "astroparticle",
+        "gravitational waves?",
+        "galax(y|ies)",
+        "astrostatistics",
+        "radio telescope",
+        "天文物理",
+        "宇宙論",
+        "重力波"
+      ]
     },
     "broad": {
       "weight": 1,
-      "patterns": ["astrophysics", "astronomy", "astrophysical", "天文"]
+      "patterns": [
+        "astrophysics",
+        "astronomy",
+        "astrophysical",
+        "天文"
+      ]
     },
     "open": {
       "weight": 1,
-      "patterns": ["all (areas|fields|branches) of (physics|astronomy|astrophysics)", "any (area|field) of (physics|astronomy|astrophysics)", "all (research )?areas", "open to all (fields|areas)", "領域不限", "不限領域", "各領域", "所有領域", "其他物理相關領域"]
+      "patterns": [
+        "all (areas|fields|branches) of (physics|astronomy|astrophysics)",
+        "any (area|field) of (physics|astronomy|astrophysics)",
+        "all (research )?areas",
+        "open to all (fields|areas)",
+        "領域不限",
+        "不限領域",
+        "各領域",
+        "所有領域",
+        "其他物理相關領域"
+      ]
     }
   },
   "taiwan_dept_pages": [
-    {"name": "NTNU Physics 系所公告", "url": "https://www2.phy.ntnu.edu.tw/index.php/category/news/1/"}
+    {
+      "name": "NTNU Physics 系所公告",
+      "url": "https://www2.phy.ntnu.edu.tw/index.php/category/news/1/"
+    }
   ],
   "grant_pages": [
-    {"name": "NSTC 計畫徵求專區", "url": "https://www.nstc.gov.tw/folksonomy/rfpList", "base": "https://www.nstc.gov.tw"},
-    {"name": "NCHU 研發處 計畫公告", "url": "https://research.nchu.edu.tw/unit-news/unit/7/mid/60", "base": "https://research.nchu.edu.tw"},
-    {"name": "NTU ORD Call for proposals", "url": "https://ord.ntu.edu.tw/w/ordNTUEn/news_plan", "base": "https://ord.ntu.edu.tw"}
+    {
+      "name": "NSTC 計畫徵求專區",
+      "url": "https://www.nstc.gov.tw/folksonomy/rfpList",
+      "base": "https://www.nstc.gov.tw"
+    },
+    {
+      "name": "NCHU 研發處 計畫公告",
+      "url": "https://research.nchu.edu.tw/unit-news/unit/7/mid/60",
+      "base": "https://research.nchu.edu.tw"
+    },
+    {
+      "name": "NTU ORD Call for proposals",
+      "url": "https://ord.ntu.edu.tw/w/ordNTUEn/news_plan",
+      "base": "https://ord.ntu.edu.tw"
+    }
   ],
-  "grant_exclude": ["工程處", "工程科技", "半導體", "semiconductor", "(?-i:AI)(?![A-Za-z])", "人工智慧", "技專", "人社", "設備研發", "矽光子", "研究生出席", "專書", "科普", "產學", "industry", "人文", "humanities", "社會科學", "social science", "醫", "medical", "health", "CDC", "疾管", "農", "agricultur", "教育部.*教學實踐", "性別", "gender", "運動", "sport", "藝術", "art(s)? ", "產業", "商品化", "法律", "法學"],
+  "grant_exclude": [
+    "工程處",
+    "工程科技",
+    "半導體",
+    "semiconductor",
+    "(?-i:AI)(?![A-Za-z])",
+    "人工智慧",
+    "技專",
+    "人社",
+    "設備研發",
+    "矽光子",
+    "研究生出席",
+    "專書",
+    "科普",
+    "產學",
+    "industry",
+    "人文",
+    "humanities",
+    "社會科學",
+    "social science",
+    "醫",
+    "medical",
+    "health",
+    "CDC",
+    "疾管",
+    "農",
+    "agricultur",
+    "教育部.*教學實踐",
+    "性別",
+    "gender",
+    "運動",
+    "sport",
+    "藝術",
+    "art(s)? ",
+    "產業",
+    "商品化",
+    "法律",
+    "法學"
+  ],
   "limits": {
     "detail_fetch_per_source": 300,
     "llm_jobs_per_run": 80,
     "llm_confs_per_run": 40,
     "llm_grants_per_run": 30
-  }
+  },
+  "iau_meeting_pages": [
+    {
+      "name": "IAU Division D meetings",
+      "url": "https://www.iau.org/DivisionD/DivisionD/Meetings.aspx"
+    }
+  ]
 }
