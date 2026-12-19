@@ -25,7 +25,6 @@
     }
   },
   "taiwan_dept_pages": [
-    {"name": "NTU Physics 徵才", "url": "https://www.phys.ntu.edu.tw/recruit.html"},
     {"name": "NTNU Physics 系所公告", "url": "https://www2.phy.ntnu.edu.tw/index.php/category/news/1/"}
   ],
   "grant_pages": [

@@ -352,30 +352,67 @@ def jobs_tps(old):
     return items
 
 
-def jobs_tjn(old):
-    oldmap = {j["id"]: j for j in old}
-    base = "https://tjn.moe.edu.tw/EduJin/Opening/Index"
-    first = fetch(base)
-    dump("tjn_list", first)
-    pages = [int(x) for x in re.findall(r"Opening/Index\?page=(\d+)", first)]
-    last = max(pages) if pages else 1
+def _tjn_rows(page):
     rows = []
-    for p in range(1, min(last, 40) + 1):
-        page = first if p == 1 else fetch(f"{base}?page={p}")
-        chunks = re.findall(r"(?is)<tr[^>]*>(.*?)</tr>", page) or re.split(r"(?i)<li[^>]*>", page)
-        for row in chunks:
-            m = re.search(r'href="([^"]*Opening/Detail\?num=(\d+))"', row)
-            if not m:
-                continue
-            txt = one_line(to_text(row))
-            if TW_FIELD.search(txt):
-                rows.append(("tjn-" + m.group(2), absurl(base, m.group(1)), txt))
-        time.sleep(0.8)
-    out, seen, budget = [], set(), LIMITS["detail_fetch_per_source"]
-    for jid, url, row in rows:
-        if jid in seen:
-            continue
-        seen.add(jid)
+    for row in re.findall(r"(?is)<tr[^>]*>(.*?)</tr>", page):
+        m = re.search(r'href="([^"]*Opening/Detail\?num=(\d+))"', row)
+        if m:
+            rows.append(("tjn-" + m.group(2), m.group(1), one_line(to_text(row))))
+    return rows
+
+
+def jobs_tjn(old):
+    """大專教師人才網: the list is an ASP.NET form, so search by keyword with a cookie session."""
+    import http.cookiejar  # noqa: PLC0415
+    oldmap = {j["id"]: j for j in old}
+    base = "https://tjn.moe.edu.tw/EduJin/Opening/"
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(http.cookiejar.CookieJar()))
+
+    def get(url, data=None):
+        req = urllib.request.Request(url, data=data, headers={"User-Agent": UA})
+        with opener.open(req, timeout=60) as r:
+            return r.read().decode("utf-8", errors="replace")
+
+    first = get(base + "Index")
+    tok = re.search(r'name="__RequestVerificationToken"[^>]*value="([^"]+)"', first)
+    tok = tok.group(1) if tok else ""
+    rows = {r[0]: r for r in _tjn_rows(first)}
+    errors = []
+    # 1) the whole list in one page through the search form
+    for page_no in range(1, 6):
+        try:
+            body = urllib.parse.urlencode({"PageSize": "200", "Page": str(page_no), "SortDirection": "", "SortName": "",
+                                           "PostDateStart": "", "PostDateEnd": "", "Academic_expertise": "",
+                                           "lack_type_num": "", "__RequestVerificationToken": tok}).encode()
+            page = get(base + "Search", body)
+            if page_no == 1:
+                dump("tjn_search", page)
+            got = _tjn_rows(page)
+            new = [r for r in got if r[0] not in rows]
+            for r in got:
+                rows[r[0]] = r
+            if not new:
+                break
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"search: {e}")
+            break
+        time.sleep(1)
+    # 2) keyword searches as a backstop
+    for kw in ("物理", "天文", "Physics"):
+        try:
+            page = get(base + "KeyWordSearch", urllib.parse.urlencode(
+                {"keyWord": kw, "__RequestVerificationToken": tok}).encode())
+            dump("tjn_kw_" + kw, page)
+            for r in _tjn_rows(page):
+                rows[r[0]] = r
+        except Exception as e:  # noqa: BLE001
+            errors.append(f"kw {kw}: {e}")
+        time.sleep(1)
+    cand = [r for r in rows.values() if TW_FIELD.search(r[2])]
+    print(f"  tjn: {len(rows)} rows, {len(cand)} physics/astro; errors: {errors[:2]}")
+    out, budget = [], LIMITS["detail_fetch_per_source"]
+    for jid, href, row in cand:
+        url = absurl(base, href)
         prev = oldmap.get(jid)
         if prev and prev.get("desc"):
             out.append({k: prev[k] for k in CARRY if k in prev})
@@ -384,7 +421,7 @@ def jobs_tjn(old):
             continue
         budget -= 1
         try:
-            d = to_text(fetch(url))
+            d = to_text(get(url))
         except Exception:  # noqa: BLE001
             continue
         time.sleep(0.8)
@@ -402,6 +439,8 @@ def jobs_tjn(old):
                     "posted": iso(parse_iso(field("職缺公告日期").replace("/", "-"))),
                     "deadline": iso(parse_iso(field("報名截止日期").replace("/", "-"))) or iso(find_deadline(body)),
                     "desc": body})
+    if not rows and errors:
+        raise RuntimeError("; ".join(errors[:3]))
     return out
 
 
@@ -515,7 +554,8 @@ def jobs_ajo(old):
                     title = title.replace(dm.group(0), "").strip()
                 cand.append({"id": "ajo-" + jm.group(2), "url": absurl(base, jm.group(1)), "title": title,
                              "institution": inst, "dept": dept, "deadline": iso(dl)})
-    out, seen, budget = [], set(), LIMITS["detail_fetch_per_source"]
+    out, seen, budget, errs = [], set(), LIMITS["detail_fetch_per_source"], []
+    print(f"  ajo: {len(pages)} list page(s), {len(cand)} candidates")
     for c in cand:
         if c["id"] in seen:
             continue
@@ -533,7 +573,8 @@ def jobs_ajo(old):
         budget -= 1
         try:
             d = to_text(fetch(c["url"]))
-        except Exception:  # noqa: BLE001
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"{type(e).__name__}: {e}")
             continue
         time.sleep(1.0)
 
@@ -554,6 +595,10 @@ def jobs_ajo(old):
                     "ptype": ptype, "subject": subj, "deadline": dl,
                     "posted": posted.group(1).replace("/", "-") if posted else None,
                     "desc": f"{ptype}. {subj}. {desc}"})
+    if errs:
+        print(f"  ajo detail errors: {len(errs)}; first: {errs[0]}")
+    if not out and errs:
+        raise RuntimeError(f"all detail pages failed: {errs[0]}")
     return out
 
 
@@ -565,12 +610,13 @@ AAS_CATS = ["Tenure and Tenure-track Faculty Positions", "Visiting and Non-tenur
 def jobs_aas(old):
     oldmap = {j["id"]: j for j in old}
     base = "https://aas.org/jobregister"
-    rows = {}
+    rows, errs = {}, []
     for url in (base, base + "?f%5B0%5D=category%3A511", base + "?f%5B0%5D=category%3A509"):
         try:
             html = fetch(url, timeout=60)
             dump("aas_" + url[-12:], html)
-        except Exception:  # noqa: BLE001
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"{type(e).__name__}: {e}")
             continue
         heads = sorted((m.start(), c) for c in AAS_CATS for m in re.finditer(re.escape(c), html))
         for m in re.finditer(r"(?is)<tr[^>]*>(.*?)</tr>", html):
@@ -592,6 +638,8 @@ def jobs_aas(old):
                 continue
             rows[jid] = {"url": absurl(base, am.group(1)), "cells": cells, "cat": cat}
         time.sleep(1)
+    if not rows and errs:
+        raise RuntimeError(errs[0])
     out, budget = [], LIMITS["detail_fetch_per_source"]
     for jid, r in rows.items():
         if r["cat"] in ("Pre-doctoral / Graduate Positions", "Science Engineering", "Scientific / Technical Staff"):
