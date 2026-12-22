@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-22T02:20:22+00:00",
+ "updated": "2026-12-22T03:20:24+00:00",
  "papers": [
+  {
+   "id": "2612.32251",
+   "title": "Scattering Can Mimic a Deficit of Halo Gas in Fast Radio Burst Surveys",
+   "abstract": "Fast radio bursts (FRBs) probe ionized gas in galaxy halos through their dispersion measures (DMs). Hot gas can supply most of the halo DM, while small-scale electron density fluctuations in cool clouds scatter the pulses. Where the phases overlap in projection, scattering can hide the bursts behind the largest hot gas columns. Long scattering tails in the surviving bursts help constrain cloud coverage. We analyze 1,290 CHIME/FRB Catalog 2 sightlines and 20,429 nearby galaxies. We compare covering fractions $f=1$ and $1/4$ at a mean cool column of 8 pc cm$^{-3}$ per virial disk. Within each DM bin, we fix the observed burst counts by position and the total number of long tails. For the adopted scattering strength and source distances, the tail locations favor $f=1/4$ at about 99% confidence. To quantify the bias, we simulate the same bursts with and without halo scattering. At $f=1/4$, scattering removes 20% of the background bursts detectable with halo dispersion alone. The lost sightlines carry 63% of the summed cool column. After scattering, halos with smooth hot gas add 18 pc cm$^{-3}$ to the difference in mean DM inside and outside their virial radii. Placing the same hot mass entirely on sightlines covered by clouds lowers this contribution to 12 pc cm$^{-3}$. A smooth halo with half as much hot gas gives nearly the same signal. With equal priors, counts, tails, and DMs together identify the correct hot gas model in only 56.5% of simulations. Ignoring scattering can thus overstate the loss of hot gas to feedback.",
+   "authors": [
+    "Dao-Hong Zhai",
+    "F. Y. Wang",
+    "Z. G. Dai"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-12-19",
+   "primary": "survey",
+   "tags": [
+    "survey",
+    "propagation",
+    "cosmology"
+   ],
+   "classified_by": "keywords",
+   "watch": [
+    "CHIME"
+   ]
+  },
   {
    "id": "2612.27819",
    "title": "A Model Comparison of Power-law Forms for the Differential Energy Distribution of the Hyperactive Repeating FRB 20240114A",
