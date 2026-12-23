@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T07:29:18+00:00",
- "last_search": "2026-12-16T07:29:18+00:00",
+ "updated": "2026-12-23T07:29:35+00:00",
+ "last_search": "2026-12-23T07:29:35+00:00",
  "note": "Host galaxy values taken from papers that are not (yet) in FRBs/FRB. Added by the weekly literature routine (see HOSTS_ROUTINE.md) or by hand. status: auto = read by Claude, not yet checked; checked = checked by Shotaro.",
  "entries": [
   {
@@ -864,6 +864,32 @@
     "where": "Table A1"
    },
    "added": "2026-12-02",
+   "status": "auto"
+  },
+  {
+   "frb": "20210912A",
+   "ra": 350.79347,
+   "dec": -30.40541,
+   "dm": 1234,
+   "repeater": false,
+   "p_ox": 0.987,
+   "log_mstar": 7.24,
+   "log_mstar_lo": 0.51,
+   "log_mstar_up": 0.38,
+   "mstar_kind": "stellar",
+   "sfr": 0.004,
+   "sfr_lo": 0.003,
+   "sfr_up": 0.013,
+   "sfr_kind": "SED (100 Myr)",
+   "offset_arcsec": 0.25,
+   "morphology": "dwarf",
+   "notes": "No spectroscopic redshift (no lines in NIRSpec); z left empty because the adopted z=1.41(+0.21/-0.25) is a DM/radio+magnitude estimate (SED photo-z 1.64+0.90-0.81). M* and SFR from Prospector with uniform prior 0.1<z<1.875; SFR 99.7% upper limit 0.134 Msun/yr. Offset 0.25\" from Table 1 (text gives 0.28\" from pipeline catalog); no kpc offset given. No repeats in 326 h.",
+   "source": {
+    "arxiv": "2612.26082",
+    "ref": "Deller2026",
+    "where": "Table 1; Sec. 3.2"
+   },
+   "added": "2026-12-23",
    "status": "auto"
   }
  ]
