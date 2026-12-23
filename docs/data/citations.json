@@ -2605,6 +2605,29 @@
    "entry_date": "2026-10-09"
   },
   {
+   "key": "arXiv:2508.04040",
+   "bibcode": "2025PhRvD.112k2013A",
+   "arxiv": "2508.04040",
+   "doi": "10.1103/2v9j-ncf4",
+   "title": "Benchmarks and applications of the nuclear deexcitation event generator NucDeEx",
+   "authors": [
+    "Abe, Seisho"
+   ],
+   "n_authors": 1,
+   "pub": "Physical Review D",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024NIMPA106569480A"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-10-08"
+  },
+  {
    "key": "arXiv:2508.18110",
    "bibcode": "2025PhRvC.112f4614M",
    "arxiv": "2508.18110",
@@ -2624,29 +2647,6 @@
    ],
    "n_authors": 267,
    "pub": "Physical Review C",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-08"
-  },
-  {
-   "key": "arXiv:2508.04040",
-   "bibcode": "2025PhRvD.112k2013A",
-   "arxiv": "2508.04040",
-   "doi": "10.1103/2v9j-ncf4",
-   "title": "Benchmarks and applications of the nuclear deexcitation event generator NucDeEx",
-   "authors": [
-    "Abe, Seisho"
-   ],
-   "n_authors": 1,
-   "pub": "Physical Review D",
    "year": "2025",
    "journal": true,
    "refereed": true,
@@ -2692,38 +2692,6 @@
    "entry_date": "2026-10-08"
   },
   {
-   "key": "arXiv:2505.04409",
-   "bibcode": "2025PhRvD.112a2004H",
-   "arxiv": "2505.04409",
-   "doi": "10.1103/4d71-d69k",
-   "title": "Measurement of neutron production in atmospheric neutrino interactions at Super-Kamiokande",
-   "authors": [
-    "Han, S.",
-    "Abe, K.",
-    "Abe, S.",
-    "Asaoka, Y.",
-    "Bronner, C.",
-    "Harada, M.",
-    "Hayato, Y.",
-    "Hiraide, K.",
-    "Hosokawa, K.",
-    "Ieki, K."
-   ],
-   "n_authors": 283,
-   "pub": "Physical Review D",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-08"
-  },
-  {
    "key": "arXiv:2503.21353",
    "bibcode": "2025PhRvD.112a2018L",
    "arxiv": "2503.21353",
@@ -2742,6 +2710,38 @@
     "Tan, Xiaohan"
    ],
    "n_authors": 13,
+   "pub": "Physical Review D",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024NIMPA106569480A"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-10-08"
+  },
+  {
+   "key": "arXiv:2505.04409",
+   "bibcode": "2025PhRvD.112a2004H",
+   "arxiv": "2505.04409",
+   "doi": "10.1103/4d71-d69k",
+   "title": "Measurement of neutron production in atmospheric neutrino interactions at Super-Kamiokande",
+   "authors": [
+    "Han, S.",
+    "Abe, K.",
+    "Abe, S.",
+    "Asaoka, Y.",
+    "Bronner, C.",
+    "Harada, M.",
+    "Hayato, Y.",
+    "Hiraide, K.",
+    "Hosokawa, K.",
+    "Ieki, K."
+   ],
+   "n_authors": 283,
    "pub": "Physical Review D",
    "year": "2025",
    "journal": true,
@@ -23312,5 +23312,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-23T01:20:25+00:00"
+ "updated": "2026-12-23T02:20:28+00:00"
 }

@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-23T01:20:21+00:00",
+ "updated": "2026-12-23T02:20:24+00:00",
  "papers": [
+  {
+   "id": "2612.35840",
+   "title": "Fast Radio Bursts as a Calibration Standard for Feedback in Cosmological Simulations",
+   "abstract": "Feedback from supernovae and active galactic nuclei (AGN) is the dominant astrophysical uncertainty in cosmological hydrodynamical simulations, and is modeled with sub-grid prescriptions that must be calibrated to observations. Simulations are calibrated to a range of observables, of which the X-ray gas fractions of groups and clusters are the main standard for how feedback redistributes gas on large scales. While this has helped narrow the freedom of feedback prescriptions considerably, feedback and its effect on the distribution of gas remain underconstrained, particularly beyond the halo mass range and radii that X-ray observations reach. We consider the cross-power spectrum between fast radio burst (FRB) dispersion measures and galaxy positions, $P_{eg}(k)$, measured in bins of galaxy halo mass and redshift, as an independent calibration observable for feedback in hydrodynamical galaxy formation simulations. We forecast its constraining power with the FLAMINGO suite, whose feedback variants were designed to span the current astrophysical uncertainty. We assume $10^4$ well-localized FRBs with redshifts at $z_f = 0.75$, a sample comparable in size and redshift to what CHORD and the DSA will deliver within the next several years. We cross-correlate this sample with foreground galaxies in haloes above $10^{12}$, $10^{13}$ and $10^{14}$ $M_\\odot$, and use ray-traced mocks to quantify the expected precision of the measurement. We find that every FLAMINGO variant that changes the gas content of groups is distinguished from the fiducial model at high significance. Within the next several years this measurement can therefore collapse most of the range of gas fractions that the FLAMINGO suite was designed to span, and become a new calibration standard for feedback at halo masses, radii and redshifts beyond the reach of current X-ray gas fractions.",
+   "authors": [
+    "Megan Wang",
+    "Shion Andrew",
+    "Haochen Wang",
+    "Ryan Raikman",
+    "Josh Borrow",
+    "Kiyoshi W. Masui"
+   ],
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "primary_category": "astro-ph.CO",
+   "announce_type": "new",
+   "date": "2026-12-21",
+   "primary": "cosmology",
+   "tags": [
+    "cosmology"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
   {
    "id": "2612.32251",
    "title": "Scattering Can Mimic a Deficit of Halo Gas in Fast Radio Burst Surveys",
