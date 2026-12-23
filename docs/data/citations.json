@@ -16,7 +16,9 @@
    "journal": true,
    "refereed": true,
    "self": false,
-   "cited": [],
+   "cited": [
+    "2024MNRAS.528.3854Y"
+   ],
    "first_seen": "2026-12-23",
    "baseline": false,
    "journal_seen": null,
@@ -2951,39 +2953,6 @@
    "entry_date": "2026-09-30"
   },
   {
-   "key": "arXiv:2609.02809",
-   "bibcode": "2026ApJS..286...46G",
-   "arxiv": "2609.02809",
-   "doi": "10.3847/1538-4365/ae9904",
-   "title": "17 yr of Magnetar Bursts Observed with the Fermi Gamma-Ray Burst Monitor",
-   "authors": [
-    "Godwin, Matt",
-    "Keskin, Özge",
-    "Demirer, Mustafa",
-    "Yi, Yi-Jing",
-    "Lin, Lin",
-    "Roberts, Oliver J.",
-    "Göğüș, Ersin",
-    "Kaneko, Yuki",
-    "Briggs, Michael",
-    "Baring, Matthew G."
-   ],
-   "n_authors": 20,
-   "pub": "The Astrophysical Journal Supplement Series",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024ApJ...965..130K",
-    "2025ApJ...988..282D"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-09-27"
-  },
-  {
    "key": "arXiv:2605.22323",
    "bibcode": "2026ApJS..286...55W",
    "arxiv": "2605.22323",
@@ -3009,6 +2978,39 @@
    "self": false,
    "cited": [
     "2020MNRAS.498..484Y",
+    "2024ApJ...965..130K",
+    "2025ApJ...988..282D"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-09-27"
+  },
+  {
+   "key": "arXiv:2609.02809",
+   "bibcode": "2026ApJS..286...46G",
+   "arxiv": "2609.02809",
+   "doi": "10.3847/1538-4365/ae9904",
+   "title": "17 yr of Magnetar Bursts Observed with the Fermi Gamma-Ray Burst Monitor",
+   "authors": [
+    "Godwin, Matt",
+    "Keskin, Özge",
+    "Demirer, Mustafa",
+    "Yi, Yi-Jing",
+    "Lin, Lin",
+    "Roberts, Oliver J.",
+    "Göğüș, Ersin",
+    "Kaneko, Yuki",
+    "Briggs, Michael",
+    "Baring, Matthew G."
+   ],
+   "n_authors": 20,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
     "2024ApJ...965..130K",
     "2025ApJ...988..282D"
    ],
@@ -5372,33 +5374,6 @@
    "entry_date": "2026-02-11"
   },
   {
-   "key": "arXiv:2508.00981",
-   "bibcode": "2026A&A...706A..80I",
-   "arxiv": "2508.00981",
-   "doi": "10.1051/0004-6361/202556716",
-   "title": "Cosmological zoom-in simulation of odd radio circles as merger-driven shocks in galaxy groups",
-   "authors": [
-    "Ivleva, Anna",
-    "Böss, Ludwig M.",
-    "Dolag, Klaus",
-    "Koribalski, Bärbel S.",
-    "Khabibullin, Ildar"
-   ],
-   "n_authors": 5,
-   "pub": "Astronomy and Astrophysics",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-02-08"
-  },
-  {
    "key": "arXiv:2601.11122",
    "bibcode": "2026ApJ...998..127L",
    "arxiv": "2601.11122",
@@ -5419,6 +5394,33 @@
    "self": false,
    "cited": [
     "2025ApJ...983L..16Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-02-08"
+  },
+  {
+   "key": "arXiv:2508.00981",
+   "bibcode": "2026A&A...706A..80I",
+   "arxiv": "2508.00981",
+   "doi": "10.1051/0004-6361/202556716",
+   "title": "Cosmological zoom-in simulation of odd radio circles as merger-driven shocks in galaxy groups",
+   "authors": [
+    "Ivleva, Anna",
+    "Böss, Ludwig M.",
+    "Dolag, Klaus",
+    "Koribalski, Bärbel S.",
+    "Khabibullin, Ildar"
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy and Astrophysics",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -10751,31 +10753,6 @@
    "entry_date": "2024-08-11"
   },
   {
-   "key": "arXiv:2311.12099",
-   "bibcode": "2024PASJ...76..765F",
-   "arxiv": "2311.12099",
-   "doi": "10.1093/pasj/psae046",
-   "title": "Broad-band non-thermal emission of odd radio circles induced by explosive galactic outflow remnants and their evolution",
-   "authors": [
-    "Fujita, Yutaka",
-    "Kawanaka, Norita",
-    "Inoue, Susumu"
-   ],
-   "n_authors": 3,
-   "pub": "Publications of the Astronomical Society of Japan",
-   "year": "2024",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528.3854Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2024-08-04"
-  },
-  {
    "key": "arXiv:2404.09522",
    "bibcode": "2024MNRAS.532.3682K",
    "arxiv": "2404.09522",
@@ -10795,6 +10772,31 @@
    ],
    "n_authors": 10,
    "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2024",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528.3854Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2024-08-04"
+  },
+  {
+   "key": "arXiv:2311.12099",
+   "bibcode": "2024PASJ...76..765F",
+   "arxiv": "2311.12099",
+   "doi": "10.1093/pasj/psae046",
+   "title": "Broad-band non-thermal emission of odd radio circles induced by explosive galactic outflow remnants and their evolution",
+   "authors": [
+    "Fujita, Yutaka",
+    "Kawanaka, Norita",
+    "Inoue, Susumu"
+   ],
+   "n_authors": 3,
+   "pub": "Publications of the Astronomical Society of Japan",
    "year": "2024",
    "journal": true,
    "refereed": true,
@@ -23121,7 +23123,7 @@
    "arxiv": "2309.17451",
    "refereed": true,
    "citation_count": 19,
-   "new_30d": 1
+   "new_30d": 2
   },
   {
    "bibcode": "2024MNRAS.52711158Y",
@@ -23334,5 +23336,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-23T11:20:33+00:00"
+ "updated": "2026-12-23T12:20:37+00:00"
 }
