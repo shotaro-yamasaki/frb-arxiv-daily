@@ -1060,17 +1060,18 @@
    "entry_date": "2026-09-27"
   },
   {
-   "key": "2025ursi.conf.1089D",
-   "bibcode": "2025ursi.conf.1089D",
+   "key": "2025ursi.conf.1065M",
+   "bibcode": "2025ursi.conf.1065M",
    "arxiv": null,
-   "doi": "10.23919/URSI-RCRS63970.2024.11201089",
-   "title": "Spectro-Temporal-Polarimetric Study of FRBs with SPOTLIGHT",
+   "doi": "10.23919/URSI-RCRS63970.2024.11201065",
+   "title": "Optimal Tiling of Spotlight Field-of-View with Multi-Beam Synthesis",
    "authors": [
-    "Dudeja, Chahat",
-    "Bhattacharyya, Siddhartha",
+    "Muley, Mekhala",
+    "Kudale, Sanjay",
+    "Deo, Nishant P.",
     "Spotlight Team Members"
    ],
-   "n_authors": 3,
+   "n_authors": 4,
    "pub": "2024 URSI Regional Conference on Radio Science (URSI-RCRS)",
    "year": "2025",
    "journal": true,
@@ -1085,18 +1086,17 @@
    "entry_date": "2026-09-24"
   },
   {
-   "key": "2025ursi.conf.1065M",
-   "bibcode": "2025ursi.conf.1065M",
+   "key": "2025ursi.conf.1089D",
+   "bibcode": "2025ursi.conf.1089D",
    "arxiv": null,
-   "doi": "10.23919/URSI-RCRS63970.2024.11201065",
-   "title": "Optimal Tiling of Spotlight Field-of-View with Multi-Beam Synthesis",
+   "doi": "10.23919/URSI-RCRS63970.2024.11201089",
+   "title": "Spectro-Temporal-Polarimetric Study of FRBs with SPOTLIGHT",
    "authors": [
-    "Muley, Mekhala",
-    "Kudale, Sanjay",
-    "Deo, Nishant P.",
+    "Dudeja, Chahat",
+    "Bhattacharyya, Siddhartha",
     "Spotlight Team Members"
    ],
-   "n_authors": 4,
+   "n_authors": 3,
    "pub": "2024 URSI Regional Conference on Radio Science (URSI-RCRS)",
    "year": "2025",
    "journal": true,
@@ -23337,5 +23337,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-24T04:21:25+00:00"
+ "updated": "2026-12-24T05:20:44+00:00"
 }
