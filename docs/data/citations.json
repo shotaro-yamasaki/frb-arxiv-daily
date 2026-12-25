@@ -3289,35 +3289,6 @@
    "entry_date": "2026-09-17"
   },
   {
-   "key": "arXiv:2605.19653",
-   "bibcode": "2026ApJ..1008L..56Z",
-   "arxiv": "2605.19653",
-   "doi": "10.3847/2041-8213/ae9d75",
-   "title": "Evidence for Intermediate-mass Black Holes from Microlensing Signatures in CHIME/FRB Catalog 2",
-   "authors": [
-    "Zhou, Huan",
-    "Li, Zhengxiang",
-    "Shao, Cheng-Gang",
-    "Wang, Xi-Jing",
-    "Liao, Kai",
-    "Gao, He",
-    "Zhu, Zong-Hong"
-   ],
-   "n_authors": 7,
-   "pub": "The Astrophysical Journal Letters",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-09-13"
-  },
-  {
    "key": "arXiv:2609.00962",
    "bibcode": "2026ApJ..1008..263R",
    "arxiv": "2609.00962",
@@ -3343,6 +3314,35 @@
    "self": false,
    "cited": [
     "2020MNRAS.498..484Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-09-13"
+  },
+  {
+   "key": "arXiv:2605.19653",
+   "bibcode": "2026ApJ..1008L..56Z",
+   "arxiv": "2605.19653",
+   "doi": "10.3847/2041-8213/ae9d75",
+   "title": "Evidence for Intermediate-mass Black Holes from Microlensing Signatures in CHIME/FRB Catalog 2",
+   "authors": [
+    "Zhou, Huan",
+    "Li, Zhengxiang",
+    "Shao, Cheng-Gang",
+    "Wang, Xi-Jing",
+    "Liao, Kai",
+    "Gao, He",
+    "Zhu, Zong-Hong"
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal Letters",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.52711158Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -22886,11 +22886,6 @@
   }
  ],
  "missing_checked": {
-  "2611.31069": "done",
-  "2611.28334": "done",
-  "2611.28251": "done",
-  "2611.28250": "done",
-  "2611.28068": "done",
   "2611.33906": "done",
   "2611.31805": "done",
   "2611.39700": "done",
@@ -22922,7 +22917,8 @@
   "2612.26082": "pending",
   "2612.27819": "pending",
   "2612.32251": "pending",
-  "2612.35840": "pending"
+  "2612.35840": "pending",
+  "2612.37109": "pending"
  },
  "baseline_date": "2026-11-24",
  "my_papers": [
@@ -23337,5 +23333,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-24T14:54:55+00:00"
+ "updated": "2026-12-25T00:20:30+00:00"
 }
