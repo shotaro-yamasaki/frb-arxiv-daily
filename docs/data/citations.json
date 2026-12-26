@@ -2362,30 +2362,6 @@
    "entry_date": "2026-10-11"
   },
   {
-   "key": "arXiv:2507.20305",
-   "bibcode": "2025PhRvD.112l3012M",
-   "arxiv": "2507.20305",
-   "doi": "10.1103/vxts-hbz7",
-   "title": "Gravitational lensing of fast radio bursts: Prospects for probing microlens populations in lensing galaxies",
-   "authors": [
-    "Meena, Ashish Kumar",
-    "Saha, Prasenjit"
-   ],
-   "n_authors": 2,
-   "pub": "Physical Review D",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-11"
-  },
-  {
    "key": "arXiv:2409.10611",
    "bibcode": "2025PhRvD.111b3014N",
    "arxiv": "2409.10611",
@@ -2571,6 +2547,30 @@
    "cited": [
     "2020MNRAS.498..484Y",
     "2022MNRAS.511.3138Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-10-11"
+  },
+  {
+   "key": "arXiv:2507.20305",
+   "bibcode": "2025PhRvD.112l3012M",
+   "arxiv": "2507.20305",
+   "doi": "10.1103/vxts-hbz7",
+   "title": "Gravitational lensing of fast radio bursts: Prospects for probing microlens populations in lensing galaxies",
+   "authors": [
+    "Meena, Ashish Kumar",
+    "Saha, Prasenjit"
+   ],
+   "n_authors": 2,
+   "pub": "Physical Review D",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.52711158Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -5401,33 +5401,6 @@
    "entry_date": "2026-02-08"
   },
   {
-   "key": "arXiv:2601.14065",
-   "bibcode": "2026PASP..138b4101H",
-   "arxiv": "2601.14065",
-   "doi": "10.1088/1538-3873/ae3986",
-   "title": "Unveiling Hidden Clustering: An Unsupervised Machine Learning Study of Repeating FRB 20220912A",
-   "authors": [
-    "Hsu, An-Chieh",
-    "Hashimoto, Tetsuya",
-    "Goto, Tomotsugu",
-    "Wada, Tomoki",
-    "Raquel, Bjorn Jasper"
-   ],
-   "n_authors": 5,
-   "pub": "Publications of the Astronomical Society of the Pacific",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-02-08"
-  },
-  {
    "key": "arXiv:2511.23349",
    "bibcode": "2026MNRAS.546ag101A",
    "arxiv": "2511.23349",
@@ -5506,6 +5479,33 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-02-08"
+  },
+  {
+   "key": "arXiv:2601.14065",
+   "bibcode": "2026PASP..138b4101H",
+   "arxiv": "2601.14065",
+   "doi": "10.1088/1538-3873/ae3986",
+   "title": "Unveiling Hidden Clustering: An Unsupervised Machine Learning Study of Repeating FRB 20220912A",
+   "authors": [
+    "Hsu, An-Chieh",
+    "Hashimoto, Tetsuya",
+    "Goto, Tomotsugu",
+    "Wada, Tomoki",
+    "Raquel, Bjorn Jasper"
+   ],
+   "n_authors": 5,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.52711158Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -5716,38 +5716,6 @@
    "entry_date": "2026-01-21"
   },
   {
-   "key": "arXiv:2512.03591",
-   "bibcode": "2026ApJ...996....4Z",
-   "arxiv": "2512.03591",
-   "doi": "10.3847/1538-4357/ae20f6",
-   "title": "Statistical and Temporal Analysis of Multicomponent Burst Clusters from the Repeating FRB 20190520B",
-   "authors": [
-    "Zhang, Jia-heng",
-    "Niu, Chen-Hui",
-    "Zhu, Yu-hao",
-    "Li, Di",
-    "Wang, Yu",
-    "Wang, Wei-yang",
-    "Feng, Yi",
-    "Li, Xin-ming",
-    "Niu, Jia-rui",
-    "Wang, Pei"
-   ],
-   "n_authors": 13,
-   "pub": "The Astrophysical Journal",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-01-18"
-  },
-  {
    "key": "arXiv:2509.05174",
    "bibcode": "2026ApJ...996L..16M",
    "arxiv": "2509.05174",
@@ -5780,60 +5748,6 @@
    "entry_date": "2026-01-18"
   },
   {
-   "key": "arXiv:2508.07688",
-   "bibcode": "2026ApJ...997L...6Y",
-   "arxiv": "2508.07688",
-   "doi": "10.3847/2041-8213/ae2d19",
-   "title": "No Metallicity Preference in Fast Radio Burst Host Galaxies",
-   "authors": [
-    "Yamasaki, Shotaro",
-    "Hashimoto, Tetsuya",
-    "Kusakabe, Haruka",
-    "Goto, Tomotsugu"
-   ],
-   "n_authors": 4,
-   "pub": "The Astrophysical Journal Letters",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": true,
-   "cited": [
-    "2018PASJ...70...39Y",
-    "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-01-18"
-  },
-  {
-   "key": "2025ARep...69.1196C",
-   "bibcode": "2025ARep...69.1196C",
-   "arxiv": null,
-   "doi": "10.1134/S1063772925702373",
-   "title": "Some Limits on Optical Emission of Fast Radio Bursts",
-   "authors": [
-    "Chasovnikov, A. R.",
-    "Lipunov, V. M.",
-    "Vlasenko, D. M.",
-    "Zhirkov, K. K.",
-    "Tyurina, N. V."
-   ],
-   "n_authors": 5,
-   "pub": "Astronomy Reports",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-01-18"
-  },
-  {
    "key": "arXiv:2507.05982",
    "bibcode": "2026MNRAS.545f2144P",
    "arxiv": "2507.05982",
@@ -5859,6 +5773,38 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-01-18"
+  },
+  {
+   "key": "arXiv:2512.03591",
+   "bibcode": "2026ApJ...996....4Z",
+   "arxiv": "2512.03591",
+   "doi": "10.3847/1538-4357/ae20f6",
+   "title": "Statistical and Temporal Analysis of Multicomponent Burst Clusters from the Repeating FRB 20190520B",
+   "authors": [
+    "Zhang, Jia-heng",
+    "Niu, Chen-Hui",
+    "Zhu, Yu-hao",
+    "Li, Di",
+    "Wang, Yu",
+    "Wang, Wei-yang",
+    "Feng, Yi",
+    "Li, Xin-ming",
+    "Niu, Jia-rui",
+    "Wang, Pei"
+   ],
+   "n_authors": 13,
+   "pub": "The Astrophysical Journal",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.52711158Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -5911,6 +5857,33 @@
    "self": false,
    "cited": [
     "2020MNRAS.498..484Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-01-18"
+  },
+  {
+   "key": "arXiv:2508.07688",
+   "bibcode": "2026ApJ...997L...6Y",
+   "arxiv": "2508.07688",
+   "doi": "10.3847/2041-8213/ae2d19",
+   "title": "No Metallicity Preference in Fast Radio Burst Host Galaxies",
+   "authors": [
+    "Yamasaki, Shotaro",
+    "Hashimoto, Tetsuya",
+    "Kusakabe, Haruka",
+    "Goto, Tomotsugu"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal Letters",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": true,
+   "cited": [
+    "2018PASJ...70...39Y",
+    "2024MNRAS.52711158Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -6023,6 +5996,33 @@
    "entry_date": "2026-01-18"
   },
   {
+   "key": "2025ARep...69.1196C",
+   "bibcode": "2025ARep...69.1196C",
+   "arxiv": null,
+   "doi": "10.1134/S1063772925702373",
+   "title": "Some Limits on Optical Emission of Fast Radio Bursts",
+   "authors": [
+    "Chasovnikov, A. R.",
+    "Lipunov, V. M.",
+    "Vlasenko, D. M.",
+    "Zhirkov, K. K.",
+    "Tyurina, N. V."
+   ],
+   "n_authors": 5,
+   "pub": "Astronomy Reports",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.52711158Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-01-18"
+  },
+  {
    "key": "arXiv:2512.02588",
    "bibcode": "2026MNRAS.545f2148N",
    "arxiv": "2512.02588",
@@ -6057,27 +6057,24 @@
    "entry_date": "2026-01-04"
   },
   {
-   "key": "arXiv:2512.06316",
-   "bibcode": "2026MNRAS.545f2178M",
-   "arxiv": "2512.06316",
-   "doi": "10.1093/mnras/staf2178",
-   "title": "Revealing hidden repeaters in the CHIME/FRB catalogue: semisupervised insights into the fast radio burst population",
+   "key": "arXiv:2512.11283",
+   "bibcode": "2026MNRAS.545f2043C",
+   "arxiv": "2512.11283",
+   "doi": "10.1093/mnras/staf2043",
+   "title": "The energy structure function of fast radio bursts supports a stochastic origin model",
    "authors": [
-    "Mankatwit, N.",
-    "Thongkonsing, P.",
-    "Loekkesee, S.",
-    "Chainakun, P.",
-    "Luangtip, W.",
-    "Sanpa-arsa, S."
+    "Chen, Yi-Nan",
+    "Zhang, Yong-Kun",
+    "Dai, Zi-Gao"
    ],
-   "n_authors": 6,
+   "n_authors": 3,
    "pub": "Monthly Notices of the Royal Astronomical Society",
    "year": "2026",
    "journal": true,
    "refereed": true,
    "self": false,
    "cited": [
-    "2024MNRAS.52711158Y"
+    "2024MNRAS.528L.133Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -6142,24 +6139,27 @@
    "entry_date": "2025-12-28"
   },
   {
-   "key": "arXiv:2512.11283",
-   "bibcode": "2026MNRAS.545f2043C",
-   "arxiv": "2512.11283",
-   "doi": "10.1093/mnras/staf2043",
-   "title": "The energy structure function of fast radio bursts supports a stochastic origin model",
+   "key": "arXiv:2512.06316",
+   "bibcode": "2026MNRAS.545f2178M",
+   "arxiv": "2512.06316",
+   "doi": "10.1093/mnras/staf2178",
+   "title": "Revealing hidden repeaters in the CHIME/FRB catalogue: semisupervised insights into the fast radio burst population",
    "authors": [
-    "Chen, Yi-Nan",
-    "Zhang, Yong-Kun",
-    "Dai, Zi-Gao"
+    "Mankatwit, N.",
+    "Thongkonsing, P.",
+    "Loekkesee, S.",
+    "Chainakun, P.",
+    "Luangtip, W.",
+    "Sanpa-arsa, S."
    ],
-   "n_authors": 3,
+   "n_authors": 6,
    "pub": "Monthly Notices of the Royal Astronomical Society",
    "year": "2026",
    "journal": true,
    "refereed": true,
    "self": false,
    "cited": [
-    "2024MNRAS.528L.133Y"
+    "2024MNRAS.52711158Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -8559,6 +8559,64 @@
    "entry_date": "2025-03-30"
   },
   {
+   "key": "arXiv:2502.05838",
+   "bibcode": "2025ApJS..277...43M",
+   "arxiv": "2502.05838",
+   "doi": "10.3847/1538-4365/adb616",
+   "title": "The Dispersion Measure and Scattering of Fast Radio Bursts: Contributions from Multicomponents, and Clues for the Intrinsic Properties",
+   "authors": [
+    "Mo, Jian-feng",
+    "Zhu, Weishan",
+    "Feng, Long-Long"
+   ],
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Supplement Series",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2020ApJ...888..105Y",
+    "2022MNRAS.511.1961H"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-03-23"
+  },
+  {
+   "key": "arXiv:2502.10153",
+   "bibcode": "2025MNRAS.538.1800H",
+   "arxiv": "2502.10153",
+   "doi": "10.1093/mnras/staf289",
+   "title": "Contemporaneous optical-radio observations of a fast radio burst in a close galaxy pair",
+   "authors": [
+    "Hanmer, K. Y.",
+    "Pastor-Marazuela, I.",
+    "Brink, J.",
+    "Malesani, D.",
+    "Stappers, B. W.",
+    "Groot, P. J.",
+    "Cooper, A. J.",
+    "Tejos, N.",
+    "Buckley, D. A. H.",
+    "Barr, E. D."
+   ],
+   "n_authors": 23,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-03-23"
+  },
+  {
    "key": "2025A&A...695A..68A",
    "bibcode": "2025A&A...695A..68A",
    "arxiv": null,
@@ -8620,90 +8678,6 @@
    "entry_date": "2025-03-23"
   },
   {
-   "key": "arXiv:2502.05838",
-   "bibcode": "2025ApJS..277...43M",
-   "arxiv": "2502.05838",
-   "doi": "10.3847/1538-4365/adb616",
-   "title": "The Dispersion Measure and Scattering of Fast Radio Bursts: Contributions from Multicomponents, and Clues for the Intrinsic Properties",
-   "authors": [
-    "Mo, Jian-feng",
-    "Zhu, Weishan",
-    "Feng, Long-Long"
-   ],
-   "n_authors": 3,
-   "pub": "The Astrophysical Journal Supplement Series",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2020ApJ...888..105Y",
-    "2022MNRAS.511.1961H"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-03-23"
-  },
-  {
-   "key": "arXiv:2502.10153",
-   "bibcode": "2025MNRAS.538.1800H",
-   "arxiv": "2502.10153",
-   "doi": "10.1093/mnras/staf289",
-   "title": "Contemporaneous optical-radio observations of a fast radio burst in a close galaxy pair",
-   "authors": [
-    "Hanmer, K. Y.",
-    "Pastor-Marazuela, I.",
-    "Brink, J.",
-    "Malesani, D.",
-    "Stappers, B. W.",
-    "Groot, P. J.",
-    "Cooper, A. J.",
-    "Tejos, N.",
-    "Buckley, D. A. H.",
-    "Barr, E. D."
-   ],
-   "n_authors": 23,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2020ApJ...888..105Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-03-23"
-  },
-  {
-   "key": "arXiv:2411.14040",
-   "bibcode": "2025ApJ...982...16Q",
-   "arxiv": "2411.14040",
-   "doi": "10.3847/1538-4357/adb72b",
-   "title": "Unsupervised Machine Learning for Classifying CHIME Fast Radio Bursts and Investigating Empirical Relations",
-   "authors": [
-    "Qiang, Da-Chun",
-    "Zheng, Jie",
-    "You, Zhi-Qiang",
-    "Yang, Sheng"
-   ],
-   "n_authors": 4,
-   "pub": "The Astrophysical Journal",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-03-16"
-  },
-  {
    "key": "arXiv:2502.11545",
    "bibcode": "2025ApJ...982...32X",
    "arxiv": "2502.11545",
@@ -8729,6 +8703,32 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-03-16"
+  },
+  {
+   "key": "arXiv:2411.14040",
+   "bibcode": "2025ApJ...982...16Q",
+   "arxiv": "2411.14040",
+   "doi": "10.3847/1538-4357/adb72b",
+   "title": "Unsupervised Machine Learning for Classifying CHIME Fast Radio Bursts and Investigating Empirical Relations",
+   "authors": [
+    "Qiang, Da-Chun",
+    "Zheng, Jie",
+    "You, Zhi-Qiang",
+    "Yang, Sheng"
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.52711158Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -8901,35 +8901,6 @@
    "entry_date": "2025-02-26"
   },
   {
-   "key": "arXiv:2409.11173",
-   "bibcode": "2025ApJ...980..185S",
-   "arxiv": "2409.11173",
-   "doi": "10.3847/1538-4357/adad6a",
-   "title": "Exploring the Key Features of Repeating Fast Radio Bursts with Machine Learning",
-   "authors": [
-    "Sun, Wan-Peng",
-    "Zhang, Ji-Guo",
-    "Li, Yichao",
-    "Hou, Wan-Ting",
-    "Zhang, Fu-Wen",
-    "Zhang, Jing-Fei",
-    "Zhang, Xin"
-   ],
-   "n_authors": 7,
-   "pub": "The Astrophysical Journal",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-02-16"
-  },
-  {
    "key": "arXiv:2409.16367",
    "bibcode": "2025JCAP...01..062M",
    "arxiv": "2409.16367",
@@ -8980,6 +8951,35 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-02-16"
+  },
+  {
+   "key": "arXiv:2409.11173",
+   "bibcode": "2025ApJ...980..185S",
+   "arxiv": "2409.11173",
+   "doi": "10.3847/1538-4357/adad6a",
+   "title": "Exploring the Key Features of Repeating Fast Radio Bursts with Machine Learning",
+   "authors": [
+    "Sun, Wan-Peng",
+    "Zhang, Ji-Guo",
+    "Li, Yichao",
+    "Hou, Wan-Ting",
+    "Zhang, Fu-Wen",
+    "Zhang, Jing-Fei",
+    "Zhang, Xin"
+   ],
+   "n_authors": 7,
+   "pub": "The Astrophysical Journal",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.52711158Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -9093,38 +9093,6 @@
    "entry_date": "2025-02-05"
   },
   {
-   "key": "arXiv:2408.13215",
-   "bibcode": "2025ApJ...979..160S",
-   "arxiv": "2408.13215",
-   "doi": "10.3847/1538-4357/ad9b11",
-   "title": "Morphology of 137 Fast Radio Bursts Down to Microsecond Timescales from the First CHIME/FRB Baseband Catalog",
-   "authors": [
-    "Sand, Ketan R.",
-    "Curtin, Alice P.",
-    "Michilli, Daniele",
-    "Kaspi, Victoria M.",
-    "Fonseca, Emmanuel",
-    "Nimmo, Kenzie",
-    "Pleunis, Ziggy",
-    "Shin, Kaitlyn",
-    "Bhardwaj, Mohit",
-    "Brar, Charanjot"
-   ],
-   "n_authors": 24,
-   "pub": "The Astrophysical Journal",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-02-02"
-  },
-  {
    "key": "arXiv:2501.08224",
    "bibcode": "2025MNRAS.537.1070T",
    "arxiv": "2501.08224",
@@ -9150,6 +9118,38 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-02-02"
+  },
+  {
+   "key": "arXiv:2408.13215",
+   "bibcode": "2025ApJ...979..160S",
+   "arxiv": "2408.13215",
+   "doi": "10.3847/1538-4357/ad9b11",
+   "title": "Morphology of 137 Fast Radio Bursts Down to Microsecond Timescales from the First CHIME/FRB Baseband Catalog",
+   "authors": [
+    "Sand, Ketan R.",
+    "Curtin, Alice P.",
+    "Michilli, Daniele",
+    "Kaspi, Victoria M.",
+    "Fonseca, Emmanuel",
+    "Nimmo, Kenzie",
+    "Pleunis, Ziggy",
+    "Shin, Kaitlyn",
+    "Bhardwaj, Mohit",
+    "Brar, Charanjot"
+   ],
+   "n_authors": 24,
+   "pub": "The Astrophysical Journal",
+   "year": "2025",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.52711158Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -9483,6 +9483,29 @@
    "entry_date": "2024-12-01"
   },
   {
+   "key": "arXiv:2408.14100",
+   "bibcode": "2024ApJ...974..125K",
+   "arxiv": "2408.14100",
+   "doi": "10.3847/1538-4357/ad7382",
+   "title": "Correct Criterion of Crustal Failure Driven by Intense Magnetic Stress in Neutron Stars",
+   "authors": [
+    "Kojima, Yasufumi"
+   ],
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
+   "year": "2024",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528L.133Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2024-12-01"
+  },
+  {
    "key": "arXiv:2409.11533",
    "bibcode": "2024ApJ...976..199I",
    "arxiv": "2409.11533",
@@ -9567,29 +9590,6 @@
    "self": false,
    "cited": [
     "2022PASP..134i4106L"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2024-12-01"
-  },
-  {
-   "key": "arXiv:2408.14100",
-   "bibcode": "2024ApJ...974..125K",
-   "arxiv": "2408.14100",
-   "doi": "10.3847/1538-4357/ad7382",
-   "title": "Correct Criterion of Crustal Failure Driven by Intense Magnetic Stress in Neutron Stars",
-   "authors": [
-    "Kojima, Yasufumi"
-   ],
-   "n_authors": 1,
-   "pub": "The Astrophysical Journal",
-   "year": "2024",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528L.133Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -21114,38 +21114,6 @@
    "entry_date": "2016-02-28"
   },
   {
-   "key": "arXiv:2601.16048",
-   "bibcode": "2026SCPMA..6909512S",
-   "arxiv": "2601.16048",
-   "doi": "10.1007/s11433-026-3036-5",
-   "title": "Unveiling the spectral morphological division of fast radio bursts with CHIME/FRB Catalog 2",
-   "authors": [
-    "Sun, Wan-Peng",
-    "Cao, Yin-Long",
-    "Zhang, Yong-Kun",
-    "Zhang, Ji-Guo",
-    "Liu, Xiaohui",
-    "Li, Yichao",
-    "Zhang, Fu-Wen",
-    "Hou, Wan-Ting",
-    "Zhang, Jing-Fei",
-    "Zhang, Xin"
-   ],
-   "n_authors": 10,
-   "pub": "Science China Physics, Mechanics, and Astronomy",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-22",
-   "baseline": false,
-   "journal_seen": null,
-   "entry_date": "2026-11-29"
-  },
-  {
    "key": "arXiv:2606.01855",
    "bibcode": "2026SCPMA..6909511X",
    "arxiv": "2606.01855",
@@ -21179,6 +21147,66 @@
    "entry_date": "2026-11-29"
   },
   {
+   "key": "arXiv:2601.16048",
+   "bibcode": "2026SCPMA..6909512S",
+   "arxiv": "2601.16048",
+   "doi": "10.1007/s11433-026-3036-5",
+   "title": "Unveiling the spectral morphological division of fast radio bursts with CHIME/FRB Catalog 2",
+   "authors": [
+    "Sun, Wan-Peng",
+    "Cao, Yin-Long",
+    "Zhang, Yong-Kun",
+    "Zhang, Ji-Guo",
+    "Liu, Xiaohui",
+    "Li, Yichao",
+    "Zhang, Fu-Wen",
+    "Hou, Wan-Ting",
+    "Zhang, Jing-Fei",
+    "Zhang, Xin"
+   ],
+   "n_authors": 10,
+   "pub": "Science China Physics, Mechanics, and Astronomy",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.52711158Y"
+   ],
+   "first_seen": "2026-11-22",
+   "baseline": false,
+   "journal_seen": null,
+   "entry_date": "2026-11-29"
+  },
+  {
+   "key": "arXiv:2601.09521",
+   "bibcode": "2026PhRvD.114j3521W",
+   "arxiv": "2601.09521",
+   "doi": "10.1103/7d3k-3d4p",
+   "title": "Simultaneous determination of the Hubble constant and cosmic baryon density: Forecasts for the synergy between FRBs and emerging probes",
+   "authors": [
+    "Wu, Peng-Ju",
+    "Zhang, Bo-Yang",
+    "Zhang, Ji-Guo",
+    "Du, Guo-Hong",
+    "Jin, Shang-Jie",
+    "Zhang, Xin"
+   ],
+   "n_authors": 6,
+   "pub": "Physical Review D",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2022PASP..134i4106L"
+   ],
+   "first_seen": "2026-11-22",
+   "baseline": false,
+   "journal_seen": null,
+   "entry_date": "2026-11-22"
+  },
+  {
    "key": "arXiv:2506.19006",
    "bibcode": "2025ApJ...989L..48C",
    "arxiv": "2506.19006",
@@ -21204,34 +21232,6 @@
    "self": false,
    "cited": [
     "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-22",
-   "baseline": false,
-   "journal_seen": null,
-   "entry_date": "2026-11-22"
-  },
-  {
-   "key": "arXiv:2601.09521",
-   "bibcode": "2026PhRvD.114j3521W",
-   "arxiv": "2601.09521",
-   "doi": "10.1103/7d3k-3d4p",
-   "title": "Simultaneous determination of the Hubble constant and cosmic baryon density: Forecasts for the synergy between FRBs and emerging probes",
-   "authors": [
-    "Wu, Peng-Ju",
-    "Zhang, Bo-Yang",
-    "Zhang, Ji-Guo",
-    "Du, Guo-Hong",
-    "Jin, Shang-Jie",
-    "Zhang, Xin"
-   ],
-   "n_authors": 6,
-   "pub": "Physical Review D",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2022PASP..134i4106L"
    ],
    "first_seen": "2026-11-22",
    "baseline": false,
@@ -21385,32 +21385,6 @@
    "entry_date": "2026-11-13"
   },
   {
-   "key": "arXiv:2512.24978",
-   "bibcode": "2026ApJ..1011..238D",
-   "arxiv": "2512.24978",
-   "doi": "10.3847/1538-4357/aea6d3",
-   "title": "Multifrequency Study of FRB 20201124A with the uGMRT",
-   "authors": [
-    "Dudeja, C.",
-    "Roy, J.",
-    "Panda, U.",
-    "Bhattacharyya, S."
-   ],
-   "n_authors": 4,
-   "pub": "The Astrophysical Journal",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-08",
-   "baseline": false,
-   "journal_seen": null,
-   "entry_date": "2026-11-08"
-  },
-  {
    "key": "arXiv:2605.05174",
    "bibcode": "2026A&A...714A.480P",
    "arxiv": "2605.05174",
@@ -21454,6 +21428,32 @@
    "self": false,
    "cited": [
     "2022MNRAS.511.1961H"
+   ],
+   "first_seen": "2026-11-08",
+   "baseline": false,
+   "journal_seen": null,
+   "entry_date": "2026-11-08"
+  },
+  {
+   "key": "arXiv:2512.24978",
+   "bibcode": "2026ApJ..1011..238D",
+   "arxiv": "2512.24978",
+   "doi": "10.3847/1538-4357/aea6d3",
+   "title": "Multifrequency Study of FRB 20201124A with the uGMRT",
+   "authors": [
+    "Dudeja, C.",
+    "Roy, J.",
+    "Panda, U.",
+    "Bhattacharyya, S."
+   ],
+   "n_authors": 4,
+   "pub": "The Astrophysical Journal",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.52711158Y"
    ],
    "first_seen": "2026-11-08",
    "baseline": false,
@@ -23331,5 +23331,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-26T00:20:28+00:00"
+ "updated": "2026-12-26T01:20:29+00:00"
 }
