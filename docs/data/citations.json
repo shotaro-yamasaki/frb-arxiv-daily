@@ -23128,7 +23128,7 @@
    "arxiv": "2309.14337",
    "refereed": true,
    "citation_count": 34,
-   "new_30d": 1
+   "new_30d": 0
   },
   {
    "bibcode": "2024ApJ...965..130K",
@@ -23208,7 +23208,7 @@
    "arxiv": "2201.03574",
    "refereed": true,
    "citation_count": 77,
-   "new_30d": 2
+   "new_30d": 0
   },
   {
    "bibcode": "2020arXiv201007796Y",
@@ -23238,7 +23238,7 @@
    "arxiv": "1909.00849",
    "refereed": true,
    "citation_count": 139,
-   "new_30d": 4
+   "new_30d": 3
   },
   {
    "bibcode": "2019MNRAS.483.4175Y",
@@ -23331,5 +23331,5 @@
    "new_30d": 0
   }
  ],
- "updated": "2026-12-28T17:55:31+00:00"
+ "updated": "2026-12-29T00:28:35+00:00"
 }
