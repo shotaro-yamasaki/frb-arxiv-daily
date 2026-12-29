@@ -85,30 +85,6 @@
    "entry_date": "2026-05-10"
   },
   {
-   "key": "2025JPhCS3053a2027L",
-   "bibcode": "2025JPhCS3053a2027L",
-   "arxiv": null,
-   "doi": "10.1088/1742-6596/3053/1/012027",
-   "title": "An online follow-up system for gravitational waves in Super-Kamiokande",
-   "authors": [
-    "Langella, Aurora",
-    "the"
-   ],
-   "n_authors": 2,
-   "pub": "Journal of Physics Conference Series",
-   "year": "2025",
-   "journal": true,
-   "refereed": false,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-12-19",
-   "baseline": false,
-   "journal_seen": null,
-   "entry_date": "2025-09-03"
-  },
-  {
    "key": "arXiv:2407.11318",
    "bibcode": "2024ApJ...974..248Z",
    "arxiv": "2407.11318",
@@ -1936,29 +1912,6 @@
    "entry_date": "2026-12-20"
   },
   {
-   "key": "arXiv:2501.08876",
-   "bibcode": "2025PhDT.......469S",
-   "arxiv": "2501.08876",
-   "doi": "10.48550/arXiv.2501.08876",
-   "title": "In pursuit of the Diffuse Supernova Neutrino Background at the Super-Kamiokande and Hyper-Kamiokande experiments",
-   "authors": [
-    "Santos, Andrew"
-   ],
-   "n_authors": 1,
-   "pub": "Ph.D. Thesis",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": "2026-11-25",
-   "entry_date": "2026-11-22"
-  },
-  {
    "key": "arXiv:2608.03914",
    "bibcode": "2026ApJ..1012...70L",
    "arxiv": "2608.03914",
@@ -2255,32 +2208,6 @@
    "entry_date": "2026-10-18"
   },
   {
-   "key": "arXiv:2511.03921",
-   "bibcode": "2026ARNPS..76..169K",
-   "arxiv": "2511.03921",
-   "doi": "10.1146/annurev-nucl-100424-024426",
-   "title": "Upgrade of Super-Kamiokande with Gadolinium",
-   "authors": [
-    "Koshio, Yusuke",
-    "Nakahata, Masayuki",
-    "Sekiya, Hiroyuki",
-    "Vagins, Mark R."
-   ],
-   "n_authors": 4,
-   "pub": "Annual Review of Nuclear and Particle Science",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-15"
-  },
-  {
    "key": "arXiv:2610.18710",
    "bibcode": "2026arXiv261018710S",
    "arxiv": "2610.18710",
@@ -2379,31 +2306,6 @@
    "self": false,
    "cited": [
     "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-11"
-  },
-  {
-   "key": "arXiv:2409.10611",
-   "bibcode": "2025PhRvD.111b3014N",
-   "arxiv": "2409.10611",
-   "doi": "10.1103/PhysRevD.111.023014",
-   "title": "Neutron tagging can greatly reduce spallation backgrounds in Super-Kamiokande",
-   "authors": [
-    "Nairat, Obada",
-    "Beacom, John F.",
-    "Li, Shirley Weishi"
-   ],
-   "n_authors": 3,
-   "pub": "Physical Review D",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -2627,157 +2529,6 @@
    "baseline": true,
    "journal_seen": null,
    "entry_date": "2026-10-09"
-  },
-  {
-   "key": "arXiv:2508.18110",
-   "bibcode": "2025PhRvC.112f4614M",
-   "arxiv": "2508.18110",
-   "doi": "10.1103/b93l-dbpj",
-   "title": "Measurement of the branching ratio of <inline-formula><mml:math><mml:mmultiscripts><mml:mi>N</mml:mi><mml:mn>16</mml:mn></mml:mmultiscripts></mml:math></inline-formula>, <inline-formula><mml:math><mml:mmultiscripts><mml:mi>C</mml:mi><mml:mn>15</mml:mn></mml:mmultiscripts></mml:math></inline-formula>, <inline-formula><mml:math><mml:mmultiscripts><mml:mi>B</mml:mi><mml:mn>12</mml:mn></mml:mmultiscripts></mml:math></inline-formula>, and <inline-formula><mml:math><mml:mmultiscripts><mml:mi>B</mml:mi><mml:mn>13</mml:mn></mml:mmultiscripts></mml:math></inline-formula> isotopes through the nuclear muon capture reaction in the Super-Kamiokande detector",
-   "authors": [
-    "Maekawa, Y.",
-    "Abe, K.",
-    "Abe, S.",
-    "Asaoka, Y.",
-    "Harada, M.",
-    "Hayato, Y.",
-    "Hiraide, K.",
-    "Hosokawa, K.",
-    "Ieki, K.",
-    "Ikeda, M."
-   ],
-   "n_authors": 267,
-   "pub": "Physical Review C",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-08"
-  },
-  {
-   "key": "arXiv:2508.04040",
-   "bibcode": "2025PhRvD.112k2013A",
-   "arxiv": "2508.04040",
-   "doi": "10.1103/2v9j-ncf4",
-   "title": "Benchmarks and applications of the nuclear deexcitation event generator NucDeEx",
-   "authors": [
-    "Abe, Seisho"
-   ],
-   "n_authors": 1,
-   "pub": "Physical Review D",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-08"
-  },
-  {
-   "key": "arXiv:2505.22547",
-   "bibcode": "2025PhRvD.112c2003A",
-   "arxiv": "2505.22547",
-   "doi": "10.1103/qh28-4znk",
-   "title": "First measurement of neutron capture multiplicity in neutrino-oxygen neutral-current quasielasticlike interactions using an accelerator neutrino beam",
-   "authors": [
-    "Abe, K.",
-    "Abe, S.",
-    "Akutsu, R.",
-    "Alarakia-Charles, H.",
-    "Alj Hakim, Y. I.",
-    "Alonso Monsalve, S.",
-    "Anthony, L.",
-    "Aoki, S.",
-    "Apte, K. A.",
-    "Arai, T."
-   ],
-   "n_authors": 398,
-   "pub": "Physical Review D",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-08"
-  },
-  {
-   "key": "arXiv:2503.21353",
-   "bibcode": "2025PhRvD.112a2018L",
-   "arxiv": "2503.21353",
-   "doi": "10.1103/fznt-z257",
-   "title": "Neutrino type identification for atmospheric neutrinos in a large homogeneous liquid scintillation detector",
-   "authors": [
-    "Liu, Jiaxi",
-    "Zeng, Fanrui",
-    "Duyang, Hongyue",
-    "Guo, Wanlei",
-    "He, Xinhai",
-    "Li, Teng",
-    "Liu, Zhen",
-    "Luo, Wuming",
-    "Ma, Wing Yan",
-    "Tan, Xiaohan"
-   ],
-   "n_authors": 13,
-   "pub": "Physical Review D",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-08"
-  },
-  {
-   "key": "arXiv:2505.04409",
-   "bibcode": "2025PhRvD.112a2004H",
-   "arxiv": "2505.04409",
-   "doi": "10.1103/4d71-d69k",
-   "title": "Measurement of neutron production in atmospheric neutrino interactions at Super-Kamiokande",
-   "authors": [
-    "Han, S.",
-    "Abe, K.",
-    "Abe, S.",
-    "Asaoka, Y.",
-    "Bronner, C.",
-    "Harada, M.",
-    "Hayato, Y.",
-    "Hiraide, K.",
-    "Hosokawa, K.",
-    "Ieki, K."
-   ],
-   "n_authors": 283,
-   "pub": "Physical Review D",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-08"
   },
   {
    "key": "arXiv:2602.19335",
@@ -3266,29 +3017,6 @@
    "entry_date": "2026-09-21"
   },
   {
-   "key": "arXiv:2606.09714",
-   "bibcode": "2026PhRvD.114e3005E",
-   "arxiv": "2606.09714",
-   "doi": "10.1103/v4hl-pbpn",
-   "title": "Atmospheric neutrino oscillations: The full picture",
-   "authors": [
-    "Eller, Philipp"
-   ],
-   "n_authors": 1,
-   "pub": "Physical Review D",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-09-17"
-  },
-  {
    "key": "arXiv:2605.19653",
    "bibcode": "2026ApJ..1008L..56Z",
    "arxiv": "2605.19653",
@@ -3522,63 +3250,6 @@
    "entry_date": "2026-09-01"
   },
   {
-   "key": "arXiv:2601.15691",
-   "bibcode": "2026ApJ..1008....9S",
-   "arxiv": "2601.15691",
-   "doi": "10.3847/1538-4357/ae8da5",
-   "title": "Development of an Early-warning Method Incorporating Presupernova Neutrino Light Curves",
-   "authors": [
-    "Saito, K.",
-    "Eizuka, M.",
-    "Hu, Z.",
-    "Ichimura, K.",
-    "Ikeda, M.",
-    "Ishidoshiro, K.",
-    "Kawada, N.",
-    "Machado, L. N.",
-    "Marti, Ll.",
-    "Mikami, K."
-   ],
-   "n_authors": 12,
-   "pub": "The Astrophysical Journal",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-08-30"
-  },
-  {
-   "key": "arXiv:2510.12873",
-   "bibcode": "2026PhRvD.114d3047N",
-   "arxiv": "2510.12873",
-   "doi": "10.1103/zpyz-7vsq",
-   "title": "New spallation background rejection techniques to greatly improve the solar neutrino sensitivity of JUNO",
-   "authors": [
-    "Nairat, Obada",
-    "Beacom, John F.",
-    "Li, Shirley Weishi"
-   ],
-   "n_authors": 3,
-   "pub": "Physical Review D",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-08-30"
-  },
-  {
    "key": "arXiv:2604.18688",
    "bibcode": "2026OJAp....967716R",
    "arxiv": "2604.18688",
@@ -3748,30 +3419,6 @@
    "baseline": true,
    "journal_seen": null,
    "entry_date": "2026-08-09"
-  },
-  {
-   "key": "2026PTEP.2026g3B10C",
-   "bibcode": "2026PTEP.2026g3B10C",
-   "arxiv": null,
-   "doi": "10.1093/ptep/ptag098",
-   "title": "Probing Dark Matter with Knockout Neutrons in Neutrino Detectors",
-   "authors": [
-    "Choi, Koun",
-    "Park, Jong-Chul"
-   ],
-   "n_authors": 2,
-   "pub": "Progress of Theoretical and Experimental Physics",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-07-30"
   },
   {
    "key": "arXiv:2607.24461",
@@ -3971,31 +3618,6 @@
    "entry_date": "2026-07-12"
   },
   {
-   "key": "arXiv:2607.03206",
-   "bibcode": "2026arXiv260703206H",
-   "arxiv": "2607.03206",
-   "doi": "10.48550/arXiv.2607.03206",
-   "title": "A Unified Dark Matter Explanation for $\\boldsymbol{B^+ \\!\\to K^+ν\\barν}$ and the Super-Kamiokande Antineutrino Excess",
-   "authors": [
-    "Ho, Shu-Yu",
-    "Kim, Jongkuk",
-    "Ko, Pyungwon"
-   ],
-   "n_authors": 3,
-   "pub": "arXiv e-prints",
-   "year": "2026",
-   "journal": false,
-   "refereed": false,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-07-07"
-  },
-  {
    "key": "arXiv:2607.04106",
    "bibcode": "2026arXiv260704106W",
    "arxiv": "2607.04106",
@@ -4021,38 +3643,6 @@
    "baseline": true,
    "journal_seen": null,
    "entry_date": "2026-07-07"
-  },
-  {
-   "key": "arXiv:2511.02222",
-   "bibcode": "2026ApJ..1005..101A",
-   "arxiv": "2511.02222",
-   "doi": "10.3847/1538-4357/ae6c20",
-   "title": "Search for Diffuse Supernova Neutrino Background with 956.2 Days of Super-Kamiokande Gadolinium Dataset",
-   "authors": [
-    "Abe, K.",
-    "Abe, S.",
-    "Asaoka, Y.",
-    "Harada, M.",
-    "Hayato, Y.",
-    "Hiraide, K.",
-    "Hosokawa, K.",
-    "Hung, T. H.",
-    "Ieki, K.",
-    "Ikeda, M."
-   ],
-   "n_authors": 250,
-   "pub": "The Astrophysical Journal",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-07-05"
   },
   {
    "key": "arXiv:2509.02697",
@@ -4262,30 +3852,6 @@
    "entry_date": "2026-06-15"
   },
   {
-   "key": "arXiv:2606.12155",
-   "bibcode": "2026arXiv260612155L",
-   "arxiv": "2606.12155",
-   "doi": "10.48550/arXiv.2606.12155",
-   "title": "Neutron Capture Information in Improving IBD Angular Resolution",
-   "authors": [
-    "Liu, Qishan",
-    "Ng, Kenny C. Y."
-   ],
-   "n_authors": 2,
-   "pub": "arXiv e-prints",
-   "year": "2026",
-   "journal": false,
-   "refereed": false,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-06-11"
-  },
-  {
    "key": "arXiv:2510.09463",
    "bibcode": "2026PhLB..87740473J",
    "arxiv": "2510.09463",
@@ -4310,30 +3876,6 @@
    "baseline": true,
    "journal_seen": null,
    "entry_date": "2026-06-10"
-  },
-  {
-   "key": "arXiv:2606.07106",
-   "bibcode": "2026arXiv260607106L",
-   "arxiv": "2606.07106",
-   "doi": "10.48550/arXiv.2606.07106",
-   "title": "Joint probes of dark matter annihilation from neutrino detectors and CMB targets",
-   "authors": [
-    "Leng, Ruifeng",
-    "Li, Shao-Ping"
-   ],
-   "n_authors": 2,
-   "pub": "arXiv e-prints",
-   "year": "2026",
-   "journal": false,
-   "refereed": false,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-06-08"
   },
   {
    "key": "arXiv:2606.06963",
@@ -4762,30 +4304,6 @@
    "entry_date": "2026-04-26"
   },
   {
-   "key": "arXiv:2604.16652",
-   "bibcode": "2026arXiv260416652M",
-   "arxiv": "2604.16652",
-   "doi": "10.48550/arXiv.2604.16652",
-   "title": "Investigating the Neutrino Mass Ordering Problem via Ternary Plots",
-   "authors": [
-    "Migala, Alexander",
-    "Scholberg, Kate"
-   ],
-   "n_authors": 2,
-   "pub": "arXiv e-prints",
-   "year": "2026",
-   "journal": false,
-   "refereed": false,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-04-21"
-  },
-  {
    "key": "arXiv:2602.14353",
    "bibcode": "2026ApJ..1001L..18S",
    "arxiv": "2602.14353",
@@ -4932,38 +4450,6 @@
    "baseline": true,
    "journal_seen": null,
    "entry_date": "2026-03-27"
-  },
-  {
-   "key": "arXiv:2510.26050",
-   "bibcode": "2026JInst..2103039A",
-   "arxiv": "2510.26050",
-   "doi": "10.1088/1748-0221/21/03/P03039",
-   "title": "Reconstruction of neutrino events in the Accelerator Neutrino Neutron Interaction Experiment. Part I",
-   "authors": [
-    "Abubakar, S.",
-    "Acsencio-Sosa, M.",
-    "Augusthy, A.",
-    "Ajana, D.",
-    "Aman, M. A.",
-    "Beacom, J.",
-    "Bergevin, M.",
-    "Bick, D.",
-    "Breisch, M.",
-    "Caceres Vera, G."
-   ],
-   "n_authors": 71,
-   "pub": "Journal of Instrumentation",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-03-25"
   },
   {
    "key": "arXiv:2511.18678",
@@ -5202,32 +4688,6 @@
    "baseline": true,
    "journal_seen": null,
    "entry_date": "2026-03-01"
-  },
-  {
-   "key": "arXiv:2506.14388",
-   "bibcode": "2026EPJC...86..148H",
-   "arxiv": "2506.14388",
-   "doi": "10.1140/epjc/s10052-026-15355-2",
-   "title": "A simulation model investigation of neutron-oxygen inelastic scattering and subsequent nucleus deexcitation based on experimental data",
-   "authors": [
-    "Hino, Y.",
-    "Ashida, Y.",
-    "Tano, T.",
-    "Koshio, Y."
-   ],
-   "n_authors": 4,
-   "pub": "European Physical Journal C",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-02-25"
   },
   {
    "key": "arXiv:2601.17299",
@@ -5538,38 +4998,6 @@
    "baseline": true,
    "journal_seen": null,
    "entry_date": "2026-02-08"
-  },
-  {
-   "key": "arXiv:2511.03417",
-   "bibcode": "2026EPJP..141...65B",
-   "arxiv": "2511.03417",
-   "doi": "10.1140/epjp/s13360-025-07266-0",
-   "title": "Design and development of optical modules for the BUTTON-30 detector",
-   "authors": [
-    "Bhattacharya, D. S.",
-    "Bae, J.",
-    "Bergevin, M.",
-    "Boissevain, J.",
-    "Boyd, S.",
-    "Bridges, K.",
-    "Capponi, L.",
-    "Coleman, J.",
-    "Costanzo, D.",
-    "Cunniffe, T."
-   ],
-   "n_authors": 67,
-   "pub": "European Physical Journal Plus",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-02-04"
   },
   {
    "key": "arXiv:2512.18543",
@@ -6057,6 +5485,31 @@
    "entry_date": "2026-01-04"
   },
   {
+   "key": "arXiv:2512.11283",
+   "bibcode": "2026MNRAS.545f2043C",
+   "arxiv": "2512.11283",
+   "doi": "10.1093/mnras/staf2043",
+   "title": "The energy structure function of fast radio bursts supports a stochastic origin model",
+   "authors": [
+    "Chen, Yi-Nan",
+    "Zhang, Yong-Kun",
+    "Dai, Zi-Gao"
+   ],
+   "n_authors": 3,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.528L.133Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2025-12-28"
+  },
+  {
    "key": "arXiv:2512.06316",
    "bibcode": "2026MNRAS.545f2178M",
    "arxiv": "2512.06316",
@@ -6135,31 +5588,6 @@
    "self": false,
    "cited": [
     "2022PASP..134i4106L"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-12-28"
-  },
-  {
-   "key": "arXiv:2512.11283",
-   "bibcode": "2026MNRAS.545f2043C",
-   "arxiv": "2512.11283",
-   "doi": "10.1093/mnras/staf2043",
-   "title": "The energy structure function of fast radio bursts supports a stochastic origin model",
-   "authors": [
-    "Chen, Yi-Nan",
-    "Zhang, Yong-Kun",
-    "Dai, Zi-Gao"
-   ],
-   "n_authors": 3,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528L.133Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -6959,31 +6387,6 @@
    "entry_date": "2025-09-25"
   },
   {
-   "key": "arXiv:2509.16306",
-   "bibcode": "2025arXiv250916306R",
-   "arxiv": "2509.16306",
-   "doi": "10.48550/arXiv.2509.16306",
-   "title": "Neutrinos from core-collapse supernovae",
-   "authors": [
-    "Raffelt, Georg G.",
-    "Janka, Hans-Thomas",
-    "Fiorillo, Damiano F. G."
-   ],
-   "n_authors": 3,
-   "pub": "arXiv e-prints",
-   "year": "2025",
-   "journal": false,
-   "refereed": false,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-09-23"
-  },
-  {
    "key": "arXiv:2507.16816",
    "bibcode": "2025ApJ...991L..25L",
    "arxiv": "2507.16816",
@@ -7691,68 +7094,6 @@
    "entry_date": "2025-07-13"
   },
   {
-   "key": "arXiv:2412.05264",
-   "bibcode": "2025EPJC...85..695A",
-   "arxiv": "2412.05264",
-   "doi": "10.1140/epjc/s10052-025-14105-0",
-   "title": "The neutron veto of the XENONnT experiment: results with demineralized water",
-   "authors": [
-    "Aprile, E.",
-    "Aalbers, J.",
-    "Abe, K.",
-    "Ahmed Maouloud, S.",
-    "Althueser, L.",
-    "Andrieu, B.",
-    "Angelino, E.",
-    "Antón Martin, D.",
-    "Arneodo, F.",
-    "Baudis, L."
-   ],
-   "n_authors": 170,
-   "pub": "European Physical Journal C",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-07-02"
-  },
-  {
-   "key": "arXiv:2503.01641",
-   "bibcode": "2025EPJC...85..659L",
-   "arxiv": "2503.01641",
-   "doi": "10.1140/epjc/s10052-025-14348-x",
-   "title": "Improved sensitivity in the search for rare decays of Gd isotopes",
-   "authors": [
-    "Lehnert, B.",
-    "Nagorny, S. S.",
-    "Thiesse, M.",
-    "Ferella, F.",
-    "Laubenstein, M.",
-    "Meehan, E.",
-    "Nisi, S.",
-    "Scovell, P. R."
-   ],
-   "n_authors": 8,
-   "pub": "European Physical Journal C",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-07-02"
-  },
-  {
    "key": "arXiv:2411.03126",
    "bibcode": "2025SCPMA..6880406Z",
    "arxiv": "2411.03126",
@@ -8177,31 +7518,6 @@
    "entry_date": "2025-05-09"
   },
   {
-   "key": "arXiv:2501.03330",
-   "bibcode": "2025ApJ...984L...2M",
-   "arxiv": "2501.03330",
-   "doi": "10.3847/2041-8213/adc8ab",
-   "title": "Identifying Thorne─Żytkow Objects through Neutrinos",
-   "authors": [
-    "Martínez-Miravé, Pablo",
-    "Tamborra, Irene",
-    "Vigna-Gómez, Alejandro"
-   ],
-   "n_authors": 3,
-   "pub": "The Astrophysical Journal Letters",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-04-27"
-  },
-  {
    "key": "arXiv:2411.02249",
    "bibcode": "2025A&A...693A..85Y",
    "arxiv": "2411.02249",
@@ -8393,30 +7709,6 @@
    "baseline": true,
    "journal_seen": null,
    "entry_date": "2025-04-06"
-  },
-  {
-   "key": "arXiv:2411.09394",
-   "bibcode": "2025ApJ...982...93S",
-   "arxiv": "2411.09394",
-   "doi": "10.3847/1538-4357/adb721",
-   "title": "Toward Multienergy Neutrino Astronomy: Diagnosing Enhanced Circumstellar Material around Stripped-envelope Supernovae",
-   "authors": [
-    "Sawada, Ryo",
-    "Ashida, Yosuke"
-   ],
-   "n_authors": 2,
-   "pub": "The Astrophysical Journal",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-03-30"
   },
   {
    "key": "arXiv:2411.09045",
@@ -8930,31 +8222,6 @@
    "entry_date": "2025-02-16"
   },
   {
-   "key": "arXiv:2409.16367",
-   "bibcode": "2025JCAP...01..062M",
-   "arxiv": "2409.16367",
-   "doi": "10.1088/1475-7516/2025/01/062",
-   "title": "The Unknowns of the Diffuse Supernova Neutrino Background Hinder New Physics Searches",
-   "authors": [
-    "MacDonald, Miller",
-    "Martínez-Miravé, Pablo",
-    "Tamborra, Irene"
-   ],
-   "n_authors": 3,
-   "pub": "Journal of Cosmology and Astroparticle Physics",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-02-16"
-  },
-  {
    "key": "arXiv:2502.05587",
    "bibcode": "2025ApJ...980L..24C",
    "arxiv": "2502.05587",
@@ -8985,31 +8252,6 @@
    "baseline": true,
    "journal_seen": null,
    "entry_date": "2025-02-16"
-  },
-  {
-   "key": "2025ApPhA.131..165I",
-   "bibcode": "2025ApPhA.131..165I",
-   "arxiv": null,
-   "doi": "10.1007/s00339-025-08283-7",
-   "title": "Real-time monitoring method for gadolinium concentration in a water Cherenkov detector: Real-time monitoring method for gadolinium concentration in a water Cherenkov detector",
-   "authors": [
-    "Iwata, Yoshihiro",
-    "Sekiya, Hiroyuki",
-    "Ito, Chikara"
-   ],
-   "n_authors": 3,
-   "pub": "Applied Physics A: Materials Science & Processing",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-02-12"
   },
   {
    "key": "arXiv:2412.18821",
@@ -9059,38 +8301,6 @@
    "baseline": true,
    "journal_seen": null,
    "entry_date": "2025-02-09"
-  },
-  {
-   "key": "arXiv:2412.04186",
-   "bibcode": "2025PTEP.2025a3C01H",
-   "arxiv": "2412.04186",
-   "doi": "10.1093/ptep/ptae193",
-   "title": "Modification on Thermal Motion in Geant4 for Neutron Capture Simulation in Gadolinium Loaded Water",
-   "authors": [
-    "Hino, Y.",
-    "Abe, K.",
-    "Asaka, R.",
-    "Han, S.",
-    "Harada, M.",
-    "Ishitsuka, M.",
-    "Ito, H.",
-    "Izumiyama, S.",
-    "Kanemura, Y.",
-    "Koshio, Y."
-   ],
-   "n_authors": 13,
-   "pub": "Progress of Theoretical and Experimental Physics",
-   "year": "2025",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2025-02-05"
   },
   {
    "key": "arXiv:2408.13215",
@@ -9457,25 +8667,22 @@
    "entry_date": "2024-12-15"
   },
   {
-   "key": "arXiv:2409.09126",
-   "bibcode": "2024PhRvD.110j3029M",
-   "arxiv": "2409.09126",
-   "doi": "10.1103/PhysRevD.110.103029",
-   "title": "Diffuse neutrino background from magnetorotational stellar core collapses",
+   "key": "arXiv:2408.14100",
+   "bibcode": "2024ApJ...974..125K",
+   "arxiv": "2408.14100",
+   "doi": "10.3847/1538-4357/ad7382",
+   "title": "Correct Criterion of Crustal Failure Driven by Intense Magnetic Stress in Neutron Stars",
    "authors": [
-    "Martínez-Miravé, Pablo",
-    "Tamborra, Irene",
-    "Aloy, Miguel Ángel",
-    "Obergaulinger, Martin"
+    "Kojima, Yasufumi"
    ],
-   "n_authors": 4,
-   "pub": "Physical Review D",
+   "n_authors": 1,
+   "pub": "The Astrophysical Journal",
    "year": "2024",
    "journal": true,
    "refereed": true,
    "self": false,
    "cited": [
-    "2024NIMPA106569480A"
+    "2024MNRAS.528L.133Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -9631,29 +8838,6 @@
    "self": false,
    "cited": [
     "2022MNRAS.511.1961H"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2024-12-01"
-  },
-  {
-   "key": "arXiv:2408.14100",
-   "bibcode": "2024ApJ...974..125K",
-   "arxiv": "2408.14100",
-   "doi": "10.3847/1538-4357/ad7382",
-   "title": "Correct Criterion of Crustal Failure Driven by Intense Magnetic Stress in Neutron Stars",
-   "authors": [
-    "Kojima, Yasufumi"
-   ],
-   "n_authors": 1,
-   "pub": "The Astrophysical Journal",
-   "year": "2024",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.528L.133Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -10383,30 +9567,6 @@
    "entry_date": "2024-09-15"
   },
   {
-   "key": "arXiv:2409.05646",
-   "bibcode": "2024arXiv240905646C",
-   "arxiv": "2409.05646",
-   "doi": "10.48550/arXiv.2409.05646",
-   "title": "New Search for Dark Matter with Neutrons at Neutrino Detectors",
-   "authors": [
-    "Choi, Koun",
-    "Park, Jong-Chul"
-   ],
-   "n_authors": 2,
-   "pub": "arXiv e-prints",
-   "year": "2024",
-   "journal": false,
-   "refereed": false,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2024-09-11"
-  },
-  {
    "key": "arXiv:1705.10956",
    "bibcode": "2017EPJC...77..720Y",
    "arxiv": "1705.10956",
@@ -10859,38 +10019,6 @@
    "entry_date": "2024-08-04"
   },
   {
-   "key": "arXiv:2403.06760",
-   "bibcode": "2024ApJ...970...93K",
-   "arxiv": "2403.06760",
-   "doi": "10.3847/1538-4357/ad4d8e",
-   "title": "Performance of SK-Gd's Upgraded Real-time Supernova Monitoring System",
-   "authors": [
-    "Kashiwagi, Y.",
-    "Abe, K.",
-    "Bronner, C.",
-    "Hayato, Y.",
-    "Hiraide, K.",
-    "Hosokawa, K.",
-    "Ieki, K.",
-    "Ikeda, M.",
-    "Kameda, J.",
-    "Kanemura, Y."
-   ],
-   "n_authors": 240,
-   "pub": "The Astrophysical Journal",
-   "year": "2024",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2024-07-28"
-  },
-  {
    "key": "arXiv:2404.15689",
    "bibcode": "2024PhRvE.110a5205I",
    "arxiv": "2404.15689",
@@ -11147,29 +10275,6 @@
    "baseline": true,
    "journal_seen": null,
    "entry_date": "2024-05-19"
-  },
-  {
-   "key": "arXiv:2405.07900",
-   "bibcode": "2024arXiv240507900S",
-   "arxiv": "2405.07900",
-   "doi": "10.48550/arXiv.2405.07900",
-   "title": "Latest results from Super-Kamiokande",
-   "authors": [
-    "Santos, Andrew D."
-   ],
-   "n_authors": 1,
-   "pub": "arXiv e-prints",
-   "year": "2024",
-   "journal": false,
-   "refereed": false,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2024-05-14"
   },
   {
    "key": "arXiv:2403.08558",
@@ -21631,38 +20736,6 @@
    "entry_date": "2026-10-30"
   },
   {
-   "key": "2026PhRvD.114g2009A",
-   "bibcode": "2026PhRvD.114g2009A",
-   "arxiv": null,
-   "doi": "10.1103/frxr-pk3t",
-   "title": "Search for proton decay via <inline-formula><mml:math><mml:mrow><mml:mi>p</mml:mi><mml:mo>-&gt;</mml:mo><mml:msup><mml:mrow><mml:mi>e</mml:mi></mml:mrow><mml:mrow><mml:mo>+</mml:mo></mml:mrow></mml:msup><mml:msup><mml:mrow><mml:mi>π</mml:mi></mml:mrow><mml:mrow><mml:mn>0</mml:mn></mml:mrow></mml:msup><mml:msup><mml:mrow><mml:mi>π</mml:mi></mml:mrow><mml:mrow><mml:mn>0</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math></inline-formula> and <inline-formula><mml:math><mml:mrow><mml:mi>p</mml:mi><mml:mo>-&gt;</mml:mo><mml:msup><mml:mrow><mml:mi>μ</mml:mi></mml:mrow><mml:mrow><mml:mo>+</mml:mo></mml:mrow></mml:msup><mml:msup><mml:mrow><mml:mi>π</mml:mi></mml:mrow><mml:mrow><mml:mn>0</mml:mn></mml:mrow></mml:msup><mml:msup><mml:mrow><mml:mi>π</mml:mi></mml:mrow><mml:mrow><mml:mn>0</mml:mn></mml:mrow></mml:msup></mml:mrow></mml:math></inline-formula> in 0.401 megaton-years exposure of Super-Kamiokande I-V",
-   "authors": [
-    "Abe, K.",
-    "Abe, S.",
-    "Asaoka, Y.",
-    "Harada, M.",
-    "Hayato, Y.",
-    "Hiraide, K.",
-    "Hung, T. H.",
-    "Hosokawa, K.",
-    "Ieki, K.",
-    "Ikeda, M."
-   ],
-   "n_authors": 313,
-   "pub": "Physical Review D",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024NIMPA106569480A"
-   ],
-   "first_seen": "2026-10-29",
-   "baseline": false,
-   "journal_seen": null,
-   "entry_date": "2026-10-29"
-  },
-  {
    "key": "arXiv:2610.33865",
    "bibcode": "2026arXiv261033865S",
    "arxiv": "2610.33865",
@@ -23091,16 +22164,6 @@
    "new_30d": 1
   },
   {
-   "bibcode": "2024NIMPA106569480A",
-   "title": "Second gadolinium loading to Super-Kamiokande",
-   "year": "2024",
-   "pub": "Nuclear Instruments and Methods in Physics Research A",
-   "arxiv": "2403.07796",
-   "refereed": true,
-   "citation_count": 34,
-   "new_30d": 1
-  },
-  {
    "bibcode": "2024MNRAS.528L.133Y",
    "title": "Quantifying chaos and randomness in magnetar bursts",
    "year": "2024",
@@ -23299,37 +22362,7 @@
    "refereed": true,
    "citation_count": 26,
    "new_30d": 2
-  },
-  {
-   "bibcode": "2009GeCAS..73R1471Y",
-   "title": "Isotopic geochemistry of the shield-stage lavas of Hualalai volcano Hawaii",
-   "year": "2009",
-   "pub": "Geochimica et Cosmochimica Acta Supplement",
-   "arxiv": null,
-   "refereed": true,
-   "citation_count": 0,
-   "new_30d": 0
-  },
-  {
-   "bibcode": "2008GeCAS..72R.922S",
-   "title": "Geochemical, geological and geophysical inferences for the origin of the South Kauai Swell",
-   "year": "2008",
-   "pub": "Geochimica et Cosmochimica Acta Supplement",
-   "arxiv": null,
-   "refereed": true,
-   "citation_count": 0,
-   "new_30d": 0
-  },
-  {
-   "bibcode": "2004cosp...35.1233S",
-   "title": "Isolation of cucumber CsARF cDNAs and expression of the corresponding mRNAs during gravity-regulated morphogenesis of cucumber seedlings",
-   "year": "2004",
-   "pub": "35th COSPAR Scientific Assembly",
-   "arxiv": null,
-   "refereed": false,
-   "citation_count": 0,
-   "new_30d": 0
   }
  ],
- "updated": "2026-12-29T02:20:29+00:00"
+ "updated": "2026-12-29T02:59:39+00:00"
 }
