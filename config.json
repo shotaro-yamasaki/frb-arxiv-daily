@@ -359,7 +359,12 @@
       "Yamasaki, S"
     ],
     "include_bibcodes": [],
-    "exclude_bibcodes": [],
+    "exclude_bibcodes": [
+      "2024NIMPA106569480A",
+      "2009GeCAS..73R1471Y",
+      "2008GeCAS..72R.922S",
+      "2004cosp...35.1233S"
+    ],
     "missing": {
       "min_age_days": 3,
       "max_age_days": 30,
