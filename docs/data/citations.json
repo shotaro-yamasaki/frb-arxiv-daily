@@ -644,16 +644,17 @@
    "entry_date": "2017-02-28"
   },
   {
-   "key": "arXiv:1701.01209",
-   "bibcode": "2017A&A...598A..88Z",
-   "arxiv": "1701.01209",
-   "doi": "10.1051/0004-6361/201629254",
-   "title": "Pulsar magnetospheric convulsions induced by an external magnetic field",
+   "key": "arXiv:1611.06481",
+   "bibcode": "2017ApJ...835L..21G",
+   "arxiv": "1611.06481",
+   "doi": "10.3847/2041-8213/835/2/L21",
+   "title": "Implications from the Upper Limit of Radio Afterglow Emission of FRB 131104/Swift J0644.5-5111",
    "authors": [
-    "Zhang, Fan"
+    "Gao, He",
+    "Zhang, Bing"
    ],
-   "n_authors": 1,
-   "pub": "Astronomy and Astrophysics",
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
    "year": "2017",
    "journal": true,
    "refereed": true,
@@ -667,17 +668,16 @@
    "entry_date": "2017-02-12"
   },
   {
-   "key": "arXiv:1611.06481",
-   "bibcode": "2017ApJ...835L..21G",
-   "arxiv": "1611.06481",
-   "doi": "10.3847/2041-8213/835/2/L21",
-   "title": "Implications from the Upper Limit of Radio Afterglow Emission of FRB 131104/Swift J0644.5-5111",
+   "key": "arXiv:1701.01209",
+   "bibcode": "2017A&A...598A..88Z",
+   "arxiv": "1701.01209",
+   "doi": "10.1051/0004-6361/201629254",
+   "title": "Pulsar magnetospheric convulsions induced by an external magnetic field",
    "authors": [
-    "Gao, He",
-    "Zhang, Bing"
+    "Zhang, Fan"
    ],
-   "n_authors": 2,
-   "pub": "The Astrophysical Journal Letters",
+   "n_authors": 1,
+   "pub": "Astronomy and Astrophysics",
    "year": "2017",
    "journal": true,
    "refereed": true,
@@ -1119,17 +1119,18 @@
    "entry_date": "2026-09-27"
   },
   {
-   "key": "2025ursi.conf.1089D",
-   "bibcode": "2025ursi.conf.1089D",
+   "key": "2025ursi.conf.1065M",
+   "bibcode": "2025ursi.conf.1065M",
    "arxiv": null,
-   "doi": "10.23919/URSI-RCRS63970.2024.11201089",
-   "title": "Spectro-Temporal-Polarimetric Study of FRBs with SPOTLIGHT",
+   "doi": "10.23919/URSI-RCRS63970.2024.11201065",
+   "title": "Optimal Tiling of Spotlight Field-of-View with Multi-Beam Synthesis",
    "authors": [
-    "Dudeja, Chahat",
-    "Bhattacharyya, Siddhartha",
+    "Muley, Mekhala",
+    "Kudale, Sanjay",
+    "Deo, Nishant P.",
     "Spotlight Team Members"
    ],
-   "n_authors": 3,
+   "n_authors": 4,
    "pub": "2024 URSI Regional Conference on Radio Science (URSI-RCRS)",
    "year": "2025",
    "journal": true,
@@ -1144,18 +1145,17 @@
    "entry_date": "2026-09-24"
   },
   {
-   "key": "2025ursi.conf.1065M",
-   "bibcode": "2025ursi.conf.1065M",
+   "key": "2025ursi.conf.1089D",
+   "bibcode": "2025ursi.conf.1089D",
    "arxiv": null,
-   "doi": "10.23919/URSI-RCRS63970.2024.11201065",
-   "title": "Optimal Tiling of Spotlight Field-of-View with Multi-Beam Synthesis",
+   "doi": "10.23919/URSI-RCRS63970.2024.11201089",
+   "title": "Spectro-Temporal-Polarimetric Study of FRBs with SPOTLIGHT",
    "authors": [
-    "Muley, Mekhala",
-    "Kudale, Sanjay",
-    "Deo, Nishant P.",
+    "Dudeja, Chahat",
+    "Bhattacharyya, Siddhartha",
     "Spotlight Team Members"
    ],
-   "n_authors": 4,
+   "n_authors": 3,
    "pub": "2024 URSI Regional Conference on Radio Science (URSI-RCRS)",
    "year": "2025",
    "journal": true,
@@ -16970,6 +16970,32 @@
    "entry_date": "2018-09-30"
   },
   {
+   "key": "arXiv:1808.09929",
+   "bibcode": "2018MNRAS.481.2320L",
+   "arxiv": "1808.09929",
+   "doi": "10.1093/mnras/sty2364",
+   "title": "On the normalized FRB luminosity function",
+   "authors": [
+    "Luo, Rui",
+    "Lee, Kejia",
+    "Lorimer, Duncan R.",
+    "Zhang, Bing"
+   ],
+   "n_authors": 4,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2018",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2018-09-23"
+  },
+  {
    "key": "arXiv:1808.07809",
    "bibcode": "2018MNRAS.481.2612F",
    "arxiv": "1808.07809",
@@ -16987,32 +17013,6 @@
     "Rajwade, Kaustubh"
    ],
    "n_authors": 9,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2018",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2018-09-23"
-  },
-  {
-   "key": "arXiv:1808.09929",
-   "bibcode": "2018MNRAS.481.2320L",
-   "arxiv": "1808.09929",
-   "doi": "10.1093/mnras/sty2364",
-   "title": "On the normalized FRB luminosity function",
-   "authors": [
-    "Luo, Rui",
-    "Lee, Kejia",
-    "Lorimer, Duncan R.",
-    "Zhang, Bing"
-   ],
-   "n_authors": 4,
    "pub": "Monthly Notices of the Royal Astronomical Society",
    "year": "2018",
    "journal": true,
@@ -19574,16 +19574,15 @@
    "entry_date": "2016-08-14"
   },
   {
-   "key": "arXiv:1602.07643",
-   "bibcode": "2016ApJ...820L..31T",
-   "arxiv": "1602.07643",
-   "doi": "10.3847/2041-8205/820/2/L31",
-   "title": "Limits on Einstein’s Equivalence Principle from the First Localized Fast Radio Burst FRB 150418",
+   "key": "arXiv:1601.03636",
+   "bibcode": "2016ApJ...821L...2N",
+   "arxiv": "1601.03636",
+   "doi": "10.3847/2041-8205/821/1/L2",
+   "title": "On Testing the Equivalence Principle with Extragalactic Bursts",
    "authors": [
-    "Tingay, S. J.",
-    "Kaplan, D. L."
+    "Nusser, Adi"
    ],
-   "n_authors": 2,
+   "n_authors": 1,
    "pub": "The Astrophysical Journal Letters",
    "year": "2016",
    "journal": true,
@@ -19598,15 +19597,16 @@
    "entry_date": "2016-08-14"
   },
   {
-   "key": "arXiv:1601.03636",
-   "bibcode": "2016ApJ...821L...2N",
-   "arxiv": "1601.03636",
-   "doi": "10.3847/2041-8205/821/1/L2",
-   "title": "On Testing the Equivalence Principle with Extragalactic Bursts",
+   "key": "arXiv:1602.07643",
+   "bibcode": "2016ApJ...820L..31T",
+   "arxiv": "1602.07643",
+   "doi": "10.3847/2041-8205/820/2/L31",
+   "title": "Limits on Einstein’s Equivalence Principle from the First Localized Fast Radio Burst FRB 150418",
    "authors": [
-    "Nusser, Adi"
+    "Tingay, S. J.",
+    "Kaplan, D. L."
    ],
-   "n_authors": 1,
+   "n_authors": 2,
    "pub": "The Astrophysical Journal Letters",
    "year": "2016",
    "journal": true,
@@ -19679,17 +19679,18 @@
    "entry_date": "2016-07-11"
   },
   {
-   "key": "arXiv:1511.03615",
-   "bibcode": "2016MNRAS.460L..25M",
-   "arxiv": "1511.03615",
-   "doi": "10.1093/mnrasl/slw068",
-   "title": "Inferring the distances of fast radio bursts through associated 21-cm absorption",
+   "key": "arXiv:1603.08867",
+   "bibcode": "2016ApJ...825L..12C",
+   "arxiv": "1603.08867",
+   "doi": "10.3847/2041-8205/825/1/L12",
+   "title": "Gravitational-wave Constraints on the Progenitors of Fast Radio Bursts",
    "authors": [
-    "Margalit, Ben",
-    "Loeb, Abraham"
+    "Callister, Thomas",
+    "Kanner, Jonah",
+    "Weinstein, Alan"
    ],
-   "n_authors": 2,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "n_authors": 3,
+   "pub": "The Astrophysical Journal Letters",
    "year": "2016",
    "journal": true,
    "refereed": true,
@@ -19703,18 +19704,17 @@
    "entry_date": "2016-07-10"
   },
   {
-   "key": "arXiv:1603.08867",
-   "bibcode": "2016ApJ...825L..12C",
-   "arxiv": "1603.08867",
-   "doi": "10.3847/2041-8205/825/1/L12",
-   "title": "Gravitational-wave Constraints on the Progenitors of Fast Radio Bursts",
+   "key": "arXiv:1511.03615",
+   "bibcode": "2016MNRAS.460L..25M",
+   "arxiv": "1511.03615",
+   "doi": "10.1093/mnrasl/slw068",
+   "title": "Inferring the distances of fast radio bursts through associated 21-cm absorption",
    "authors": [
-    "Callister, Thomas",
-    "Kanner, Jonah",
-    "Weinstein, Alan"
+    "Margalit, Ben",
+    "Loeb, Abraham"
    ],
-   "n_authors": 3,
-   "pub": "The Astrophysical Journal Letters",
+   "n_authors": 2,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
    "year": "2016",
    "journal": true,
    "refereed": true,
@@ -22363,5 +22363,5 @@
    "new_30d": 2
   }
  ],
- "updated": "2026-12-30T12:20:34+00:00"
+ "updated": "2026-12-30T15:17:40+00:00"
 }
