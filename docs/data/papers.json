@@ -1,6 +1,32 @@
 {
- "updated": "2026-12-30T01:20:29+00:00",
+ "updated": "2026-12-30T02:20:35+00:00",
  "papers": [
+  {
+   "id": "2612.45448",
+   "title": "Superradiant dark photon clouds around slowly spinning primordial black holes",
+   "abstract": "We show that sub-solar mass primordial black holes (PBHs) can grow cosmologically stable dark photon clouds around them through rotational superradiance, even for the sub-percent level spin parameters expected in standard PBH formation scenarios. This holds for a broad range of dark photon masses above the well-studied ultralight regime. Primordial dark photon clouds are stable against self-gravitational scattering processes and gravitational wave emission in most of the parameter space, and superradiant growth is generically not quenched by medium effects given current bounds on the kinetic mixing with the Standard Model photon. Self-interactions potentially induced by electrons, a dark Higgs scalar or a dark fermion have a negligible effect for a small dark $U(1)$ gauge coupling above the Weak Gravity Conjecture bound. We further propose a potentially detectable signature of dark photon clouds in the $10-100\\,μ\\mathrm{eV}$ range and sub-planetary mass PBHs, corresponding to double ultra-fast radio bursts in rare PBH-neutron star encounters.",
+   "authors": [
+    "Nuno P. Branco",
+    "João G. Rosa"
+   ],
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc",
+    "hep-ph"
+   ],
+   "primary_category": "astro-ph.CO",
+   "announce_type": "new",
+   "date": "2026-12-28",
+   "primary": "progenitor",
+   "tags": [
+    "progenitor",
+    "multiwavelength",
+    "propagation",
+    "cosmology"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
   {
    "id": "2612.37109",
    "title": "A novel probe of axion dark energy with fast radio bursts",
