@@ -2436,6 +2436,32 @@
    "entry_date": "2026-10-11"
   },
   {
+   "key": "arXiv:2601.21336",
+   "bibcode": "2026PASJ...78.1615S",
+   "arxiv": "2601.21336",
+   "doi": "10.1093/pasj/psag085",
+   "title": "Cross-correlating galaxies and cosmic dispersion measures: Constraints on the gas-to-halo mass relation from 2MASS galaxies and 133 localized fast radio bursts",
+   "authors": [
+    "Shirasaki, Masato",
+    "Takahashi, Ryuichi",
+    "Osato, Ken",
+    "Ioka, Kunihito"
+   ],
+   "n_authors": 4,
+   "pub": "Publications of the Astronomical Society of Japan",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-10-11"
+  },
+  {
    "key": "arXiv:2604.22105",
    "bibcode": "2026ApJ..1010...47S",
    "arxiv": "2604.22105",
@@ -2461,32 +2487,6 @@
    "self": false,
    "cited": [
     "2022PASP..134i4106L"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-10-11"
-  },
-  {
-   "key": "arXiv:2601.21336",
-   "bibcode": "2026PASJ...78.1615S",
-   "arxiv": "2601.21336",
-   "doi": "10.1093/pasj/psag085",
-   "title": "Cross-correlating galaxies and cosmic dispersion measures: Constraints on the gas-to-halo mass relation from 2MASS galaxies and 133 localized fast radio bursts",
-   "authors": [
-    "Shirasaki, Masato",
-    "Takahashi, Ryuichi",
-    "Osato, Ken",
-    "Ioka, Kunihito"
-   ],
-   "n_authors": 4,
-   "pub": "Publications of the Astronomical Society of Japan",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2020ApJ...888..105Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -4277,30 +4277,6 @@
    "entry_date": "2026-05-03"
   },
   {
-   "key": "arXiv:2602.11838",
-   "bibcode": "2026ApJ..1002....3O",
-   "arxiv": "2602.11838",
-   "doi": "10.3847/1538-4357/ae5825",
-   "title": "NE2025: An Updated Electron Density Model for the Galactic Interstellar Medium",
-   "authors": [
-    "Ocker, Stella Koch",
-    "Cordes, James M."
-   ],
-   "n_authors": 2,
-   "pub": "The Astrophysical Journal",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2020ApJ...888..105Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-04-26"
-  },
-  {
    "key": "arXiv:2601.20143",
    "bibcode": "2026MNRAS.548ag665K",
    "arxiv": "2601.20143",
@@ -4320,6 +4296,30 @@
    ],
    "n_authors": 26,
    "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2020ApJ...888..105Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-04-26"
+  },
+  {
+   "key": "arXiv:2602.11838",
+   "bibcode": "2026ApJ..1002....3O",
+   "arxiv": "2602.11838",
+   "doi": "10.3847/1538-4357/ae5825",
+   "title": "NE2025: An Updated Electron Density Model for the Galactic Interstellar Medium",
+   "authors": [
+    "Ocker, Stella Koch",
+    "Cordes, James M."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal",
    "year": "2026",
    "journal": true,
    "refereed": true,
@@ -4626,34 +4626,6 @@
    "entry_date": "2026-03-08"
   },
   {
-   "key": "arXiv:2511.16850",
-   "bibcode": "2026ApJ...999..202S",
-   "arxiv": "2511.16850",
-   "doi": "10.3847/1538-4357/ae4696",
-   "title": "Quantifying the Impact of Selection Effects on FRB DM─z Relation Cosmological Inference",
-   "authors": [
-    "Sharma, Kritti",
-    "Ravi, Vikram",
-    "Connor, Liam",
-    "Krause, Elisabeth",
-    "R. S., Pranjal",
-    "Anbajagane, Dhayaa"
-   ],
-   "n_authors": 6,
-   "pub": "The Astrophysical Journal",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2020ApJ...888..105Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-03-08"
-  },
-  {
    "key": "arXiv:2601.09399",
    "bibcode": "2026ApJS..283...34C",
    "arxiv": "2601.09399",
@@ -4680,6 +4652,34 @@
    "cited": [
     "2022PASP..134i4106L",
     "2024MNRAS.52711158Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-03-08"
+  },
+  {
+   "key": "arXiv:2511.16850",
+   "bibcode": "2026ApJ...999..202S",
+   "arxiv": "2511.16850",
+   "doi": "10.3847/1538-4357/ae4696",
+   "title": "Quantifying the Impact of Selection Effects on FRB DM─z Relation Cosmological Inference",
+   "authors": [
+    "Sharma, Kritti",
+    "Ravi, Vikram",
+    "Connor, Liam",
+    "Krause, Elisabeth",
+    "R. S., Pranjal",
+    "Anbajagane, Dhayaa"
+   ],
+   "n_authors": 6,
+   "pub": "The Astrophysical Journal",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2020ApJ...888..105Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -4969,6 +4969,33 @@
    "entry_date": "2026-02-08"
   },
   {
+   "key": "arXiv:2601.14065",
+   "bibcode": "2026PASP..138b4101H",
+   "arxiv": "2601.14065",
+   "doi": "10.1088/1538-3873/ae3986",
+   "title": "Unveiling Hidden Clustering: An Unsupervised Machine Learning Study of Repeating FRB 20220912A",
+   "authors": [
+    "Hsu, An-Chieh",
+    "Hashimoto, Tetsuya",
+    "Goto, Tomotsugu",
+    "Wada, Tomoki",
+    "Raquel, Bjorn Jasper"
+   ],
+   "n_authors": 5,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2024MNRAS.52711158Y"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-02-08"
+  },
+  {
    "key": "arXiv:2506.10961",
    "bibcode": "2026ApJ...998...97C",
    "arxiv": "2506.10961",
@@ -5021,33 +5048,6 @@
    "self": false,
    "cited": [
     "2020ApJ...888..105Y"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-02-08"
-  },
-  {
-   "key": "arXiv:2601.14065",
-   "bibcode": "2026PASP..138b4101H",
-   "arxiv": "2601.14065",
-   "doi": "10.1088/1538-3873/ae3986",
-   "title": "Unveiling Hidden Clustering: An Unsupervised Machine Learning Study of Repeating FRB 20220912A",
-   "authors": [
-    "Hsu, An-Chieh",
-    "Hashimoto, Tetsuya",
-    "Goto, Tomotsugu",
-    "Wada, Tomoki",
-    "Raquel, Bjorn Jasper"
-   ],
-   "n_authors": 5,
-   "pub": "Publications of the Astronomical Society of the Pacific",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2024MNRAS.52711158Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -5291,26 +5291,24 @@
    "entry_date": "2026-01-18"
   },
   {
-   "key": "arXiv:2508.07688",
-   "bibcode": "2026ApJ...997L...6Y",
-   "arxiv": "2508.07688",
-   "doi": "10.3847/2041-8213/ae2d19",
-   "title": "No Metallicity Preference in Fast Radio Burst Host Galaxies",
+   "key": "arXiv:2511.10785",
+   "bibcode": "2026PASA...43....6M",
+   "arxiv": "2511.10785",
+   "doi": "10.1017/pasa.2025.10128",
+   "title": "The Dawes review 13: A new look at the dynamic radio sky",
    "authors": [
-    "Yamasaki, Shotaro",
-    "Hashimoto, Tetsuya",
-    "Kusakabe, Haruka",
-    "Goto, Tomotsugu"
+    "Murphy, Tara",
+    "Kaplan, David L."
    ],
-   "n_authors": 4,
-   "pub": "The Astrophysical Journal Letters",
+   "n_authors": 2,
+   "pub": "Publications of the Astronomical Society of Australia",
    "year": "2026",
    "journal": true,
    "refereed": true,
-   "self": true,
+   "self": false,
    "cited": [
     "2018PASJ...70...39Y",
-    "2024MNRAS.52711158Y"
+    "2022PASP..134i4106L"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -5335,6 +5333,30 @@
    "self": false,
    "cited": [
     "2022MNRAS.511.1961H"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2026-01-18"
+  },
+  {
+   "key": "arXiv:2601.00666",
+   "bibcode": "2026ApJ...997L..17W",
+   "arxiv": "2601.00666",
+   "doi": "10.3847/2041-8213/ae3289",
+   "title": "Spectral Shapes of Pair Annihilation Line Emission in Magnetar Giant Flares",
+   "authors": [
+    "Wada, Tomoki",
+    "Kimura, Shigeo S."
+   ],
+   "n_authors": 2,
+   "pub": "The Astrophysical Journal Letters",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2020MNRAS.498..484Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -5374,48 +5396,26 @@
    "entry_date": "2026-01-18"
   },
   {
-   "key": "arXiv:2511.10785",
-   "bibcode": "2026PASA...43....6M",
-   "arxiv": "2511.10785",
-   "doi": "10.1017/pasa.2025.10128",
-   "title": "The Dawes review 13: A new look at the dynamic radio sky",
+   "key": "arXiv:2508.07688",
+   "bibcode": "2026ApJ...997L...6Y",
+   "arxiv": "2508.07688",
+   "doi": "10.3847/2041-8213/ae2d19",
+   "title": "No Metallicity Preference in Fast Radio Burst Host Galaxies",
    "authors": [
-    "Murphy, Tara",
-    "Kaplan, David L."
+    "Yamasaki, Shotaro",
+    "Hashimoto, Tetsuya",
+    "Kusakabe, Haruka",
+    "Goto, Tomotsugu"
    ],
-   "n_authors": 2,
-   "pub": "Publications of the Astronomical Society of Australia",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2018PASJ...70...39Y",
-    "2022PASP..134i4106L"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2026-01-18"
-  },
-  {
-   "key": "arXiv:2601.00666",
-   "bibcode": "2026ApJ...997L..17W",
-   "arxiv": "2601.00666",
-   "doi": "10.3847/2041-8213/ae3289",
-   "title": "Spectral Shapes of Pair Annihilation Line Emission in Magnetar Giant Flares",
-   "authors": [
-    "Wada, Tomoki",
-    "Kimura, Shigeo S."
-   ],
-   "n_authors": 2,
+   "n_authors": 4,
    "pub": "The Astrophysical Journal Letters",
    "year": "2026",
    "journal": true,
    "refereed": true,
-   "self": false,
+   "self": true,
    "cited": [
-    "2020MNRAS.498..484Y"
+    "2018PASJ...70...39Y",
+    "2024MNRAS.52711158Y"
    ],
    "first_seen": "2026-11-24",
    "baseline": true,
@@ -16970,32 +16970,6 @@
    "entry_date": "2018-09-30"
   },
   {
-   "key": "arXiv:1808.09929",
-   "bibcode": "2018MNRAS.481.2320L",
-   "arxiv": "1808.09929",
-   "doi": "10.1093/mnras/sty2364",
-   "title": "On the normalized FRB luminosity function",
-   "authors": [
-    "Luo, Rui",
-    "Lee, Kejia",
-    "Lorimer, Duncan R.",
-    "Zhang, Bing"
-   ],
-   "n_authors": 4,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2018",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2018-09-23"
-  },
-  {
    "key": "arXiv:1808.07809",
    "bibcode": "2018MNRAS.481.2612F",
    "arxiv": "1808.07809",
@@ -17013,6 +16987,32 @@
     "Rajwade, Kaustubh"
    ],
    "n_authors": 9,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2018",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2018-09-23"
+  },
+  {
+   "key": "arXiv:1808.09929",
+   "bibcode": "2018MNRAS.481.2320L",
+   "arxiv": "1808.09929",
+   "doi": "10.1093/mnras/sty2364",
+   "title": "On the normalized FRB luminosity function",
+   "authors": [
+    "Luo, Rui",
+    "Lee, Kejia",
+    "Lorimer, Duncan R.",
+    "Zhang, Bing"
+   ],
+   "n_authors": 4,
    "pub": "Monthly Notices of the Royal Astronomical Society",
    "year": "2018",
    "journal": true,
@@ -17629,30 +17629,6 @@
    "entry_date": "2018-01-08"
   },
   {
-   "key": "arXiv:1709.08012",
-   "bibcode": "2018MNRAS.473.1570Y",
-   "arxiv": "1709.08012",
-   "doi": "10.1093/mnras/stx2462",
-   "title": "The variance of dispersion measure of high-redshift transient objects as a probe of ionized bubble size during reionization",
-   "authors": [
-    "Yoshiura, Shintaro",
-    "Takahashi, Keitaro"
-   ],
-   "n_authors": 2,
-   "pub": "Monthly Notices of the Royal Astronomical Society",
-   "year": "2018",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2016Natur.530..453K"
-   ],
-   "first_seen": "2026-11-24",
-   "baseline": true,
-   "journal_seen": null,
-   "entry_date": "2018-01-07"
-  },
-  {
    "key": "arXiv:1706.04459",
    "bibcode": "2018MNRAS.473..116K",
    "arxiv": "1706.04459",
@@ -17671,6 +17647,30 @@
     "Tiburzi, C."
    ],
    "n_authors": 22,
+   "pub": "Monthly Notices of the Royal Astronomical Society",
+   "year": "2018",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2016Natur.530..453K"
+   ],
+   "first_seen": "2026-11-24",
+   "baseline": true,
+   "journal_seen": null,
+   "entry_date": "2018-01-07"
+  },
+  {
+   "key": "arXiv:1709.08012",
+   "bibcode": "2018MNRAS.473.1570Y",
+   "arxiv": "1709.08012",
+   "doi": "10.1093/mnras/stx2462",
+   "title": "The variance of dispersion measure of high-redshift transient objects as a probe of ionized bubble size during reionization",
+   "authors": [
+    "Yoshiura, Shintaro",
+    "Takahashi, Keitaro"
+   ],
+   "n_authors": 2,
    "pub": "Monthly Notices of the Royal Astronomical Society",
    "year": "2018",
    "journal": true,
@@ -20539,6 +20539,38 @@
    "entry_date": "2026-11-08"
   },
   {
+   "key": "arXiv:2604.13903",
+   "bibcode": "2026PASP..138k5002C",
+   "arxiv": "2604.13903",
+   "doi": "10.1088/1538-3873/aeaf83",
+   "title": "The 256-antenna Coherent All-Sky Monitor",
+   "authors": [
+    "Connor, Liam",
+    "Ravi, Vikram",
+    "Sanghavi, Pranav",
+    "Balakrishan, Vishnu",
+    "Chung, Luke",
+    "Daghlian, Saren",
+    "Dunn, Liam",
+    "Griffin, Anthony",
+    "Harnach, Charlie",
+    "Hodges, Mark"
+   ],
+   "n_authors": 19,
+   "pub": "Publications of the Astronomical Society of the Pacific",
+   "year": "2026",
+   "journal": true,
+   "refereed": true,
+   "self": false,
+   "cited": [
+    "2022PASP..134i4106L"
+   ],
+   "first_seen": "2026-11-08",
+   "baseline": false,
+   "journal_seen": null,
+   "entry_date": "2026-11-08"
+  },
+  {
    "key": "arXiv:2607.04792",
    "bibcode": "2026ApJ..1011..184Z",
    "arxiv": "2607.04792",
@@ -20582,38 +20614,6 @@
    "self": false,
    "cited": [
     "2024MNRAS.52711158Y"
-   ],
-   "first_seen": "2026-11-08",
-   "baseline": false,
-   "journal_seen": null,
-   "entry_date": "2026-11-08"
-  },
-  {
-   "key": "arXiv:2604.13903",
-   "bibcode": "2026PASP..138k5002C",
-   "arxiv": "2604.13903",
-   "doi": "10.1088/1538-3873/aeaf83",
-   "title": "The 256-antenna Coherent All-Sky Monitor",
-   "authors": [
-    "Connor, Liam",
-    "Ravi, Vikram",
-    "Sanghavi, Pranav",
-    "Balakrishan, Vishnu",
-    "Chung, Luke",
-    "Daghlian, Saren",
-    "Dunn, Liam",
-    "Griffin, Anthony",
-    "Harnach, Charlie",
-    "Hodges, Mark"
-   ],
-   "n_authors": 19,
-   "pub": "Publications of the Astronomical Society of the Pacific",
-   "year": "2026",
-   "journal": true,
-   "refereed": true,
-   "self": false,
-   "cited": [
-    "2022PASP..134i4106L"
    ],
    "first_seen": "2026-11-08",
    "baseline": false,
@@ -22363,5 +22363,5 @@
    "new_30d": 2
   }
  ],
- "updated": "2026-12-31T00:20:25+00:00"
+ "updated": "2026-12-31T01:20:26+00:00"
 }
