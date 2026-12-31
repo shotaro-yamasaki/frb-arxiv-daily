@@ -1,6 +1,30 @@
 {
- "updated": "2026-12-31T03:20:23+00:00",
+ "updated": "2026-12-31T04:20:21+00:00",
  "papers": [
+  {
+   "id": "2612.48271",
+   "title": "Kadane's algorithm for fast boxcar pulse detection",
+   "abstract": "Searches for fast radio bursts (FRBs) are often limited by computing power. A common and computationally expensive component is the boxcar search for a pulse of unknown width and arrival time in each beamformed and dedispersed time series. We present a surrogate for the boxcar search based on Kadane's algorithm for the maximum-subarray sum. Subtracting a bias from the stream turns Kadane's single linear pass into a width-penalized search, and a pair of calibrated biases (one full-resolution pass and one 4x-decimated pass) covers the full range of pulse widths (1 <= w <= 128). In an injection-recovery simulation, our surrogate recovers all injections, as Heimdall's full-resolution power-of-two boxcar bank nearly does, while SIGPROC seek's decimated power-of-two scan misses 14 per cent of them. On a single CPU core, in the same implementation framework, the calibrated pair runs 3.7 times faster than Heimdall's bank. It runs 1.3 times faster than SIGPROC seek's scan, amounting to a 47 per cent increase in search recoveries per unit run time.",
+   "authors": [
+    "Dotan Gazith",
+    "Pravir Kumar",
+    "Eran Assaf",
+    "Barak Zackay"
+   ],
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE"
+   ],
+   "primary_category": "astro-ph.IM",
+   "announce_type": "new",
+   "date": "2026-12-30",
+   "primary": "methods",
+   "tags": [
+    "methods"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
   {
    "id": "2612.45448",
    "title": "Superradiant dark photon clouds around slowly spinning primordial black holes",
