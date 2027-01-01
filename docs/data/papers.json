@@ -1,6 +1,36 @@
 {
- "updated": "2027-01-01T01:20:19+00:00",
+ "updated": "2027-01-01T02:20:20+00:00",
  "papers": [
+  {
+   "id": "2612.49189",
+   "title": "Millisecond-scale structures in stellar winds of massive stars probed by fast radio bursts",
+   "abstract": "Mass loss through powerful stellar winds is a key process regulating the structure and evolution of massive stars and their interaction with the ambient environment. Diagnostics of stellar mass-loss rates are strongly affected by wind clumping. Previous spectroscopic and X-ray observations have constrained the characteristic crossing timescales of stellar-wind clumps to the $10$--$10^3$ s range. However, whether clumps exist on even shorter timescales remains unknown. Recent observations support that some repeating fast radio bursts (FRBs) reside in massive binary systems. Here, we report millisecond-timescale clumps revealed through rotation measures (RMs) of repeating FRBs. This finding extends the scale of clumps by five orders of magnitude. Hydrodynamic line-deshadowing instability simulations successfully reproduce the stochastic RM fluctuations of FRBs observed over hourly to daily timescales, but fail to generate structures small enough to account for the fastest variations. These findings motivate a more comprehensive physical model for wind clumping, with implications for estimation of stellar mass-loss rates and, consequently, the evolution of massive stars.",
+   "authors": [
+    "H. T. Lan",
+    "F. Y. Wang",
+    "Y. Ni",
+    "Z. Y. Zhao",
+    "G. Gr{ä}fener",
+    "H. Xu",
+    "Q. Wu",
+    "Z. G. Dai"
+   ],
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.SR"
+   ],
+   "primary_category": "astro-ph.HE",
+   "announce_type": "new",
+   "date": "2026-12-30",
+   "primary": "polarization",
+   "tags": [
+    "polarization",
+    "repeater",
+    "host"
+   ],
+   "classified_by": "keywords",
+   "watch": []
+  },
   {
    "id": "2612.48271",
    "title": "Kadane's algorithm for fast boxcar pulse detection",
